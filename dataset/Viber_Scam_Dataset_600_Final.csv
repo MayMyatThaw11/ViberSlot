@@ -1,0 +1,601 @@
+﻿text,label,category
+meeting ဘယ်အချိန်စမလဲ,0,Normal - Work and Study
+နောက်မှပြောမယ်,0,Normal - General Conversation
+Jili slot game အခမဲ့လှည့်ခွင့် ရယူပြီး ဆုကြီးများ အနိုင်ယူပါ,1,Scam - Gambling
+အလုပ်ရရန် registration fee ပေးသွင်းပါ,1,Scam - Job Scam
+ဘဏ်အကောင့် မပိတ်မီ login link ကိုဖွင့်ပါ,1,Scam - Phishing
+security verification အတွက် ကိုယ်ရေးအချက်အလက် ဖြည့်ပါ,1,Scam - Phishing
+အချိန်တိုအတွင်း အမြတ်များရရှိမည့် investment program,1,Scam - Investment
+သင့် account verify လုပ်ရန် OTP နှင့် password ပေးပါ,1,Scam - Phishing
+သင့် account ပိတ်မခံရရန် အတည်ပြုပါ,1,Scam - Account Takeover
+သင့် account ပိတ်မခံရရန် အတည်ပြုပါ,1,Scam - Account Takeover
+သင့် account ပိတ်မခံရရန် အတည်ပြုပါ,1,Scam - Account Takeover
+code ပို့ပေးပါအူး,0,Normal - Work and Study
+အိုကေ ရပါပြီ,0,Normal - General Conversation
+online job လုပ်ပြီး နေ့စဉ်ပိုက်ဆံရယူပါ,1,Scam - Job Scam
+ဒီ website ကိုကြည့်ပါ https://example.com,0,Normal - Information Sharing
+meeting ဘယ်အချိန်စမလဲ,0,Normal - Work and Study
+အိမ်မှအလုပ်လုပ်ပြီး ဝင်ငွေအများကြီးရယူနိုင်ပါသည်,1,Scam - Job Scam
+booking အတည်ပြုပြီးပါပြီ,0,Normal - Service Communication
+ဘဏ်အကောင့် မပိတ်မီ login link ကိုဖွင့်ပါ,1,Scam - Phishing
+ဘဏ်အကောင့် မပိတ်မီ login link ကိုဖွင့်ပါ,1,Scam - Phishing
+Casino account ဖွင့်ပြီး free spin bonus ရယူလိုက်ပါ,1,Scam - Gambling
+လုံခြုံရေးအတွက် login ပြန်လုပ်ပါ,1,Scam - Account Takeover
+သင့် account ပိတ်မခံရရန် အတည်ပြုပါ,1,Scam - Account Takeover
+အိမ်မှအလုပ်လုပ်ပြီး ဝင်ငွေအများကြီးရယူနိုင်ပါသည်,1,Scam - Job Scam
+အထူး promotion အတွက် ယခုပဲ register လုပ်ပါ,1,Scam - Fake Promotion
+limited offer ကို ရယူရန် အကောင့်ဖွင့်ပါ,1,Scam - Fake Promotion
+ငွေလွှဲပြီးပါပြီ,0,Normal - Legitimate Transaction
+အခမဲ့ bonus နှင့် ဆုလက်ဆောင်များ ရယူနိုင်ပါသည်,1,Scam - Fake Reward
+MMK ဆုငွေ ချက်ချင်းရယူနိုင်ပါသည်,1,Scam - Fake Reward
+online job လုပ်ပြီး နေ့စဉ်ပိုက်ဆံရယူပါ,1,Scam - Job Scam
+ဒီ website ကိုကြည့်ပါ https://example.com,0,Normal - Information Sharing
+ဒီ research paper link ကိုဖတ်ကြည့်ပါ,0,Normal - Information Sharing
+နေကောင်းလား,0,Normal - General Conversation
+နေကောင်းလား,0,Normal - General Conversation
+အထူး promotion အတွက် ယခုပဲ register လုပ်ပါ,1,Scam - Fake Promotion
+အခမဲ့ Jili လှည့်ခွင့်များ ရရှိရန် link ကိုနှိပ်ပါ,1,Scam - Gambling
+customer service ကိုဆက်သွယ်ချင်ပါတယ်,0,Normal - Service Communication
+ယနေ့သာ ရရှိမည့် bonus အခွင့်အရေးကို မလွတ်ပါနှင့်,1,Scam - Fake Promotion
+နောက်မှပြောမယ်,0,Normal - General Conversation
+အိုကေ ရပါပြီ,0,Normal - General Conversation
+အခမဲ့ Jili လှည့်ခွင့်များ ရရှိရန် link ကိုနှိပ်ပါ,1,Scam - Gambling
+ဂုဏ်ယူပါတယ် သင်ဆုကြီး ရရှိထားပါသည် ရယူရန်ဝင်ပါ,1,Scam - Fake Reward
+assignment ပြီးပြီလား,0,Normal - Work and Study
+အထူး promotion အတွက် ယခုပဲ register လုပ်ပါ,1,Scam - Fake Promotion
+payment အောင်မြင်ပါသည်,0,Normal - Legitimate Transaction
+သင့် account verify လုပ်ရန် OTP နှင့် password ပေးပါ,1,Scam - Phishing
+assignment ပြီးပြီလား,0,Normal - Work and Study
+သင့်အတွက် အထူးဆုကြေး စောင့်နေပါသည်,1,Scam - Fake Reward
+ငွေအနည်းငယ်ရင်းနှီးပြီး နေ့စဉ်ဝင်ငွေရယူပါ,1,Scam - Investment
+အလုပ်ရရန် registration fee ပေးသွင်းပါ,1,Scam - Job Scam
+MMK ဆုငွေ ချက်ချင်းရယူနိုင်ပါသည်,1,Scam - Fake Reward
+booking အတည်ပြုပြီးပါပြီ,0,Normal - Service Communication
+ဒီ video link ပို့ပေးပါတယ်,0,Normal - Information Sharing
+meeting ဘယ်အချိန်စမလဲ,0,Normal - Work and Study
+သင့် account verify လုပ်ရန် OTP နှင့် password ပေးပါ,1,Scam - Phishing
+limited offer ကို ရယူရန် အကောင့်ဖွင့်ပါ,1,Scam - Fake Promotion
+ဘဏ်အကောင့် မပိတ်မီ login link ကိုဖွင့်ပါ,1,Scam - Phishing
+ယနေ့သာ ရရှိမည့် bonus အခွင့်အရေးကို မလွတ်ပါနှင့်,1,Scam - Fake Promotion
+ဘဏ်အကောင့် မပိတ်မီ login link ကိုဖွင့်ပါ,1,Scam - Phishing
+လောင်းကစားဂိမ်းတွင် ငွေသွင်းပြီး ဆုကြေးရယူပါ,1,Scam - Gambling
+အိုကေ ရပါပြီ,0,Normal - General Conversation
+booking အတည်ပြုပြီးပါပြီ,0,Normal - Service Communication
+အထူး promotion အတွက် ယခုပဲ register လုပ်ပါ,1,Scam - Fake Promotion
+လုံခြုံရေးအတွက် login ပြန်လုပ်ပါ,1,Scam - Account Takeover
+payment အောင်မြင်ပါသည်,0,Normal - Legitimate Transaction
+meeting ဘယ်အချိန်စမလဲ,0,Normal - Work and Study
+အထူး promotion အတွက် ယခုပဲ register လုပ်ပါ,1,Scam - Fake Promotion
+ဒီ website ကိုကြည့်ပါ https://example.com,0,Normal - Information Sharing
+လောင်းကစားဂိမ်းတွင် ငွေသွင်းပြီး ဆုကြေးရယူပါ,1,Scam - Gambling
+limited offer ကို ရယူရန် အကောင့်ဖွင့်ပါ,1,Scam - Fake Promotion
+နောက်မှပြောမယ်,0,Normal - General Conversation
+security verification အတွက် ကိုယ်ရေးအချက်အလက် ဖြည့်ပါ,1,Scam - Phishing
+ငွေအနည်းငယ်ရင်းနှီးပြီး နေ့စဉ်ဝင်ငွေရယူပါ,1,Scam - Investment
+နေ့စဉ် gambling bonus ရယူရန် ယခုပဲ ဝင်ရောက်ပါ,1,Scam - Gambling
+ဘဏ်အကောင့် မပိတ်မီ login link ကိုဖွင့်ပါ,1,Scam - Phishing
+အချိန်တိုအတွင်း အမြတ်များရရှိမည့် investment program,1,Scam - Investment
+သင့် account verify လုပ်ရန် OTP နှင့် password ပေးပါ,1,Scam - Phishing
+အထူး promotion အတွက် ယခုပဲ register လုပ်ပါ,1,Scam - Fake Promotion
+အိုကေ ရပါပြီ,0,Normal - General Conversation
+assignment ပြီးပြီလား,0,Normal - Work and Study
+invoice ပို့ပေးပါ,0,Normal - Legitimate Transaction
+online job လုပ်ပြီး နေ့စဉ်ပိုက်ဆံရယူပါ,1,Scam - Job Scam
+customer service ကိုဆက်သွယ်ချင်ပါတယ်,0,Normal - Service Communication
+အခမဲ့ Jili လှည့်ခွင့်များ ရရှိရန် link ကိုနှိပ်ပါ,1,Scam - Gambling
+ငွေအနည်းငယ်ရင်းနှီးပြီး နေ့စဉ်ဝင်ငွေရယူပါ,1,Scam - Investment
+account ပြန်ရယူရန် verification code ပေးပါ,1,Scam - Account Takeover
+ဒီ research paper link ကိုဖတ်ကြည့်ပါ,0,Normal - Information Sharing
+security verification အတွက် ကိုယ်ရေးအချက်အလက် ဖြည့်ပါ,1,Scam - Phishing
+ယနေ့သာ ရရှိမည့် bonus အခွင့်အရေးကို မလွတ်ပါနှင့်,1,Scam - Fake Promotion
+ဒီ document ကို download လုပ်ပါ,0,Normal - Information Sharing
+customer service ကိုဆက်သွယ်ချင်ပါတယ်,0,Normal - Service Communication
+ဒီ video link ပို့ပေးပါတယ်,0,Normal - Information Sharing
+အလုပ်ရရန် registration fee ပေးသွင်းပါ,1,Scam - Job Scam
+လုံခြုံရေးအတွက် login ပြန်လုပ်ပါ,1,Scam - Account Takeover
+booking အတည်ပြုပြီးပါပြီ,0,Normal - Service Communication
+customer service ကိုဆက်သွယ်ချင်ပါတယ်,0,Normal - Service Communication
+ဒီ document ကို download လုပ်ပါ,0,Normal - Information Sharing
+အခမဲ့ bonus နှင့် ဆုလက်ဆောင်များ ရယူနိုင်ပါသည်,1,Scam - Fake Reward
+bill ဆောင်ပြီးပါပြီ,0,Normal - Legitimate Transaction
+အိမ်မှအလုပ်လုပ်ပြီး ဝင်ငွေအများကြီးရယူနိုင်ပါသည်,1,Scam - Job Scam
+ဒီ research paper link ကိုဖတ်ကြည့်ပါ,0,Normal - Information Sharing
+ဒီ video link ပို့ပေးပါတယ်,0,Normal - Information Sharing
+လောင်းကစားဂိမ်းတွင် ငွေသွင်းပြီး ဆုကြေးရယူပါ,1,Scam - Gambling
+နေ့စဉ် gambling bonus ရယူရန် ယခုပဲ ဝင်ရောက်ပါ,1,Scam - Gambling
+အခမဲ့ bonus နှင့် ဆုလက်ဆောင်များ ရယူနိုင်ပါသည်,1,Scam - Fake Reward
+ဂုဏ်ယူပါတယ် သင်ဆုကြီး ရရှိထားပါသည် ရယူရန်ဝင်ပါ,1,Scam - Fake Reward
+သင့်အတွက် အထူးဆုကြေး စောင့်နေပါသည်,1,Scam - Fake Reward
+အာမခံအမြတ်ရရှိမည့် trading platform တွင်ပါဝင်ပါ,1,Scam - Investment
+လုံခြုံရေးအတွက် login ပြန်လုပ်ပါ,1,Scam - Account Takeover
+ငွေအနည်းငယ်ရင်းနှီးပြီး နေ့စဉ်ဝင်ငွေရယူပါ,1,Scam - Investment
+အချိန်တိုအတွင်း အမြတ်များရရှိမည့် investment program,1,Scam - Investment
+invoice ပို့ပေးပါ,0,Normal - Legitimate Transaction
+နေကောင်းလား,0,Normal - General Conversation
+အိုကေ ရပါပြီ,0,Normal - General Conversation
+ဒီ website ကိုကြည့်ပါ https://example.com,0,Normal - Information Sharing
+limited offer ကို ရယူရန် အကောင့်ဖွင့်ပါ,1,Scam - Fake Promotion
+customer service ကိုဆက်သွယ်ချင်ပါတယ်,0,Normal - Service Communication
+နေကောင်းလား,0,Normal - General Conversation
+bill ဆောင်ပြီးပါပြီ,0,Normal - Legitimate Transaction
+account ပြန်ရယူရန် verification code ပေးပါ,1,Scam - Account Takeover
+account ပြန်ရယူရန် verification code ပေးပါ,1,Scam - Account Takeover
+limited offer ကို ရယူရန် အကောင့်ဖွင့်ပါ,1,Scam - Fake Promotion
+ကျေးဇူးပါ,0,Normal - General Conversation
+အခမဲ့ bonus နှင့် ဆုလက်ဆောင်များ ရယူနိုင်ပါသည်,1,Scam - Fake Reward
+code ပို့ပေးပါအူး,0,Normal - Work and Study
+သင့် account verify လုပ်ရန် OTP နှင့် password ပေးပါ,1,Scam - Phishing
+အထူး promotion အတွက် ယခုပဲ register လုပ်ပါ,1,Scam - Fake Promotion
+Jili slot game အခမဲ့လှည့်ခွင့် ရယူပြီး ဆုကြီးများ အနိုင်ယူပါ,1,Scam - Gambling
+လုံခြုံရေးအတွက် login ပြန်လုပ်ပါ,1,Scam - Account Takeover
+MMK ဆုငွေ ချက်ချင်းရယူနိုင်ပါသည်,1,Scam - Fake Reward
+အိမ်မှအလုပ်လုပ်ပြီး ဝင်ငွေအများကြီးရယူနိုင်ပါသည်,1,Scam - Job Scam
+invoice ပို့ပေးပါ,0,Normal - Legitimate Transaction
+အိမ်မှအလုပ်လုပ်ပြီး ဝင်ငွေအများကြီးရယူနိုင်ပါသည်,1,Scam - Job Scam
+ဒီ website ကိုကြည့်ပါ https://example.com,0,Normal - Information Sharing
+ဘဏ်အကောင့် မပိတ်မီ login link ကိုဖွင့်ပါ,1,Scam - Phishing
+limited offer ကို ရယူရန် အကောင့်ဖွင့်ပါ,1,Scam - Fake Promotion
+code ပို့ပေးပါအူး,0,Normal - Work and Study
+account ပြန်ရယူရန် verification code ပေးပါ,1,Scam - Account Takeover
+project file ပို့ပေးပါ,0,Normal - Work and Study
+အာမခံအမြတ်ရရှိမည့် trading platform တွင်ပါဝင်ပါ,1,Scam - Investment
+delivery ဘယ်အချိန်လာမလဲ,0,Normal - Service Communication
+account ပြန်ရယူရန် verification code ပေးပါ,1,Scam - Account Takeover
+အလုပ်ရရန် registration fee ပေးသွင်းပါ,1,Scam - Job Scam
+Jili slot game အခမဲ့လှည့်ခွင့် ရယူပြီး ဆုကြီးများ အနိုင်ယူပါ,1,Scam - Gambling
+ဒီ research paper link ကိုဖတ်ကြည့်ပါ,0,Normal - Information Sharing
+assignment ပြီးပြီလား,0,Normal - Work and Study
+ဒီ document ကို download လုပ်ပါ,0,Normal - Information Sharing
+delivery ဘယ်အချိန်လာမလဲ,0,Normal - Service Communication
+ဘဏ်အကောင့် မပိတ်မီ login link ကိုဖွင့်ပါ,1,Scam - Phishing
+online job လုပ်ပြီး နေ့စဉ်ပိုက်ဆံရယူပါ,1,Scam - Job Scam
+meeting ဘယ်အချိန်စမလဲ,0,Normal - Work and Study
+သင့် account verify လုပ်ရန် OTP နှင့် password ပေးပါ,1,Scam - Phishing
+order status စစ်ပေးပါ,0,Normal - Service Communication
+ဒီ website ကိုကြည့်ပါ https://example.com,0,Normal - Information Sharing
+အလုပ်ရရန် registration fee ပေးသွင်းပါ,1,Scam - Job Scam
+booking အတည်ပြုပြီးပါပြီ,0,Normal - Service Communication
+ယနေ့သာ ရရှိမည့် bonus အခွင့်အရေးကို မလွတ်ပါနှင့်,1,Scam - Fake Promotion
+ကျေးဇူးပါ,0,Normal - General Conversation
+အာမခံအမြတ်ရရှိမည့် trading platform တွင်ပါဝင်ပါ,1,Scam - Investment
+ဂုဏ်ယူပါတယ် သင်ဆုကြီး ရရှိထားပါသည် ရယူရန်ဝင်ပါ,1,Scam - Fake Reward
+MMK ဆုငွေ ချက်ချင်းရယူနိုင်ပါသည်,1,Scam - Fake Reward
+online job လုပ်ပြီး နေ့စဉ်ပိုက်ဆံရယူပါ,1,Scam - Job Scam
+booking အတည်ပြုပြီးပါပြီ,0,Normal - Service Communication
+meeting ဘယ်အချိန်စမလဲ,0,Normal - Work and Study
+ငွေအနည်းငယ်ရင်းနှီးပြီး နေ့စဉ်ဝင်ငွေရယူပါ,1,Scam - Investment
+Casino account ဖွင့်ပြီး free spin bonus ရယူလိုက်ပါ,1,Scam - Gambling
+သင့်အတွက် အထူးဆုကြေး စောင့်နေပါသည်,1,Scam - Fake Reward
+bill ဆောင်ပြီးပါပြီ,0,Normal - Legitimate Transaction
+နောက်မှပြောမယ်,0,Normal - General Conversation
+account ပြန်ရယူရန် verification code ပေးပါ,1,Scam - Account Takeover
+account ပြန်ရယူရန် verification code ပေးပါ,1,Scam - Account Takeover
+သင့်အတွက် အထူးဆုကြေး စောင့်နေပါသည်,1,Scam - Fake Reward
+ငွေလွှဲပြီးပါပြီ,0,Normal - Legitimate Transaction
+အိုကေ ရပါပြီ,0,Normal - General Conversation
+security verification အတွက် ကိုယ်ရေးအချက်အလက် ဖြည့်ပါ,1,Scam - Phishing
+အလုပ်ရရန် registration fee ပေးသွင်းပါ,1,Scam - Job Scam
+online job လုပ်ပြီး နေ့စဉ်ပိုက်ဆံရယူပါ,1,Scam - Job Scam
+ကျေးဇူးပါ,0,Normal - General Conversation
+booking အတည်ပြုပြီးပါပြီ,0,Normal - Service Communication
+သင့်အတွက် အထူးဆုကြေး စောင့်နေပါသည်,1,Scam - Fake Reward
+online job လုပ်ပြီး နေ့စဉ်ပိုက်ဆံရယူပါ,1,Scam - Job Scam
+အချိန်တိုအတွင်း အမြတ်များရရှိမည့် investment program,1,Scam - Investment
+Casino account ဖွင့်ပြီး free spin bonus ရယူလိုက်ပါ,1,Scam - Gambling
+ဒီ document ကို download လုပ်ပါ,0,Normal - Information Sharing
+သင့် account verify လုပ်ရန် OTP နှင့် password ပေးပါ,1,Scam - Phishing
+assignment ပြီးပြီလား,0,Normal - Work and Study
+နောက်မှပြောမယ်,0,Normal - General Conversation
+လောင်းကစားဂိမ်းတွင် ငွေသွင်းပြီး ဆုကြေးရယူပါ,1,Scam - Gambling
+invoice ပို့ပေးပါ,0,Normal - Legitimate Transaction
+ငွေအနည်းငယ်ရင်းနှီးပြီး နေ့စဉ်ဝင်ငွေရယူပါ,1,Scam - Investment
+assignment ပြီးပြီလား,0,Normal - Work and Study
+လုံခြုံရေးအတွက် login ပြန်လုပ်ပါ,1,Scam - Account Takeover
+ကျေးဇူးပါ,0,Normal - General Conversation
+ဒီ research paper link ကိုဖတ်ကြည့်ပါ,0,Normal - Information Sharing
+MMK ဆုငွေ ချက်ချင်းရယူနိုင်ပါသည်,1,Scam - Fake Reward
+ဒီ document ကို download လုပ်ပါ,0,Normal - Information Sharing
+ယနေ့သာ ရရှိမည့် bonus အခွင့်အရေးကို မလွတ်ပါနှင့်,1,Scam - Fake Promotion
+ယနေ့သာ ရရှိမည့် bonus အခွင့်အရေးကို မလွတ်ပါနှင့်,1,Scam - Fake Promotion
+MMK ဆုငွေ ချက်ချင်းရယူနိုင်ပါသည်,1,Scam - Fake Reward
+order status စစ်ပေးပါ,0,Normal - Service Communication
+account ပြန်ရယူရန် verification code ပေးပါ,1,Scam - Account Takeover
+အချိန်တိုအတွင်း အမြတ်များရရှိမည့် investment program,1,Scam - Investment
+အထူး promotion အတွက် ယခုပဲ register လုပ်ပါ,1,Scam - Fake Promotion
+ဒီ research paper link ကိုဖတ်ကြည့်ပါ,0,Normal - Information Sharing
+project file ပို့ပေးပါ,0,Normal - Work and Study
+အာမခံအမြတ်ရရှိမည့် trading platform တွင်ပါဝင်ပါ,1,Scam - Investment
+အချိန်တိုအတွင်း အမြတ်များရရှိမည့် investment program,1,Scam - Investment
+နောက်မှပြောမယ်,0,Normal - General Conversation
+delivery ဘယ်အချိန်လာမလဲ,0,Normal - Service Communication
+လောင်းကစားဂိမ်းတွင် ငွေသွင်းပြီး ဆုကြေးရယူပါ,1,Scam - Gambling
+Casino account ဖွင့်ပြီး free spin bonus ရယူလိုက်ပါ,1,Scam - Gambling
+အခမဲ့ Jili လှည့်ခွင့်များ ရရှိရန် link ကိုနှိပ်ပါ,1,Scam - Gambling
+code ပို့ပေးပါအူး,0,Normal - Work and Study
+ကျေးဇူးပါ,0,Normal - General Conversation
+အိမ်မှအလုပ်လုပ်ပြီး ဝင်ငွေအများကြီးရယူနိုင်ပါသည်,1,Scam - Job Scam
+invoice ပို့ပေးပါ,0,Normal - Legitimate Transaction
+assignment ပြီးပြီလား,0,Normal - Work and Study
+delivery ဘယ်အချိန်လာမလဲ,0,Normal - Service Communication
+MMK ဆုငွေ ချက်ချင်းရယူနိုင်ပါသည်,1,Scam - Fake Reward
+ယနေ့သာ ရရှိမည့် bonus အခွင့်အရေးကို မလွတ်ပါနှင့်,1,Scam - Fake Promotion
+account ပြန်ရယူရန် verification code ပေးပါ,1,Scam - Account Takeover
+bill ဆောင်ပြီးပါပြီ,0,Normal - Legitimate Transaction
+ငွေအနည်းငယ်ရင်းနှီးပြီး နေ့စဉ်ဝင်ငွေရယူပါ,1,Scam - Investment
+ငွေအနည်းငယ်ရင်းနှီးပြီး နေ့စဉ်ဝင်ငွေရယူပါ,1,Scam - Investment
+အိမ်မှအလုပ်လုပ်ပြီး ဝင်ငွေအများကြီးရယူနိုင်ပါသည်,1,Scam - Job Scam
+customer service ကိုဆက်သွယ်ချင်ပါတယ်,0,Normal - Service Communication
+customer service ကိုဆက်သွယ်ချင်ပါတယ်,0,Normal - Service Communication
+အခမဲ့ Jili လှည့်ခွင့်များ ရရှိရန် link ကိုနှိပ်ပါ,1,Scam - Gambling
+security verification အတွက် ကိုယ်ရေးအချက်အလက် ဖြည့်ပါ,1,Scam - Phishing
+assignment ပြီးပြီလား,0,Normal - Work and Study
+bill ဆောင်ပြီးပါပြီ,0,Normal - Legitimate Transaction
+အခမဲ့ Jili လှည့်ခွင့်များ ရရှိရန် link ကိုနှိပ်ပါ,1,Scam - Gambling
+ဘဏ်အကောင့် မပိတ်မီ login link ကိုဖွင့်ပါ,1,Scam - Phishing
+ဒီ video link ပို့ပေးပါတယ်,0,Normal - Information Sharing
+limited offer ကို ရယူရန် အကောင့်ဖွင့်ပါ,1,Scam - Fake Promotion
+ဂုဏ်ယူပါတယ် သင်ဆုကြီး ရရှိထားပါသည် ရယူရန်ဝင်ပါ,1,Scam - Fake Reward
+ငွေလွှဲပြီးပါပြီ,0,Normal - Legitimate Transaction
+ငွေအနည်းငယ်ရင်းနှီးပြီး နေ့စဉ်ဝင်ငွေရယူပါ,1,Scam - Investment
+အထူး promotion အတွက် ယခုပဲ register လုပ်ပါ,1,Scam - Fake Promotion
+အိုကေ ရပါပြီ,0,Normal - General Conversation
+account ပြန်ရယူရန် verification code ပေးပါ,1,Scam - Account Takeover
+နေ့စဉ် gambling bonus ရယူရန် ယခုပဲ ဝင်ရောက်ပါ,1,Scam - Gambling
+အထူး promotion အတွက် ယခုပဲ register လုပ်ပါ,1,Scam - Fake Promotion
+bill ဆောင်ပြီးပါပြီ,0,Normal - Legitimate Transaction
+အခမဲ့ bonus နှင့် ဆုလက်ဆောင်များ ရယူနိုင်ပါသည်,1,Scam - Fake Reward
+သင့်အတွက် အထူးဆုကြေး စောင့်နေပါသည်,1,Scam - Fake Reward
+delivery ဘယ်အချိန်လာမလဲ,0,Normal - Service Communication
+ငွေအနည်းငယ်ရင်းနှီးပြီး နေ့စဉ်ဝင်ငွေရယူပါ,1,Scam - Investment
+အထူး promotion အတွက် ယခုပဲ register လုပ်ပါ,1,Scam - Fake Promotion
+payment အောင်မြင်ပါသည်,0,Normal - Legitimate Transaction
+သင့် account verify လုပ်ရန် OTP နှင့် password ပေးပါ,1,Scam - Phishing
+အိုကေ ရပါပြီ,0,Normal - General Conversation
+ဂုဏ်ယူပါတယ် သင်ဆုကြီး ရရှိထားပါသည် ရယူရန်ဝင်ပါ,1,Scam - Fake Reward
+အထူး promotion အတွက် ယခုပဲ register လုပ်ပါ,1,Scam - Fake Promotion
+security verification အတွက် ကိုယ်ရေးအချက်အလက် ဖြည့်ပါ,1,Scam - Phishing
+bill ဆောင်ပြီးပါပြီ,0,Normal - Legitimate Transaction
+ငွေလွှဲပြီးပါပြီ,0,Normal - Legitimate Transaction
+လောင်းကစားဂိမ်းတွင် ငွေသွင်းပြီး ဆုကြေးရယူပါ,1,Scam - Gambling
+limited offer ကို ရယူရန် အကောင့်ဖွင့်ပါ,1,Scam - Fake Promotion
+online job လုပ်ပြီး နေ့စဉ်ပိုက်ဆံရယူပါ,1,Scam - Job Scam
+နောက်မှပြောမယ်,0,Normal - General Conversation
+ကျေးဇူးပါ,0,Normal - General Conversation
+booking အတည်ပြုပြီးပါပြီ,0,Normal - Service Communication
+သင့် account verify လုပ်ရန် OTP နှင့် password ပေးပါ,1,Scam - Phishing
+account ပြန်ရယူရန် verification code ပေးပါ,1,Scam - Account Takeover
+ဘဏ်အကောင့် မပိတ်မီ login link ကိုဖွင့်ပါ,1,Scam - Phishing
+ဒီ video link ပို့ပေးပါတယ်,0,Normal - Information Sharing
+အိမ်မှအလုပ်လုပ်ပြီး ဝင်ငွေအများကြီးရယူနိုင်ပါသည်,1,Scam - Job Scam
+နေကောင်းလား,0,Normal - General Conversation
+ယနေ့သာ ရရှိမည့် bonus အခွင့်အရေးကို မလွတ်ပါနှင့်,1,Scam - Fake Promotion
+သင့် account ပိတ်မခံရရန် အတည်ပြုပါ,1,Scam - Account Takeover
+booking အတည်ပြုပြီးပါပြီ,0,Normal - Service Communication
+payment အောင်မြင်ပါသည်,0,Normal - Legitimate Transaction
+Jili slot game အခမဲ့လှည့်ခွင့် ရယူပြီး ဆုကြီးများ အနိုင်ယူပါ,1,Scam - Gambling
+အလုပ်ရရန် registration fee ပေးသွင်းပါ,1,Scam - Job Scam
+နေ့စဉ် gambling bonus ရယူရန် ယခုပဲ ဝင်ရောက်ပါ,1,Scam - Gambling
+customer service ကိုဆက်သွယ်ချင်ပါတယ်,0,Normal - Service Communication
+သင့် account verify လုပ်ရန် OTP နှင့် password ပေးပါ,1,Scam - Phishing
+ဒီ video link ပို့ပေးပါတယ်,0,Normal - Information Sharing
+security verification အတွက် ကိုယ်ရေးအချက်အလက် ဖြည့်ပါ,1,Scam - Phishing
+အလုပ်ရရန် registration fee ပေးသွင်းပါ,1,Scam - Job Scam
+ဒီ video link ပို့ပေးပါတယ်,0,Normal - Information Sharing
+အာမခံအမြတ်ရရှိမည့် trading platform တွင်ပါဝင်ပါ,1,Scam - Investment
+ငွေအနည်းငယ်ရင်းနှီးပြီး နေ့စဉ်ဝင်ငွေရယူပါ,1,Scam - Investment
+invoice ပို့ပေးပါ,0,Normal - Legitimate Transaction
+meeting ဘယ်အချိန်စမလဲ,0,Normal - Work and Study
+payment အောင်မြင်ပါသည်,0,Normal - Legitimate Transaction
+လုံခြုံရေးအတွက် login ပြန်လုပ်ပါ,1,Scam - Account Takeover
+account ပြန်ရယူရန် verification code ပေးပါ,1,Scam - Account Takeover
+security verification အတွက် ကိုယ်ရေးအချက်အလက် ဖြည့်ပါ,1,Scam - Phishing
+သင့် account ပိတ်မခံရရန် အတည်ပြုပါ,1,Scam - Account Takeover
+သင့် account ပိတ်မခံရရန် အတည်ပြုပါ,1,Scam - Account Takeover
+account ပြန်ရယူရန် verification code ပေးပါ,1,Scam - Account Takeover
+ဒီ website ကိုကြည့်ပါ https://example.com,0,Normal - Information Sharing
+လောင်းကစားဂိမ်းတွင် ငွေသွင်းပြီး ဆုကြေးရယူပါ,1,Scam - Gambling
+meeting ဘယ်အချိန်စမလဲ,0,Normal - Work and Study
+သင့် account verify လုပ်ရန် OTP နှင့် password ပေးပါ,1,Scam - Phishing
+payment အောင်မြင်ပါသည်,0,Normal - Legitimate Transaction
+order status စစ်ပေးပါ,0,Normal - Service Communication
+account ပြန်ရယူရန် verification code ပေးပါ,1,Scam - Account Takeover
+နေ့စဉ် gambling bonus ရယူရန် ယခုပဲ ဝင်ရောက်ပါ,1,Scam - Gambling
+limited offer ကို ရယူရန် အကောင့်ဖွင့်ပါ,1,Scam - Fake Promotion
+အချိန်တိုအတွင်း အမြတ်များရရှိမည့် investment program,1,Scam - Investment
+MMK ဆုငွေ ချက်ချင်းရယူနိုင်ပါသည်,1,Scam - Fake Reward
+ငွေအနည်းငယ်ရင်းနှီးပြီး နေ့စဉ်ဝင်ငွေရယူပါ,1,Scam - Investment
+delivery ဘယ်အချိန်လာမလဲ,0,Normal - Service Communication
+အခမဲ့ bonus နှင့် ဆုလက်ဆောင်များ ရယူနိုင်ပါသည်,1,Scam - Fake Reward
+ဘဏ်အကောင့် မပိတ်မီ login link ကိုဖွင့်ပါ,1,Scam - Phishing
+project file ပို့ပေးပါ,0,Normal - Work and Study
+နေ့စဉ် gambling bonus ရယူရန် ယခုပဲ ဝင်ရောက်ပါ,1,Scam - Gambling
+payment အောင်မြင်ပါသည်,0,Normal - Legitimate Transaction
+လုံခြုံရေးအတွက် login ပြန်လုပ်ပါ,1,Scam - Account Takeover
+security verification အတွက် ကိုယ်ရေးအချက်အလက် ဖြည့်ပါ,1,Scam - Phishing
+security verification အတွက် ကိုယ်ရေးအချက်အလက် ဖြည့်ပါ,1,Scam - Phishing
+delivery ဘယ်အချိန်လာမလဲ,0,Normal - Service Communication
+delivery ဘယ်အချိန်လာမလဲ,0,Normal - Service Communication
+ငွေလွှဲပြီးပါပြီ,0,Normal - Legitimate Transaction
+bill ဆောင်ပြီးပါပြီ,0,Normal - Legitimate Transaction
+ဒီ document ကို download လုပ်ပါ,0,Normal - Information Sharing
+နေကောင်းလား,0,Normal - General Conversation
+code ပို့ပေးပါအူး,0,Normal - Work and Study
+အထူး promotion အတွက် ယခုပဲ register လုပ်ပါ,1,Scam - Fake Promotion
+online job လုပ်ပြီး နေ့စဉ်ပိုက်ဆံရယူပါ,1,Scam - Job Scam
+bill ဆောင်ပြီးပါပြီ,0,Normal - Legitimate Transaction
+ဒီ research paper link ကိုဖတ်ကြည့်ပါ,0,Normal - Information Sharing
+ဒီ video link ပို့ပေးပါတယ်,0,Normal - Information Sharing
+နေ့စဉ် gambling bonus ရယူရန် ယခုပဲ ဝင်ရောက်ပါ,1,Scam - Gambling
+သင့် account verify လုပ်ရန် OTP နှင့် password ပေးပါ,1,Scam - Phishing
+သင့် account ပိတ်မခံရရန် အတည်ပြုပါ,1,Scam - Account Takeover
+သင့် account verify လုပ်ရန် OTP နှင့် password ပေးပါ,1,Scam - Phishing
+online job လုပ်ပြီး နေ့စဉ်ပိုက်ဆံရယူပါ,1,Scam - Job Scam
+သင့် account ပိတ်မခံရရန် အတည်ပြုပါ,1,Scam - Account Takeover
+သင့် account ပိတ်မခံရရန် အတည်ပြုပါ,1,Scam - Account Takeover
+online job လုပ်ပြီး နေ့စဉ်ပိုက်ဆံရယူပါ,1,Scam - Job Scam
+ကျေးဇူးပါ,0,Normal - General Conversation
+နောက်မှပြောမယ်,0,Normal - General Conversation
+payment အောင်မြင်ပါသည်,0,Normal - Legitimate Transaction
+ငွေလွှဲပြီးပါပြီ,0,Normal - Legitimate Transaction
+ဒီ video link ပို့ပေးပါတယ်,0,Normal - Information Sharing
+အိုကေ ရပါပြီ,0,Normal - General Conversation
+အလုပ်ရရန် registration fee ပေးသွင်းပါ,1,Scam - Job Scam
+အခမဲ့ Jili လှည့်ခွင့်များ ရရှိရန် link ကိုနှိပ်ပါ,1,Scam - Gambling
+order status စစ်ပေးပါ,0,Normal - Service Communication
+လောင်းကစားဂိမ်းတွင် ငွေသွင်းပြီး ဆုကြေးရယူပါ,1,Scam - Gambling
+MMK ဆုငွေ ချက်ချင်းရယူနိုင်ပါသည်,1,Scam - Fake Reward
+အာမခံအမြတ်ရရှိမည့် trading platform တွင်ပါဝင်ပါ,1,Scam - Investment
+ငွေလွှဲပြီးပါပြီ,0,Normal - Legitimate Transaction
+ဂုဏ်ယူပါတယ် သင်ဆုကြီး ရရှိထားပါသည် ရယူရန်ဝင်ပါ,1,Scam - Fake Reward
+limited offer ကို ရယူရန် အကောင့်ဖွင့်ပါ,1,Scam - Fake Promotion
+အိုကေ ရပါပြီ,0,Normal - General Conversation
+သင့်အတွက် အထူးဆုကြေး စောင့်နေပါသည်,1,Scam - Fake Reward
+သင့်အတွက် အထူးဆုကြေး စောင့်နေပါသည်,1,Scam - Fake Reward
+အိမ်မှအလုပ်လုပ်ပြီး ဝင်ငွေအများကြီးရယူနိုင်ပါသည်,1,Scam - Job Scam
+booking အတည်ပြုပြီးပါပြီ,0,Normal - Service Communication
+အခမဲ့ bonus နှင့် ဆုလက်ဆောင်များ ရယူနိုင်ပါသည်,1,Scam - Fake Reward
+အခမဲ့ bonus နှင့် ဆုလက်ဆောင်များ ရယူနိုင်ပါသည်,1,Scam - Fake Reward
+နောက်မှပြောမယ်,0,Normal - General Conversation
+ဂုဏ်ယူပါတယ် သင်ဆုကြီး ရရှိထားပါသည် ရယူရန်ဝင်ပါ,1,Scam - Fake Reward
+နေ့စဉ် gambling bonus ရယူရန် ယခုပဲ ဝင်ရောက်ပါ,1,Scam - Gambling
+ငွေအနည်းငယ်ရင်းနှီးပြီး နေ့စဉ်ဝင်ငွေရယူပါ,1,Scam - Investment
+ဂုဏ်ယူပါတယ် သင်ဆုကြီး ရရှိထားပါသည် ရယူရန်ဝင်ပါ,1,Scam - Fake Reward
+သင့် account ပိတ်မခံရရန် အတည်ပြုပါ,1,Scam - Account Takeover
+bill ဆောင်ပြီးပါပြီ,0,Normal - Legitimate Transaction
+နေကောင်းလား,0,Normal - General Conversation
+order status စစ်ပေးပါ,0,Normal - Service Communication
+ဒီ document ကို download လုပ်ပါ,0,Normal - Information Sharing
+အလုပ်ရရန် registration fee ပေးသွင်းပါ,1,Scam - Job Scam
+ယနေ့သာ ရရှိမည့် bonus အခွင့်အရေးကို မလွတ်ပါနှင့်,1,Scam - Fake Promotion
+အလုပ်ရရန် registration fee ပေးသွင်းပါ,1,Scam - Job Scam
+အိမ်မှအလုပ်လုပ်ပြီး ဝင်ငွေအများကြီးရယူနိုင်ပါသည်,1,Scam - Job Scam
+သင့် account ပိတ်မခံရရန် အတည်ပြုပါ,1,Scam - Account Takeover
+invoice ပို့ပေးပါ,0,Normal - Legitimate Transaction
+booking အတည်ပြုပြီးပါပြီ,0,Normal - Service Communication
+ကျေးဇူးပါ,0,Normal - General Conversation
+limited offer ကို ရယူရန် အကောင့်ဖွင့်ပါ,1,Scam - Fake Promotion
+ဂုဏ်ယူပါတယ် သင်ဆုကြီး ရရှိထားပါသည် ရယူရန်ဝင်ပါ,1,Scam - Fake Reward
+ဒီ document ကို download လုပ်ပါ,0,Normal - Information Sharing
+ဒီ website ကိုကြည့်ပါ https://example.com,0,Normal - Information Sharing
+Casino account ဖွင့်ပြီး free spin bonus ရယူလိုက်ပါ,1,Scam - Gambling
+အချိန်တိုအတွင်း အမြတ်များရရှိမည့် investment program,1,Scam - Investment
+invoice ပို့ပေးပါ,0,Normal - Legitimate Transaction
+ငွေလွှဲပြီးပါပြီ,0,Normal - Legitimate Transaction
+ယနေ့သာ ရရှိမည့် bonus အခွင့်အရေးကို မလွတ်ပါနှင့်,1,Scam - Fake Promotion
+code ပို့ပေးပါအူး,0,Normal - Work and Study
+ဒီ video link ပို့ပေးပါတယ်,0,Normal - Information Sharing
+Casino account ဖွင့်ပြီး free spin bonus ရယူလိုက်ပါ,1,Scam - Gambling
+order status စစ်ပေးပါ,0,Normal - Service Communication
+ယနေ့သာ ရရှိမည့် bonus အခွင့်အရေးကို မလွတ်ပါနှင့်,1,Scam - Fake Promotion
+အာမခံအမြတ်ရရှိမည့် trading platform တွင်ပါဝင်ပါ,1,Scam - Investment
+သင့် account ပိတ်မခံရရန် အတည်ပြုပါ,1,Scam - Account Takeover
+ငွေအနည်းငယ်ရင်းနှီးပြီး နေ့စဉ်ဝင်ငွေရယူပါ,1,Scam - Investment
+အချိန်တိုအတွင်း အမြတ်များရရှိမည့် investment program,1,Scam - Investment
+ဒီ website ကိုကြည့်ပါ https://example.com,0,Normal - Information Sharing
+payment အောင်မြင်ပါသည်,0,Normal - Legitimate Transaction
+Jili slot game အခမဲ့လှည့်ခွင့် ရယူပြီး ဆုကြီးများ အနိုင်ယူပါ,1,Scam - Gambling
+အချိန်တိုအတွင်း အမြတ်များရရှိမည့် investment program,1,Scam - Investment
+ဘဏ်အကောင့် မပိတ်မီ login link ကိုဖွင့်ပါ,1,Scam - Phishing
+နောက်မှပြောမယ်,0,Normal - General Conversation
+invoice ပို့ပေးပါ,0,Normal - Legitimate Transaction
+အချိန်တိုအတွင်း အမြတ်များရရှိမည့် investment program,1,Scam - Investment
+security verification အတွက် ကိုယ်ရေးအချက်အလက် ဖြည့်ပါ,1,Scam - Phishing
+အခမဲ့ bonus နှင့် ဆုလက်ဆောင်များ ရယူနိုင်ပါသည်,1,Scam - Fake Reward
+bill ဆောင်ပြီးပါပြီ,0,Normal - Legitimate Transaction
+Casino account ဖွင့်ပြီး free spin bonus ရယူလိုက်ပါ,1,Scam - Gambling
+project file ပို့ပေးပါ,0,Normal - Work and Study
+အခမဲ့ Jili လှည့်ခွင့်များ ရရှိရန် link ကိုနှိပ်ပါ,1,Scam - Gambling
+account ပြန်ရယူရန် verification code ပေးပါ,1,Scam - Account Takeover
+ဒီ research paper link ကိုဖတ်ကြည့်ပါ,0,Normal - Information Sharing
+security verification အတွက် ကိုယ်ရေးအချက်အလက် ဖြည့်ပါ,1,Scam - Phishing
+အလုပ်ရရန် registration fee ပေးသွင်းပါ,1,Scam - Job Scam
+ဒီ research paper link ကိုဖတ်ကြည့်ပါ,0,Normal - Information Sharing
+လောင်းကစားဂိမ်းတွင် ငွေသွင်းပြီး ဆုကြေးရယူပါ,1,Scam - Gambling
+ငွေလွှဲပြီးပါပြီ,0,Normal - Legitimate Transaction
+အထူး promotion အတွက် ယခုပဲ register လုပ်ပါ,1,Scam - Fake Promotion
+ဒီ website ကိုကြည့်ပါ https://example.com,0,Normal - Information Sharing
+အခမဲ့ bonus နှင့် ဆုလက်ဆောင်များ ရယူနိုင်ပါသည်,1,Scam - Fake Reward
+code ပို့ပေးပါအူး,0,Normal - Work and Study
+delivery ဘယ်အချိန်လာမလဲ,0,Normal - Service Communication
+ငွေအနည်းငယ်ရင်းနှီးပြီး နေ့စဉ်ဝင်ငွေရယူပါ,1,Scam - Investment
+လုံခြုံရေးအတွက် login ပြန်လုပ်ပါ,1,Scam - Account Takeover
+အချိန်တိုအတွင်း အမြတ်များရရှိမည့် investment program,1,Scam - Investment
+ဒီ website ကိုကြည့်ပါ https://example.com,0,Normal - Information Sharing
+order status စစ်ပေးပါ,0,Normal - Service Communication
+နေကောင်းလား,0,Normal - General Conversation
+ဒီ video link ပို့ပေးပါတယ်,0,Normal - Information Sharing
+assignment ပြီးပြီလား,0,Normal - Work and Study
+limited offer ကို ရယူရန် အကောင့်ဖွင့်ပါ,1,Scam - Fake Promotion
+အာမခံအမြတ်ရရှိမည့် trading platform တွင်ပါဝင်ပါ,1,Scam - Investment
+security verification အတွက် ကိုယ်ရေးအချက်အလက် ဖြည့်ပါ,1,Scam - Phishing
+နေ့စဉ် gambling bonus ရယူရန် ယခုပဲ ဝင်ရောက်ပါ,1,Scam - Gambling
+project file ပို့ပေးပါ,0,Normal - Work and Study
+delivery ဘယ်အချိန်လာမလဲ,0,Normal - Service Communication
+ကျေးဇူးပါ,0,Normal - General Conversation
+ဂုဏ်ယူပါတယ် သင်ဆုကြီး ရရှိထားပါသည် ရယူရန်ဝင်ပါ,1,Scam - Fake Reward
+အိမ်မှအလုပ်လုပ်ပြီး ဝင်ငွေအများကြီးရယူနိုင်ပါသည်,1,Scam - Job Scam
+အာမခံအမြတ်ရရှိမည့် trading platform တွင်ပါဝင်ပါ,1,Scam - Investment
+meeting ဘယ်အချိန်စမလဲ,0,Normal - Work and Study
+ငွေလွှဲပြီးပါပြီ,0,Normal - Legitimate Transaction
+ဒီ research paper link ကိုဖတ်ကြည့်ပါ,0,Normal - Information Sharing
+payment အောင်မြင်ပါသည်,0,Normal - Legitimate Transaction
+ယနေ့သာ ရရှိမည့် bonus အခွင့်အရေးကို မလွတ်ပါနှင့်,1,Scam - Fake Promotion
+security verification အတွက် ကိုယ်ရေးအချက်အလက် ဖြည့်ပါ,1,Scam - Phishing
+meeting ဘယ်အချိန်စမလဲ,0,Normal - Work and Study
+invoice ပို့ပေးပါ,0,Normal - Legitimate Transaction
+ဂုဏ်ယူပါတယ် သင်ဆုကြီး ရရှိထားပါသည် ရယူရန်ဝင်ပါ,1,Scam - Fake Reward
+အိမ်မှအလုပ်လုပ်ပြီး ဝင်ငွေအများကြီးရယူနိုင်ပါသည်,1,Scam - Job Scam
+ဒီ research paper link ကိုဖတ်ကြည့်ပါ,0,Normal - Information Sharing
+နေကောင်းလား,0,Normal - General Conversation
+order status စစ်ပေးပါ,0,Normal - Service Communication
+အိမ်မှအလုပ်လုပ်ပြီး ဝင်ငွေအများကြီးရယူနိုင်ပါသည်,1,Scam - Job Scam
+MMK ဆုငွေ ချက်ချင်းရယူနိုင်ပါသည်,1,Scam - Fake Reward
+အာမခံအမြတ်ရရှိမည့် trading platform တွင်ပါဝင်ပါ,1,Scam - Investment
+အခမဲ့ bonus နှင့် ဆုလက်ဆောင်များ ရယူနိုင်ပါသည်,1,Scam - Fake Reward
+Jili slot game အခမဲ့လှည့်ခွင့် ရယူပြီး ဆုကြီးများ အနိုင်ယူပါ,1,Scam - Gambling
+account ပြန်ရယူရန် verification code ပေးပါ,1,Scam - Account Takeover
+ဘဏ်အကောင့် မပိတ်မီ login link ကိုဖွင့်ပါ,1,Scam - Phishing
+ဒီ website ကိုကြည့်ပါ https://example.com,0,Normal - Information Sharing
+delivery ဘယ်အချိန်လာမလဲ,0,Normal - Service Communication
+ဘဏ်အကောင့် မပိတ်မီ login link ကိုဖွင့်ပါ,1,Scam - Phishing
+သင့် account ပိတ်မခံရရန် အတည်ပြုပါ,1,Scam - Account Takeover
+online job လုပ်ပြီး နေ့စဉ်ပိုက်ဆံရယူပါ,1,Scam - Job Scam
+နေကောင်းလား,0,Normal - General Conversation
+အာမခံအမြတ်ရရှိမည့် trading platform တွင်ပါဝင်ပါ,1,Scam - Investment
+security verification အတွက် ကိုယ်ရေးအချက်အလက် ဖြည့်ပါ,1,Scam - Phishing
+နောက်မှပြောမယ်,0,Normal - General Conversation
+MMK ဆုငွေ ချက်ချင်းရယူနိုင်ပါသည်,1,Scam - Fake Reward
+ဘဏ်အကောင့် မပိတ်မီ login link ကိုဖွင့်ပါ,1,Scam - Phishing
+အလုပ်ရရန် registration fee ပေးသွင်းပါ,1,Scam - Job Scam
+project file ပို့ပေးပါ,0,Normal - Work and Study
+online job လုပ်ပြီး နေ့စဉ်ပိုက်ဆံရယူပါ,1,Scam - Job Scam
+အိမ်မှအလုပ်လုပ်ပြီး ဝင်ငွေအများကြီးရယူနိုင်ပါသည်,1,Scam - Job Scam
+လုံခြုံရေးအတွက် login ပြန်လုပ်ပါ,1,Scam - Account Takeover
+booking အတည်ပြုပြီးပါပြီ,0,Normal - Service Communication
+Jili slot game အခမဲ့လှည့်ခွင့် ရယူပြီး ဆုကြီးများ အနိုင်ယူပါ,1,Scam - Gambling
+customer service ကိုဆက်သွယ်ချင်ပါတယ်,0,Normal - Service Communication
+ဒီ research paper link ကိုဖတ်ကြည့်ပါ,0,Normal - Information Sharing
+ဒီ document ကို download လုပ်ပါ,0,Normal - Information Sharing
+bill ဆောင်ပြီးပါပြီ,0,Normal - Legitimate Transaction
+code ပို့ပေးပါအူး,0,Normal - Work and Study
+limited offer ကို ရယူရန် အကောင့်ဖွင့်ပါ,1,Scam - Fake Promotion
+လုံခြုံရေးအတွက် login ပြန်လုပ်ပါ,1,Scam - Account Takeover
+သင့်အတွက် အထူးဆုကြေး စောင့်နေပါသည်,1,Scam - Fake Reward
+code ပို့ပေးပါအူး,0,Normal - Work and Study
+ငွေလွှဲပြီးပါပြီ,0,Normal - Legitimate Transaction
+အချိန်တိုအတွင်း အမြတ်များရရှိမည့် investment program,1,Scam - Investment
+အခမဲ့ Jili လှည့်ခွင့်များ ရရှိရန် link ကိုနှိပ်ပါ,1,Scam - Gambling
+ယနေ့သာ ရရှိမည့် bonus အခွင့်အရေးကို မလွတ်ပါနှင့်,1,Scam - Fake Promotion
+ငွေအနည်းငယ်ရင်းနှီးပြီး နေ့စဉ်ဝင်ငွေရယူပါ,1,Scam - Investment
+delivery ဘယ်အချိန်လာမလဲ,0,Normal - Service Communication
+ဒီ research paper link ကိုဖတ်ကြည့်ပါ,0,Normal - Information Sharing
+နေကောင်းလား,0,Normal - General Conversation
+assignment ပြီးပြီလား,0,Normal - Work and Study
+Jili slot game အခမဲ့လှည့်ခွင့် ရယူပြီး ဆုကြီးများ အနိုင်ယူပါ,1,Scam - Gambling
+အလုပ်ရရန် registration fee ပေးသွင်းပါ,1,Scam - Job Scam
+သင့် account verify လုပ်ရန် OTP နှင့် password ပေးပါ,1,Scam - Phishing
+လုံခြုံရေးအတွက် login ပြန်လုပ်ပါ,1,Scam - Account Takeover
+သင့် account ပိတ်မခံရရန် အတည်ပြုပါ,1,Scam - Account Takeover
+ယနေ့သာ ရရှိမည့် bonus အခွင့်အရေးကို မလွတ်ပါနှင့်,1,Scam - Fake Promotion
+order status စစ်ပေးပါ,0,Normal - Service Communication
+online job လုပ်ပြီး နေ့စဉ်ပိုက်ဆံရယူပါ,1,Scam - Job Scam
+project file ပို့ပေးပါ,0,Normal - Work and Study
+invoice ပို့ပေးပါ,0,Normal - Legitimate Transaction
+customer service ကိုဆက်သွယ်ချင်ပါတယ်,0,Normal - Service Communication
+meeting ဘယ်အချိန်စမလဲ,0,Normal - Work and Study
+ဘဏ်အကောင့် မပိတ်မီ login link ကိုဖွင့်ပါ,1,Scam - Phishing
+online job လုပ်ပြီး နေ့စဉ်ပိုက်ဆံရယူပါ,1,Scam - Job Scam
+Casino account ဖွင့်ပြီး free spin bonus ရယူလိုက်ပါ,1,Scam - Gambling
+customer service ကိုဆက်သွယ်ချင်ပါတယ်,0,Normal - Service Communication
+နေကောင်းလား,0,Normal - General Conversation
+အာမခံအမြတ်ရရှိမည့် trading platform တွင်ပါဝင်ပါ,1,Scam - Investment
+account ပြန်ရယူရန် verification code ပေးပါ,1,Scam - Account Takeover
+သင့် account verify လုပ်ရန် OTP နှင့် password ပေးပါ,1,Scam - Phishing
+သင့်အတွက် အထူးဆုကြေး စောင့်နေပါသည်,1,Scam - Fake Reward
+အထူး promotion အတွက် ယခုပဲ register လုပ်ပါ,1,Scam - Fake Promotion
+အိမ်မှအလုပ်လုပ်ပြီး ဝင်ငွေအများကြီးရယူနိုင်ပါသည်,1,Scam - Job Scam
+security verification အတွက် ကိုယ်ရေးအချက်အလက် ဖြည့်ပါ,1,Scam - Phishing
+အခမဲ့ Jili လှည့်ခွင့်များ ရရှိရန် link ကိုနှိပ်ပါ,1,Scam - Gambling
+အိုကေ ရပါပြီ,0,Normal - General Conversation
+အခမဲ့ bonus နှင့် ဆုလက်ဆောင်များ ရယူနိုင်ပါသည်,1,Scam - Fake Reward
+သင့် account ပိတ်မခံရရန် အတည်ပြုပါ,1,Scam - Account Takeover
+နေ့စဉ် gambling bonus ရယူရန် ယခုပဲ ဝင်ရောက်ပါ,1,Scam - Gambling
+code ပို့ပေးပါအူး,0,Normal - Work and Study
+meeting ဘယ်အချိန်စမလဲ,0,Normal - Work and Study
+Jili slot game အခမဲ့လှည့်ခွင့် ရယူပြီး ဆုကြီးများ အနိုင်ယူပါ,1,Scam - Gambling
+အလုပ်ရရန် registration fee ပေးသွင်းပါ,1,Scam - Job Scam
+အာမခံအမြတ်ရရှိမည့် trading platform တွင်ပါဝင်ပါ,1,Scam - Investment
+MMK ဆုငွေ ချက်ချင်းရယူနိုင်ပါသည်,1,Scam - Fake Reward
+assignment ပြီးပြီလား,0,Normal - Work and Study
+ဒီ website ကိုကြည့်ပါ https://example.com,0,Normal - Information Sharing
+bill ဆောင်ပြီးပါပြီ,0,Normal - Legitimate Transaction
+payment အောင်မြင်ပါသည်,0,Normal - Legitimate Transaction
+ကျေးဇူးပါ,0,Normal - General Conversation
+နောက်မှပြောမယ်,0,Normal - General Conversation
+meeting ဘယ်အချိန်စမလဲ,0,Normal - Work and Study
+project file ပို့ပေးပါ,0,Normal - Work and Study
+သင့် account verify လုပ်ရန် OTP နှင့် password ပေးပါ,1,Scam - Phishing
+limited offer ကို ရယူရန် အကောင့်ဖွင့်ပါ,1,Scam - Fake Promotion
+assignment ပြီးပြီလား,0,Normal - Work and Study
+project file ပို့ပေးပါ,0,Normal - Work and Study
+သင့် account verify လုပ်ရန် OTP နှင့် password ပေးပါ,1,Scam - Phishing
+project file ပို့ပေးပါ,0,Normal - Work and Study
+payment အောင်မြင်ပါသည်,0,Normal - Legitimate Transaction
+assignment ပြီးပြီလား,0,Normal - Work and Study
+ငွေအနည်းငယ်ရင်းနှီးပြီး နေ့စဉ်ဝင်ငွေရယူပါ,1,Scam - Investment
+ယနေ့သာ ရရှိမည့် bonus အခွင့်အရေးကို မလွတ်ပါနှင့်,1,Scam - Fake Promotion
+ဘဏ်အကောင့် မပိတ်မီ login link ကိုဖွင့်ပါ,1,Scam - Phishing
+သင့်အတွက် အထူးဆုကြေး စောင့်နေပါသည်,1,Scam - Fake Reward
+ယနေ့သာ ရရှိမည့် bonus အခွင့်အရေးကို မလွတ်ပါနှင့်,1,Scam - Fake Promotion
+ဒီ document ကို download လုပ်ပါ,0,Normal - Information Sharing
+ငွေလွှဲပြီးပါပြီ,0,Normal - Legitimate Transaction
+customer service ကိုဆက်သွယ်ချင်ပါတယ်,0,Normal - Service Communication
+invoice ပို့ပေးပါ,0,Normal - Legitimate Transaction
+အိုကေ ရပါပြီ,0,Normal - General Conversation
+အာမခံအမြတ်ရရှိမည့် trading platform တွင်ပါဝင်ပါ,1,Scam - Investment
+အထူး promotion အတွက် ယခုပဲ register လုပ်ပါ,1,Scam - Fake Promotion
+Casino account ဖွင့်ပြီး free spin bonus ရယူလိုက်ပါ,1,Scam - Gambling
+delivery ဘယ်အချိန်လာမလဲ,0,Normal - Service Communication
+လုံခြုံရေးအတွက် login ပြန်လုပ်ပါ,1,Scam - Account Takeover
+ကျေးဇူးပါ,0,Normal - General Conversation
+လောင်းကစားဂိမ်းတွင် ငွေသွင်းပြီး ဆုကြေးရယူပါ,1,Scam - Gambling
+limited offer ကို ရယူရန် အကောင့်ဖွင့်ပါ,1,Scam - Fake Promotion
+နေကောင်းလား,0,Normal - General Conversation
+အိုကေ ရပါပြီ,0,Normal - General Conversation
+ကျေးဇူးပါ,0,Normal - General Conversation
+project file ပို့ပေးပါ,0,Normal - Work and Study
+invoice ပို့ပေးပါ,0,Normal - Legitimate Transaction
+customer service ကိုဆက်သွယ်ချင်ပါတယ်,0,Normal - Service Communication
+သင့် account ပိတ်မခံရရန် အတည်ပြုပါ,1,Scam - Account Takeover
+လုံခြုံရေးအတွက် login ပြန်လုပ်ပါ,1,Scam - Account Takeover
+အလုပ်ရရန် registration fee ပေးသွင်းပါ,1,Scam - Job Scam
+order status စစ်ပေးပါ,0,Normal - Service Communication
+လုံခြုံရေးအတွက် login ပြန်လုပ်ပါ,1,Scam - Account Takeover
+ယနေ့သာ ရရှိမည့် bonus အခွင့်အရေးကို မလွတ်ပါနှင့်,1,Scam - Fake Promotion
+အိမ်မှအလုပ်လုပ်ပြီး ဝင်ငွေအများကြီးရယူနိုင်ပါသည်,1,Scam - Job Scam
+အာမခံအမြတ်ရရှိမည့် trading platform တွင်ပါဝင်ပါ,1,Scam - Investment
+အချိန်တိုအတွင်း အမြတ်များရရှိမည့် investment program,1,Scam - Investment
+Casino account ဖွင့်ပြီး free spin bonus ရယူလိုက်ပါ,1,Scam - Gambling
+order status စစ်ပေးပါ,0,Normal - Service Communication
+အာမခံအမြတ်ရရှိမည့် trading platform တွင်ပါဝင်ပါ,1,Scam - Investment
+လုံခြုံရေးအတွက် login ပြန်လုပ်ပါ,1,Scam - Account Takeover
+code ပို့ပေးပါအူး,0,Normal - Work and Study
+သင့်အတွက် အထူးဆုကြေး စောင့်နေပါသည်,1,Scam - Fake Reward
+အထူး promotion အတွက် ယခုပဲ register လုပ်ပါ,1,Scam - Fake Promotion
+အာမခံအမြတ်ရရှိမည့် trading platform တွင်ပါဝင်ပါ,1,Scam - Investment
+project file ပို့ပေးပါ,0,Normal - Work and Study
+online job လုပ်ပြီး နေ့စဉ်ပိုက်ဆံရယူပါ,1,Scam - Job Scam
+ဒီ document ကို download လုပ်ပါ,0,Normal - Information Sharing
+code ပို့ပေးပါအူး,0,Normal - Work and Study
+အိမ်မှအလုပ်လုပ်ပြီး ဝင်ငွေအများကြီးရယူနိုင်ပါသည်,1,Scam - Job Scam
+ဂုဏ်ယူပါတယ် သင်ဆုကြီး ရရှိထားပါသည် ရယူရန်ဝင်ပါ,1,Scam - Fake Reward
+ဂုဏ်ယူပါတယ် သင်ဆုကြီး ရရှိထားပါသည် ရယူရန်ဝင်ပါ,1,Scam - Fake Reward
+အချိန်တိုအတွင်း အမြတ်များရရှိမည့် investment program,1,Scam - Investment
+အချိန်တိုအတွင်း အမြတ်များရရှိမည့် investment program,1,Scam - Investment
+အခမဲ့ bonus နှင့် ဆုလက်ဆောင်များ ရယူနိုင်ပါသည်,1,Scam - Fake Reward
+ဒီ video link ပို့ပေးပါတယ်,0,Normal - Information Sharing
+Jili slot game အခမဲ့လှည့်ခွင့် ရယူပြီး ဆုကြီးများ အနိုင်ယူပါ,1,Scam - Gambling
+order status စစ်ပေးပါ,0,Normal - Service Communication
+အလုပ်ရရန် registration fee ပေးသွင်းပါ,1,Scam - Job Scam
+ဒီ document ကို download လုပ်ပါ,0,Normal - Information Sharing
+limited offer ကို ရယူရန် အကောင့်ဖွင့်ပါ,1,Scam - Fake Promotion
