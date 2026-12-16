@@ -1,0 +1,1024 @@
+{
+  "1": {
+    "learn": {
+      "en": "Recognize common online risks and build four habits that make it harder for someone to misuse your account.",
+      "mm": "အွန်လိုင်းအန္တရာယ်များကို ခွဲခြားသိရှိပြီး အကောင့်ကို အလွဲသုံးစားလုပ်ရန် ခက်ခဲစေမည့် လုံခြုံရေးအလေ့အကျင့် လေးခုကို လေ့လာပါ။"
+    },
+    "terms": [
+      {
+        "title": {
+          "en": "Cyber threat",
+          "mm": "ဆိုက်ဘာအန္တရာယ်"
+        },
+        "body": {
+          "en": "An action that may steal information, misuse an account or harm a device.",
+          "mm": "အချက်အလက်ခိုးယူရန်၊ အကောင့်ကို အလွဲသုံးစားလုပ်ရန် သို့မဟုတ် စက်ပစ္စည်းကို ထိခိုက်စေရန် ကြိုးစားမှု ဖြစ်ပါတယ်။"
+        },
+        "example": {
+          "en": "For example, a stranger tries to guess your password and enter your email account.",
+          "mm": "ဥပမာ၊ သူစိမ်းတစ်ဦးက သင့်စကားဝှက်ကို ခန့်မှန်းပြီး အီးမေးလ်အကောင့်ထဲ ဝင်ရန် ကြိုးစားတာမျိုးပါ။"
+        }
+      },
+      {
+        "title": {
+          "en": "Scam and social engineering",
+          "mm": "လိမ်လည်မှုနှင့် ယုံကြည်မှုကို အလွဲသုံးစားလုပ်ခြင်း"
+        },
+        "body": {
+          "en": "A scam uses a false story to get money or private information. Social engineering means using trust, fear or excitement to pressure someone into acting.",
+          "mm": "လိမ်လည်မှုဆိုတာ ငွေ သို့မဟုတ် ကိုယ်ရေးအချက်အလက် ရယူဖို့ ဇာတ်လမ်းအတု ပြောခြင်းပါ။ ယုံကြည်မှု၊ ကြောက်ရွံ့မှု သို့မဟုတ် စိတ်လှုပ်ရှားမှုကို အသုံးချပြီး တစ်စုံတစ်ယောက်ကို လုပ်ဆောင်စေတာကို လူမှုဆက်ဆံရေးမှတစ်ဆင့် လှည့်ဖြားခြင်းလို့ ဆိုပါတယ်။"
+        },
+        "example": {
+          "en": "A caller pretends to be from your bank, says your account will close today and asks for your one-time code.",
+          "mm": "ဖုန်းခေါ်သူက ဘဏ်ဝန်ထမ်းဟန်ဆောင်ပြီး ဒီနေ့အကောင့်ပိတ်မယ်လို့ ပြောကာ တစ်ကြိမ်သုံးအတည်ပြုကုဒ် တောင်းတာမျိုးပါ။"
+        }
+      }
+    ],
+    "habits": [
+      {
+        "title": {
+          "en": "Use a different password for each account.",
+          "mm": "အကောင့်တစ်ခုစီအတွက် မတူသော စကားဝှက်ကို သုံးပါ။"
+        },
+        "body": {
+          "en": "If one password is exposed, other accounts are less likely to be affected.",
+          "mm": "စကားဝှက်တစ်ခု ပေါက်ကြားသွားလျှင် အခြားအကောင့်များ ထိခိုက်နိုင်ခြေ လျော့နည်းပါတယ်။"
+        }
+      },
+      {
+        "title": {
+          "en": "Turn on two-step verification where available.",
+          "mm": "ရနိုင်သည့်အကောင့်များတွင် နှစ်ဆင့်အတည်ပြုစနစ်ကို ဖွင့်ပါ။"
+        },
+        "body": {
+          "en": "It asks for an extra check, such as a PIN, when someone signs in.",
+          "mm": "တစ်စုံတစ်ယောက် အကောင့်ဝင်သည့်အခါ PIN ကဲ့သို့ ထပ်မံစစ်ဆေးမှုတစ်ခု လိုအပ်စေပါတယ်။"
+        }
+      },
+      {
+        "title": {
+          "en": "Keep apps and devices updated.",
+          "mm": "အက်ပ်များနှင့် စက်ပစ္စည်းများကို အပ်ဒိတ်လုပ်ထားပါ။"
+        },
+        "body": {
+          "en": "Updates can fix security weaknesses. Install them through the device's normal settings or official app store.",
+          "mm": "အပ်ဒိတ်များက လုံခြုံရေးအားနည်းချက်များကို ပြင်ဆင်ပေးနိုင်ပါတယ်။ စက်၏ပုံမှန်ဆက်တင် သို့မဟုတ် တရားဝင်အက်ပ်စတိုးမှ အပ်ဒိတ်လုပ်ပါ။"
+        }
+      },
+      {
+        "title": {
+          "en": "Pause and verify unexpected messages.",
+          "mm": "မမျှော်လင့်သောစာများကို ခဏရပ်ပြီး သီးခြားစစ်ဆေးပါ။"
+        },
+        "body": {
+          "en": "Contact the person or organization using a number or app you already trust.",
+          "mm": "သိပြီးသား ယုံကြည်ရသည့် ဖုန်းနံပါတ် သို့မဟုတ် အက်ပ်ကို အသုံးပြုပြီး ပေးပို့သူ သို့မဟုတ် အဖွဲ့အစည်းကို ဆက်သွယ်စစ်ဆေးပါ။"
+        }
+      }
+    ],
+    "takeaway": {
+      "en": "Slow down when a message asks for money, a secret code or urgent action. Verify it through a separate trusted channel.",
+      "mm": "ငွေ၊ လျှို့ဝှက်ကုဒ် သို့မဟုတ် အမြန်လုပ်ဆောင်ရန် တောင်းဆိုသောစာကို ရလျှင် ခဏရပ်ပါ။ သီးခြားယုံကြည်ရသည့် လမ်းကြောင်းမှ စစ်ဆေးပါ။"
+    }
+  },
+  "2": {
+    "learn": {
+      "en": "Learn how six common scams sound, what warning signs to notice and how to check a request safely.",
+      "mm": "အဖြစ်များသော လိမ်လည်မှု ခြောက်မျိုး၏ ပုံစံ၊ သတိပြုရမည့် လက္ခဏာများနှင့် တောင်းဆိုချက်ကို လုံခြုံစွာ စစ်ဆေးနည်းကို လေ့လာပါ။"
+    },
+    "scams": [
+      {
+        "title": {
+          "en": "Bank and mobile wallet impersonation",
+          "mm": "ဘဏ်နှင့် မိုဘိုင်းပိုက်ဆံအိတ် အယောင်ဆောင်မှု"
+        },
+        "summary": {
+          "en": "A fake representative claims there is a problem with your account.",
+          "mm": "ကိုယ်စားလှယ်အတုက သင့်အကောင့်တွင် ပြဿနာရှိသည်ဟု ဆိုပါတယ်။"
+        },
+        "example": {
+          "en": "“Your wallet will be blocked. Tell me the code we just sent you.”",
+          "mm": "“သင့်ပိုက်ဆံအိတ် ပိတ်တော့မယ်။ ပို့လိုက်တဲ့ကုဒ်ကို ပြောပြပါ။”"
+        },
+        "signs": {
+          "en": [
+            "They ask for an OTP, PIN or password.",
+            "They threaten to block your account immediately.",
+            "They ask you to move money to a different account."
+          ],
+          "mm": [
+            "OTP၊ PIN သို့မဟုတ် စကားဝှက် တောင်းသည်။",
+            "အကောင့်ကို ချက်ချင်းပိတ်မည်ဟု ခြိမ်းခြောက်သည်။",
+            "ငွေကို အခြားအကောင့်သို့ လွှဲခိုင်းသည်။"
+          ]
+        },
+        "action": {
+          "en": "Do not share codes or send money. Open the official app yourself, or call the number printed on your bank card or statement.",
+          "mm": "ကုဒ်မပေးပါနှင့်၊ ငွေမလွှဲပါနှင့်။ တရားဝင်အက်ပ်ကို ကိုယ်တိုင်ဖွင့်ပါ၊ သို့မဟုတ် ကတ်/စာရင်းရှင်းတမ်းပေါ်ရှိ ဖုန်းနံပါတ်ကို ခေါ်ပါ။"
+        }
+      },
+      {
+        "title": {
+          "en": "Fake jobs and online tasks",
+          "mm": "အလုပ်အကိုင်နှင့် အွန်လိုင်းတာဝန် အတုများ"
+        },
+        "summary": {
+          "en": "A recruiter promises easy earnings but asks for money first.",
+          "mm": "အလုပ်ခေါ်သူက လွယ်ကူသောဝင်ငွေ ကတိပေးပြီး ငွေကြိုတောင်းပါတယ်။"
+        },
+        "example": {
+          "en": "“Pay a small deposit to unlock today's tasks and withdraw your pay.”",
+          "mm": "“ဒီနေ့အလုပ်တွေဖွင့်ပြီး လုပ်ခထုတ်ဖို့ အပ်ငွေနည်းနည်း အရင်ပေးပါ။”"
+        },
+        "signs": {
+          "en": [
+            "You must pay to get a job or release earnings.",
+            "The pay is unusually high for very little work.",
+            "The employer's identity cannot be checked independently."
+          ],
+          "mm": [
+            "အလုပ်ရရန် သို့မဟုတ် လုပ်ခထုတ်ရန် ငွေပေးရသည်။",
+            "အလုပ်နည်းနည်းအတွက် လုပ်ခအလွန်များသည်။",
+            "အလုပ်ရှင်၏ အချက်အလက်ကို သီးခြားစစ်ဆေးမရပါ။"
+          ]
+        },
+        "action": {
+          "en": "Do not pay a deposit. Look up the company using contact details you find independently and ask someone you trust if unsure.",
+          "mm": "အပ်ငွေမပေးပါနှင့်။ ကိုယ်တိုင်ရှာဖွေတွေ့ရှိသော ဆက်သွယ်ရန်အချက်အလက်ဖြင့် ကုမ္ပဏီကို စစ်ဆေးပါ။ မသေချာလျှင် ယုံကြည်ရသူကို မေးပါ။"
+        }
+      },
+      {
+        "title": {
+          "en": "Fake prizes",
+          "mm": "ဆုရသည်ဟု လိမ်လည်မှု"
+        },
+        "summary": {
+          "en": "A message says you won a prize you did not enter to win.",
+          "mm": "မပါဝင်ခဲ့သော ပြိုင်ပွဲတစ်ခုတွင် ဆုရသည်ဟု စာပို့လာပါတယ်။"
+        },
+        "example": {
+          "en": "“You have won a phone. Pay a release fee to claim it.”",
+          "mm": "“ဖုန်းတစ်လုံး ဆုရပါတယ်။ ဆုထုတ်ခ ပေးပြီး လာယူပါ။”"
+        },
+        "signs": {
+          "en": [
+            "You are asked to pay tax or a fee before receiving the prize.",
+            "The sender asks for card details or identity documents.",
+            "You cannot confirm the offer on the organizer's official page."
+          ],
+          "mm": [
+            "ဆုမရမီ အခွန် သို့မဟုတ် အခကြေးငွေ ပေးခိုင်းသည်။",
+            "ကတ်အချက်အလက် သို့မဟုတ် မှတ်ပုံတင်စာရွက် တောင်းသည်။",
+            "စီစဉ်သူ၏ တရားဝင်စာမျက်နှာတွင် အတည်မပြုနိုင်ပါ။"
+          ]
+        },
+        "action": {
+          "en": "Do not pay or send personal documents. Contact the organizer using details from its official website or app.",
+          "mm": "ငွေမပေးပါနှင့်၊ ကိုယ်ရေးစာရွက်စာတမ်း မပို့ပါနှင့်။ တရားဝင်ဝက်ဘ်ဆိုက် သို့မဟုတ် အက်ပ်ရှိ အချက်အလက်ဖြင့် စီစဉ်သူကို ဆက်သွယ်ပါ။"
+        }
+      },
+      {
+        "title": {
+          "en": "Delivery payment scams",
+          "mm": "ပစ္စည်းပို့ဆောင်ခ အယောင်ဆောင်မှု"
+        },
+        "summary": {
+          "en": "A fake delivery notice asks for a small fee or personal details.",
+          "mm": "ပစ္စည်းပို့စာအတုက အခကြေးငွေအနည်းငယ် သို့မဟုတ် ကိုယ်ရေးအချက်အလက် တောင်းပါတယ်။"
+        },
+        "example": {
+          "en": "“We could not deliver your parcel. Pay a redelivery fee today.”",
+          "mm": "“ပစ္စည်းပို့မရပါ။ ဒီနေ့ ပြန်ပို့ခ ပေးပါ။”"
+        },
+        "signs": {
+          "en": [
+            "You were not expecting a parcel.",
+            "The notice pressures you to pay quickly.",
+            "It requests card details or a one-time code."
+          ],
+          "mm": [
+            "ပစ္စည်းရောက်မည်ဟု မမျှော်လင့်ထားပါ။",
+            "အမြန်ငွေပေးရန် ဖိအားပေးသည်။",
+            "ကတ်အချက်အလက် သို့မဟုတ် တစ်ကြိမ်သုံးကုဒ် တောင်းသည်။"
+          ]
+        },
+        "action": {
+          "en": "Check your order in the seller's official app or contact the delivery company using a known number. Do not use contact details in the unexpected message.",
+          "mm": "ရောင်းသူ၏ တရားဝင်အက်ပ်တွင် အော်ဒါကို စစ်ဆေးပါ၊ သို့မဟုတ် သိပြီးသားဖုန်းနံပါတ်ဖြင့် ပို့ဆောင်ရေးကုမ္ပဏီကို ဆက်သွယ်ပါ။ မမျှော်လင့်သောစာထဲက အချက်အလက်ကို မသုံးပါနှင့်။"
+        }
+      },
+      {
+        "title": {
+          "en": "Investment scams",
+          "mm": "ရင်းနှီးမြှုပ်နှံမှု လိမ်လည်မှု"
+        },
+        "summary": {
+          "en": "Someone promises unusually high or guaranteed returns.",
+          "mm": "အမြတ်အလွန်များမည် သို့မဟုတ် သေချာပေါက်ရမည်ဟု တစ်စုံတစ်ယောက်က ကတိပေးပါတယ်။"
+        },
+        "example": {
+          "en": "“Send money today and our private group guarantees you will double it.”",
+          "mm": "“ဒီနေ့ ငွေပို့ပါ။ ကျွန်ုပ်တို့အဖွဲ့က နှစ်ဆပြန်ရမယ်လို့ အာမခံပါတယ်။”"
+        },
+        "signs": {
+          "en": [
+            "Returns are described as guaranteed or risk-free.",
+            "You are pressured to invest immediately or recruit friends.",
+            "The person cannot explain the investment through a regulated provider."
+          ],
+          "mm": [
+            "အမြတ်ကို သေချာပေါက်ရမည်၊ အန္တရာယ်မရှိဟု ဆိုသည်။",
+            "ချက်ချင်းရင်းနှီးမြှုပ်နှံရန် သို့မဟုတ် မိတ်ဆွေခေါ်ရန် ဖိအားပေးသည်။",
+            "တရားဝင်ဝန်ဆောင်မှုပေးသူမှတစ်ဆင့် စစ်ဆေးမရပါ။"
+          ]
+        },
+        "action": {
+          "en": "Do not transfer money based on a promise. Check the provider with the relevant financial regulator and discuss it with someone independent.",
+          "mm": "ကတိကိုယုံပြီး ငွေမလွှဲပါနှင့်။ သက်ဆိုင်ရာဘဏ္ဍာရေးကြီးကြပ်ရေးအဖွဲ့ထံ ဝန်ဆောင်မှုပေးသူကို စစ်ဆေးပြီး သီးခြားယုံကြည်ရသူနှင့် တိုင်ပင်ပါ။"
+        }
+      },
+      {
+        "title": {
+          "en": "Romance scams",
+          "mm": "အချစ်ရေးမှတစ်ဆင့် လိမ်လည်မှု"
+        },
+        "summary": {
+          "en": "A person builds an online relationship and later asks for money.",
+          "mm": "အွန်လိုင်းမှ ရင်းနှီးမှုတည်ဆောက်ပြီးနောက် ငွေတောင်းလာပါတယ်။"
+        },
+        "example": {
+          "en": "“I want to visit you, but I need you to pay an unexpected emergency fee.”",
+          "mm": "“လာတွေ့ချင်ပါတယ်။ ဒါပေမဲ့ အရေးပေါ်အခကြေးငွေကို အရင်ပေးပေးပါ။”"
+        },
+        "signs": {
+          "en": [
+            "They avoid meeting or verifying who they are.",
+            "They ask for emergency money, gift cards or account access.",
+            "They ask you to keep the relationship or payment secret."
+          ],
+          "mm": [
+            "တွေ့ဆုံရန် သို့မဟုတ် ကိုယ်ရေးအချက်အလက် အတည်ပြုရန် ရှောင်သည်။",
+            "အရေးပေါ်ငွေ၊ လက်ဆောင်ကတ် သို့မဟုတ် အကောင့်ဝင်ခွင့် တောင်းသည်။",
+            "ဆက်ဆံရေး သို့မဟုတ် ငွေပေးမှုကို လျှို့ဝှက်ထားခိုင်းသည်။"
+          ]
+        },
+        "action": {
+          "en": "Do not send money or share account details. Talk with someone you trust and verify the person's identity independently.",
+          "mm": "ငွေမပို့ပါနှင့်၊ အကောင့်အချက်အလက် မမျှဝေပါနှင့်။ ယုံကြည်ရသူနှင့် တိုင်ပင်ပြီး ထိုသူ၏အထောက်အထားကို သီးခြားစစ်ဆေးပါ။"
+        }
+      }
+    ],
+    "takeaway": {
+      "en": "A familiar logo or convincing story does not prove a request is genuine. Verify through a contact channel you find yourself.",
+      "mm": "ရင်းနှီးသောအမှတ်တံဆိပ် သို့မဟုတ် ယုံကြည်စရာဇာတ်လမ်းက တောင်းဆိုချက်မှန်ကန်ကြောင်း မသက်သေပြပါ။ ကိုယ်တိုင်ရှာထားသော ဆက်သွယ်ရေးလမ်းကြောင်းဖြင့် စစ်ဆေးပါ။"
+    }
+  },
+  "3": {
+    "learn": {
+      "en": "Understand how phishing works, notice suspicious messages and verify a link without opening it.",
+      "mm": "Phishing လှည့်ဖြားမှု ဘယ်လိုလုပ်ဆောင်သည်ကို နားလည်ပြီး သံသယဖြစ်ဖွယ်စာများကို သတိပြုကာ လင့်ခ်မဖွင့်ဘဲ စစ်ဆေးနည်းကို လေ့လာပါ။"
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "What phishing means",
+          "mm": "Phishing ဆိုတာဘာလဲ"
+        },
+        "meaning": {
+          "en": "Phishing is a fake message or page designed to make you reveal a password or code, send money, or install harmful software.",
+          "mm": "Phishing ဆိုတာ စကားဝှက်/ကုဒ် ပေးမိစေရန်၊ ငွေပို့မိစေရန် သို့မဟုတ် အန္တရာယ်ရှိသော အက်ပ်သွင်းမိစေရန် ပြုလုပ်ထားသည့် စာ သို့မဟုတ် စာမျက်နှာအတု ဖြစ်ပါတယ်။"
+        },
+        "example": {
+          "en": "Fictional example: “Your account will close today. Sign in now to keep it open.”",
+          "mm": "စိတ်ကူးယဉ်ဥပမာ - “ဒီနေ့ သင့်အကောင့်ပိတ်မယ်။ ဆက်သုံးနိုင်ဖို့ အခုဝင်ပါ။”"
+        },
+        "signs": {
+          "en": [
+            "A threat or deadline you did not expect.",
+            "A request for a password, PIN or OTP.",
+            "An unfamiliar link, sender or attachment."
+          ],
+          "mm": [
+            "မမျှော်လင့်ထားသော ခြိမ်းခြောက်မှု သို့မဟုတ် အချိန်ကန့်သတ်ချက်။",
+            "စကားဝှက်၊ PIN သို့မဟုတ် OTP တောင်းခြင်း။",
+            "မသိသောလင့်ခ်၊ ပေးပို့သူ သို့မဟုတ် ဖိုင်တွဲ။"
+          ]
+        },
+        "actions": {
+          "en": [
+            "Do not open the link or attachment.",
+            "Open the official app yourself or contact support using a number you already know.",
+            "HTTPS alone does not prove a website is genuine."
+          ],
+          "mm": [
+            "လင့်ခ် သို့မဟုတ် ဖိုင်တွဲကို မဖွင့်ပါနှင့်။",
+            "တရားဝင်အက်ပ်ကို ကိုယ်တိုင်ဖွင့်ပါ၊ သို့မဟုတ် သိပြီးသားဖုန်းနံပါတ်မှ အကူအညီဌာနကို ဆက်သွယ်ပါ။",
+            "HTTPS ရှိရုံဖြင့် ဝက်ဘ်ဆိုက်အစစ်ဖြစ်ကြောင်း မသေချာပါ။"
+          ]
+        }
+      }
+    ],
+    "takeaway": {
+      "en": "Check unexpected messages using the official app or contact details you already trust, not the message's link.",
+      "mm": "မမျှော်လင့်သောစာကို စာထဲကလင့်ခ်မသုံးဘဲ တရားဝင်အက်ပ် သို့မဟုတ် သိပြီးသားယုံကြည်ရသော ဆက်သွယ်ရန်အချက်အလက်ဖြင့် စစ်ဆေးပါ။"
+    }
+  },
+  "4": {
+    "learn": {
+      "en": "Learn what passwords, OTPs and two-step verification do, and how to keep login details private.",
+      "mm": "စကားဝှက်၊ OTP နှင့် နှစ်ဆင့်အတည်ပြုစနစ်တို့၏ အလုပ်လုပ်ပုံနှင့် အကောင့်ဝင်အချက်အလက်များကို လျှို့ဝှက်ထားနည်းကို လေ့လာပါ။"
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "Use unique passwords",
+          "mm": "မတူညီသော စကားဝှက်များ သုံးပါ"
+        },
+        "meaning": {
+          "en": "A password is a secret phrase used to access an account. Use a long, different one for every account. A password manager can help you remember them.",
+          "mm": "စကားဝှက်ဆိုတာ အကောင့်ဝင်ရန် သုံးသော လျှို့ဝှက်စကားလုံး ဖြစ်ပါတယ်။ အကောင့်တစ်ခုစီအတွက် ရှည်လျားပြီး မတူညီသော စကားဝှက် သုံးပါ။ မှတ်မိရန် စကားဝှက်စီမံသည့်အက်ပ်ကို သုံးနိုင်ပါတယ်။"
+        },
+        "example": {
+          "en": "If you reuse your email password on a shopping site, a leak there could put your email at risk too.",
+          "mm": "ဈေးဝယ်ဝက်ဘ်ဆိုက်တွင် အီးမေးလ်စကားဝှက်ကို ထပ်သုံးလျှင် ထိုဝက်ဘ်ဆိုက်မှ ပေါက်ကြားမှုကြောင့် အီးမေးလ်လည်း အန္တရာယ်ရှိနိုင်ပါတယ်။"
+        },
+        "actions": {
+          "en": [
+            "Use a unique password for each account.",
+            "Do not share passwords in chat or by phone.",
+            "Change a password if you think someone else knows it."
+          ],
+          "mm": [
+            "အကောင့်တိုင်းအတွက် စကားဝှက်မတူအောင် သုံးပါ။",
+            "ချတ် သို့မဟုတ် ဖုန်းမှ စကားဝှက် မမျှဝေပါနှင့်။",
+            "အခြားသူသိသွားသည်ဟု ထင်လျှင် စကားဝှက်ပြောင်းပါ။"
+          ]
+        },
+        "signs": {
+          "en": [
+            "You reuse the same password on several services.",
+            "You receive a sign-in alert you did not expect."
+          ],
+          "mm": [
+            "ဝန်ဆောင်မှုများစွာတွင် စကားဝှက်တစ်ခုတည်းကို ထပ်သုံးထားခြင်း။",
+            "မမျှော်လင့်ဘဲ အကောင့်ဝင်ကြောင်း သတိပေးချက် ရရှိခြင်း။"
+          ]
+        }
+      },
+      {
+        "title": {
+          "en": "Keep OTPs and PINs secret",
+          "mm": "OTP နှင့် PIN ကို လျှို့ဝှက်ထားပါ"
+        },
+        "meaning": {
+          "en": "An OTP is a one-time password: a temporary code for one sign-in or transaction. A PIN is a secret number. Neither should be given to a caller or chat contact.",
+          "mm": "OTP ဆိုတာ တစ်ကြိမ်သုံးစကားဝှက်ဖြစ်ပြီး အကောင့်ဝင်ရန် သို့မဟုတ် ငွေလွှဲရန် ယာယီအသုံးပြုသော ကုဒ်ပါ။ PIN ဆိုတာ လျှို့ဝှက်နံပါတ် ဖြစ်ပါတယ်။ ဖုန်းခေါ်သူ သို့မဟုတ် ချတ်မိတ်ဆွေကို မပေးပါနှင့်။"
+        },
+        "example": {
+          "en": "A caller says they need the code to stop a transfer. Sharing it may let them approve the transfer instead.",
+          "mm": "ငွေလွှဲမှုရပ်ရန် ကုဒ်လိုသည်ဟု ဖုန်းခေါ်သူက ပြောနိုင်ပါတယ်။ ကုဒ်ပေးလိုက်လျှင် ငွေလွှဲမှုကို အတည်ပြုပေးမိနိုင်ပါတယ်။"
+        },
+        "signs": {
+          "en": [
+            "Someone asks you to read back a code or PIN.",
+            "They claim to be support and say they need it to help you."
+          ],
+          "mm": [
+            "ကုဒ် သို့မဟုတ် PIN ကို ပြန်ပြောရန် တောင်းသည်။",
+            "အကူအညီပေးရန် လိုအပ်သည်ဟုဆိုပြီး ဝန်ထမ်းဟန်ဆောင်က တောင်းသည်။"
+          ]
+        },
+        "actions": {
+          "en": [
+            "Keep OTPs and PINs private, even from someone claiming to be support.",
+            "End the conversation and contact the provider using its official app or a number you already know."
+          ],
+          "mm": [
+            "အကူအညီဝန်ထမ်းဟု ဆိုသူကိုပင် OTP နှင့် PIN ကို မပေးပါနှင့်။",
+            "စကားပြောမှုကို ရပ်ပြီး တရားဝင်အက်ပ် သို့မဟုတ် သိပြီးသားဖုန်းနံပါတ်မှ ဝန်ဆောင်မှုပေးသူကို ဆက်သွယ်ပါ။"
+          ]
+        }
+      },
+      {
+        "title": {
+          "en": "Turn on two-step verification",
+          "mm": "နှစ်ဆင့်အတည်ပြုစနစ် ဖွင့်ပါ"
+        },
+        "meaning": {
+          "en": "Two-step verification adds another check, such as a PIN, after your password. It can make unauthorized sign-in harder.",
+          "mm": "နှစ်ဆင့်အတည်ပြုစနစ်က စကားဝှက်ပြီးနောက် PIN ကဲ့သို့ ထပ်ဆင့်စစ်ဆေးမှု ထည့်ပေးပါတယ်။ ခွင့်ပြုချက်မရှိဘဲ အကောင့်ဝင်ရန် ပိုခက်စေပါတယ်။"
+        },
+        "actions": {
+          "en": [
+            "Turn it on in account settings where available.",
+            "Do not approve a sign-in you did not start.",
+            "Keep recovery codes somewhere private and secure."
+          ],
+          "mm": [
+            "ရနိုင်ပါက အကောင့်ဆက်တင်တွင် ဖွင့်ထားပါ။",
+            "ကိုယ်တိုင်မစတင်သော အကောင့်ဝင်မှုကို အတည်မပြုပါနှင့်။",
+            "ပြန်လည်ရယူရေးကုဒ်များကို လုံခြုံပြီး လျှို့ဝှက်သောနေရာတွင် သိမ်းပါ။"
+          ]
+        },
+        "example": {
+          "en": "Fictional example: a sign-in approval appears on your phone while you are not trying to log in.",
+          "mm": "စိတ်ကူးယဉ်ဥပမာ - သင်အကောင့်ဝင်ရန် မကြိုးစားဘဲ ဖုန်းတွင် အတည်ပြုရန် တောင်းဆိုချက် ပေါ်လာပါတယ်။"
+        },
+        "signs": {
+          "en": [
+            "An approval request appears that you did not start.",
+            "Someone asks you to approve a sign-in to “stop a problem.”"
+          ],
+          "mm": [
+            "ကိုယ်တိုင်မစတင်သော အကောင့်ဝင်မှုကို အတည်ပြုရန် တောင်းဆိုချက် ပေါ်လာခြင်း။",
+            "ပြဿနာရပ်ရန်ဟုဆိုပြီး အကောင့်ဝင်မှုကို အတည်ပြုခိုင်းခြင်း။"
+          ]
+        }
+      }
+    ],
+    "takeaway": {
+      "en": "A legitimate support worker should not need you to tell them your password, OTP or PIN.",
+      "mm": "တရားဝင်အကူအညီဝန်ထမ်းတစ်ဦးက သင့်စကားဝှက်၊ OTP သို့မဟုတ် PIN ကို ပြောပြရန် မလိုအပ်ပါ။"
+    }
+  },
+  "5": {
+    "learn": {
+      "en": "Review Viber's account-protection settings and know what to do with suspicious messages.",
+      "mm": "Viber အကောင့်ကာကွယ်ရေး ဆက်တင်များနှင့် သံသယဖြစ်ဖွယ်စာရလျှင် လုပ်ဆောင်ရမည့်အချက်များကို လေ့လာပါ။"
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "Turn on 2-step verification",
+          "mm": "နှစ်ဆင့်အတည်ပြုစနစ် ဖွင့်ပါ"
+        },
+        "meaning": {
+          "en": "This Viber setting adds a six-digit PIN when your account is set up on a new device.",
+          "mm": "ဤ Viber ဆက်တင်သည် အကောင့်ကို စက်အသစ်တွင် အသုံးပြုချိန်၌ ဂဏန်းခြောက်လုံး PIN ထည့်သွင်းစေပါတယ်။"
+        },
+        "actions": {
+          "en": [
+            "In Viber, open More > Settings > Privacy > 2-step verification.",
+            "Choose a PIN you do not use elsewhere.",
+            "Add a recovery email and keep it secure. Menu names may change by version."
+          ],
+          "mm": [
+            "Viber တွင် More > Settings > Privacy > 2-step verification ကို ဖွင့်ပါ။",
+            "အခြားနေရာတွင် မသုံးသော PIN ကို ရွေးပါ။",
+            "ပြန်လည်ရယူရေး အီးမေးလ်ထည့်ပြီး လုံခြုံစွာ ထားပါ။ ဗားရှင်းအလိုက် မီနူးအမည် ကွာနိုင်ပါတယ်။"
+          ]
+        },
+        "example": {
+          "en": "Fictional example: a caller says they are helping set up Viber and asks you to read out the PIN sent to your phone.",
+          "mm": "စိတ်ကူးယဉ်ဥပမာ - Viber တပ်ဆင်ပေးမည်ဟုဆိုသူက ဖုန်းသို့ရောက်လာသော PIN ကို ဖတ်ပြရန် တောင်းပါတယ်။"
+        },
+        "signs": {
+          "en": [
+            "A contact asks for your verification code or PIN.",
+            "They contact you first and pressure you to act quickly."
+          ],
+          "mm": [
+            "ဆက်သွယ်လာသူက အတည်ပြုကုဒ် သို့မဟုတ် PIN တောင်းခြင်း။",
+            "သူတို့က အရင်ဆက်သွယ်ပြီး အမြန်လုပ်ရန် ဖိအားပေးခြင်း။"
+          ]
+        }
+      },
+      {
+        "title": {
+          "en": "Review spam protection",
+          "mm": "Spam ကာကွယ်ရေးကို စစ်ဆေးပါ"
+        },
+        "meaning": {
+          "en": "Viber may offer settings that help identify or filter unwanted messages. Availability and menu names can vary by app version.",
+          "mm": "Viber တွင် မလိုလားအပ်သောစာများကို ခွဲခြားရန် သို့မဟုတ် စစ်ထုတ်ရန် ကူညီသည့် ဆက်တင်များ ရှိနိုင်ပါတယ်။ ဗားရှင်းအလိုက် ရရှိမှုနှင့် မီနူးအမည် ကွာနိုင်ပါတယ်။"
+        },
+        "actions": {
+          "en": [
+            "Check More > Settings > Privacy for spam or message-filter options.",
+            "Only change settings inside the Viber app you opened yourself."
+          ],
+          "mm": [
+            "Spam သို့မဟုတ် စာစစ်ထုတ်သည့် ရွေးချယ်မှုအတွက် More > Settings > Privacy ကို စစ်ဆေးပါ။",
+            "ကိုယ်တိုင်ဖွင့်ထားသော Viber အက်ပ်အတွင်းရှိ ဆက်တင်ကိုသာ ပြောင်းပါ။"
+          ]
+        },
+        "example": {
+          "en": "Fictional example: an unexpected message tells you to install a separate app to filter Viber spam.",
+          "mm": "စိတ်ကူးယဉ်ဥပမာ - Viber spam စစ်ရန် အခြားအက်ပ်တစ်ခု သွင်းခိုင်းသော မမျှော်လင့်သည့်စာ ရရှိပါတယ်။"
+        },
+        "signs": {
+          "en": [
+            "A message asks you to install an app from a file or unfamiliar website.",
+            "The sender says the app needs access to messages or your screen."
+          ],
+          "mm": [
+            "ဖိုင် သို့မဟုတ် မသိသောဝက်ဘ်ဆိုက်မှ အက်ပ်သွင်းရန် စာက တောင်းခြင်း။",
+            "အက်ပ်က စာများ သို့မဟုတ် မျက်နှာပြင်ကို ဝင်ကြည့်ခွင့်လိုသည်ဟု ဆိုခြင်း။"
+          ]
+        }
+      },
+      {
+        "title": {
+          "en": "Report and block suspicious senders",
+          "mm": "သံသယဖြစ်ဖွယ် ပေးပို့သူကို တိုင်ကြားပြီး ပိတ်ဆို့ပါ"
+        },
+        "meaning": {
+          "en": "Reporting can help the platform review unwanted messages. Blocking prevents that account from contacting you through the same channel.",
+          "mm": "တိုင်ကြားခြင်းက မလိုလားအပ်သောစာကို ပလက်ဖောင်းက စစ်ဆေးနိုင်ရန် ကူညီပါတယ်။ ပိတ်ဆို့ခြင်းက ထိုအကောင့်မှ တူညီသောလမ်းကြောင်းဖြင့် ဆက်သွယ်ခြင်းကို တားဆီးပါတယ်။"
+        },
+        "actions": {
+          "en": [
+            "Use Viber's report-spam option when it is available.",
+            "Block the sender and do not forward the suspicious message.",
+            "If needed, contact Viber Support through the official app or website."
+          ],
+          "mm": [
+            "ရရှိပါက Viber ၏ report spam ရွေးချယ်မှုကို သုံးပါ။",
+            "ပေးပို့သူကို ပိတ်ဆို့ပြီး သံသယဖြစ်ဖွယ်စာကို ထပ်မပို့ပါနှင့်။",
+            "လိုအပ်ပါက တရားဝင်အက်ပ် သို့မဟုတ် ဝက်ဘ်ဆိုက်မှ Viber Support ကို ဆက်သွယ်ပါ။"
+          ]
+        },
+        "example": {
+          "en": "Fictional example: an unknown account sends repeated payment requests after you asked it to stop.",
+          "mm": "စိတ်ကူးယဉ်ဥပမာ - ရပ်ရန်ပြောပြီးနောက် မသိသောအကောင့်က ငွေတောင်းစာများ ထပ်ခါထပ်ခါ ပို့ပါတယ်။"
+        },
+        "signs": {
+          "en": [
+            "The sender asks for money, codes or private details.",
+            "The account sends unwanted messages or refuses to stop."
+          ],
+          "mm": [
+            "ပေးပို့သူက ငွေ၊ ကုဒ် သို့မဟုတ် ကိုယ်ရေးအချက်အလက် တောင်းခြင်း။",
+            "အကောင့်က မလိုလားသောစာများ ပို့ခြင်း သို့မဟုတ် ရပ်ရန်ပြောသော်လည်း မရပ်ခြင်း။"
+          ]
+        }
+      }
+    ],
+    "takeaway": {
+      "en": "Use settings you open yourself. Never give your verification code to someone who contacts you unexpectedly.",
+      "mm": "ကိုယ်တိုင်ဖွင့်ထားသော ဆက်တင်များကိုသာ သုံးပါ။ မမျှော်လင့်ဘဲ ဆက်သွယ်လာသူကို အတည်ပြုကုဒ် မပေးပါနှင့်။"
+    }
+  },
+  "6": {
+    "learn": {
+      "en": "Protect your phone, computer and private information, not only your messaging account.",
+      "mm": "စာပို့အကောင့်သာမက ဖုန်း၊ ကွန်ပျူတာနှင့် ကိုယ်ရေးအချက်အလက်များကိုပါ ကာကွယ်နည်းကို လေ့လာပါ။"
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "Install apps carefully",
+          "mm": "အက်ပ်များကို သတိထားသွင်းပါ"
+        },
+        "meaning": {
+          "en": "Malware is software made to harm a device or access information without permission.",
+          "mm": "Malware ဆိုတာ စက်ကို ထိခိုက်စေရန် သို့မဟုတ် ခွင့်ပြုချက်မရှိဘဲ အချက်အလက်ရယူရန် ပြုလုပ်ထားသော ဆော့ဖ်ဝဲ ဖြစ်ပါတယ်။"
+        },
+        "example": {
+          "en": "A stranger asks you to install a remote-control app so they can “fix” your bank account.",
+          "mm": "ဘဏ်အကောင့် “ပြင်ပေးမယ်” ဆိုပြီး သူစိမ်းတစ်ဦးက စက်ကို အဝေးမှထိန်းချုပ်နိုင်သော အက်ပ်သွင်းခိုင်းတာမျိုးပါ။"
+        },
+        "signs": {
+          "en": [
+            "An unknown person sends an app file or asks you to install a remote-control tool.",
+            "An app asks for permissions that do not match what it does."
+          ],
+          "mm": [
+            "မသိသူက အက်ပ်ဖိုင်ပို့ခြင်း သို့မဟုတ် အဝေးထိန်းအက်ပ် သွင်းခိုင်းခြင်း။",
+            "အက်ပ်၏လုပ်ဆောင်ချက်နှင့် မကိုက်ညီသော ခွင့်ပြုချက်များ တောင်းခြင်း။"
+          ]
+        },
+        "actions": {
+          "en": [
+            "Install apps from official stores or verified publishers.",
+            "Review app permissions and remove apps you do not recognize.",
+            "Do not let an unknown person control your screen."
+          ],
+          "mm": [
+            "တရားဝင်အက်ပ်စတိုး သို့မဟုတ် အတည်ပြုထားသော ထုတ်လုပ်သူထံမှ အက်ပ်သွင်းပါ။",
+            "အက်ပ်ခွင့်ပြုချက်များကို စစ်ဆေးပြီး မသိသောအက်ပ်များကို ဖယ်ရှားပါ။",
+            "မသိသူကို သင့်မျက်နှာပြင် ထိန်းချုပ်ခွင့် မပေးပါနှင့်။"
+          ]
+        }
+      },
+      {
+        "title": {
+          "en": "Update, lock and back up your device",
+          "mm": "စက်ကို အပ်ဒိတ်လုပ်၊ သော့ခတ်ပြီး အရန်သိမ်းပါ"
+        },
+        "meaning": {
+          "en": "Updates can fix known weaknesses. A screen lock and secure backup help protect your device and important files.",
+          "mm": "အပ်ဒိတ်များက သိရှိထားသော အားနည်းချက်များကို ပြင်ဆင်ပေးနိုင်ပါတယ်။ မျက်နှာပြင်သော့နှင့် လုံခြုံသော အရန်သိမ်းဆည်းမှုက စက်နှင့် အရေးကြီးဖိုင်များကို ကာကွယ်ပေးပါတယ်။"
+        },
+        "actions": {
+          "en": [
+            "Turn on automatic security updates when possible.",
+            "Use a screen lock that others cannot easily guess.",
+            "Back up important files to a trusted account or device."
+          ],
+          "mm": [
+            "ဖြစ်နိုင်ပါက လုံခြုံရေးအပ်ဒိတ် အလိုအလျောက်လုပ်ရန် ဖွင့်ပါ။",
+            "အခြားသူ ခန့်မှန်းရန်ခက်သော မျက်နှာပြင်သော့ကို သုံးပါ။",
+            "အရေးကြီးဖိုင်များကို ယုံကြည်ရသော အကောင့် သို့မဟုတ် စက်ထဲ အရန်သိမ်းပါ။"
+          ]
+        },
+        "example": {
+          "en": "Fictional example: a message says your phone is out of date and asks you to install an update from its file.",
+          "mm": "စိတ်ကူးယဉ်ဥပမာ - ဖုန်းဟောင်းနေပြီဟုဆိုသောစာက ပူးတွဲဖိုင်မှ အပ်ဒိတ်သွင်းခိုင်းပါတယ်။"
+        },
+        "signs": {
+          "en": [
+            "An update arrives as an unexpected attachment or app file.",
+            "A stranger asks you to disable security settings to install it."
+          ],
+          "mm": [
+            "မမျှော်လင့်သော ဖိုင်တွဲ သို့မဟုတ် အက်ပ်ဖိုင်အဖြစ် အပ်ဒိတ်ရောက်လာခြင်း။",
+            "အပ်ဒိတ်သွင်းရန် လုံခြုံရေးဆက်တင် ပိတ်ခိုင်းခြင်း။"
+          ]
+        }
+      },
+      {
+        "title": {
+          "en": "Limit personal information",
+          "mm": "ကိုယ်ရေးအချက်အလက်ကို ကန့်သတ်မျှဝေပါ"
+        },
+        "meaning": {
+          "en": "Information such as an identity card, home address or bank details can be misused if it reaches the wrong person.",
+          "mm": "မှတ်ပုံတင်၊ အိမ်လိပ်စာ သို့မဟုတ် ဘဏ်အချက်အလက်များသည် မသင့်တော်သူထံ ရောက်သွားလျှင် အလွဲသုံးစားလုပ်ခံရနိုင်ပါတယ်။"
+        },
+        "actions": {
+          "en": [
+            "Share private details only when needed and with an organization you verified.",
+            "Use mobile data or a trusted network for sensitive account activity.",
+            "Avoid entering private information on a page reached from an unexpected message."
+          ],
+          "mm": [
+            "လိုအပ်မှသာ သီးခြားစစ်ဆေးထားသော အဖွဲ့အစည်းနှင့် ကိုယ်ရေးအချက်အလက် မျှဝေပါ။",
+            "အကောင့်ဆိုင်ရာ အရေးကြီးလုပ်ဆောင်မှုအတွက် မိုဘိုင်းဒေတာ သို့မဟုတ် ယုံကြည်ရသောကွန်ရက်ကို သုံးပါ။",
+            "မမျှော်လင့်သောစာမှ ရောက်သွားသည့်စာမျက်နှာတွင် ကိုယ်ရေးအချက်အလက် မထည့်ပါနှင့်။"
+          ]
+        },
+        "example": {
+          "en": "Fictional example: a new contact asks for your identity-card photo and home address before explaining why.",
+          "mm": "စိတ်ကူးယဉ်ဥပမာ - အကြောင်းပြချက်မရှင်းဘဲ အဆက်အသွယ်အသစ်က မှတ်ပုံတင်ဓာတ်ပုံနှင့် အိမ်လိပ်စာ တောင်းပါတယ်။"
+        },
+        "signs": {
+          "en": [
+            "A stranger asks for identity or bank information without a clear need.",
+            "A request comes through an account you have not verified."
+          ],
+          "mm": [
+            "ရှင်းလင်းသောလိုအပ်ချက်မရှိဘဲ သူစိမ်းက မှတ်ပုံတင် သို့မဟုတ် ဘဏ်အချက်အလက် တောင်းခြင်း။",
+            "အတည်မပြုထားသောအကောင့်မှ တောင်းဆိုလာခြင်း။"
+          ]
+        }
+      }
+    ],
+    "takeaway": {
+      "en": "If a stranger asks you to install an app or share your screen, stop and verify the request with someone you trust.",
+      "mm": "သူစိမ်းက အက်ပ်သွင်းရန် သို့မဟုတ် မျက်နှာပြင်မျှဝေရန် တောင်းလျှင် ရပ်ပါ။ ယုံကြည်ရသူနှင့် တောင်းဆိုချက်ကို စစ်ဆေးပါ။"
+    }
+  },
+  "7": {
+    "learn": {
+      "en": "Learn why a familiar face or voice online may not be proof of identity, and how to check urgent requests.",
+      "mm": "အွန်လိုင်းတွင် ရင်းနှီးသောမျက်နှာ သို့မဟုတ် အသံရှိရုံဖြင့် အထောက်အထားမဖြစ်နိုင်သည့်အကြောင်းနှင့် အရေးပေါ်တောင်းဆိုချက်များကို စစ်ဆေးနည်းကို လေ့လာပါ။"
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "Copied accounts and impersonation",
+          "mm": "အကောင့်ကူးယူခြင်းနှင့် အယောင်ဆောင်ခြင်း"
+        },
+        "meaning": {
+          "en": "A scammer may copy a profile or take over a real account to pretend to be a relative, friend or official.",
+          "mm": "လိမ်လည်သူက ဆွေမျိုး၊ မိတ်ဆွေ သို့မဟုတ် ဝန်ထမ်းဟန်ဆောင်ရန် ပရိုဖိုင်ကူးယူခြင်း သို့မဟုတ် အကောင့်အစစ်ကို သိမ်းယူခြင်း ပြုလုပ်နိုင်ပါတယ်။"
+        },
+        "example": {
+          "en": "Fictional example: a “relative” messages from a new number and urgently asks for money, saying not to call.",
+          "mm": "စိတ်ကူးယဉ်ဥပမာ - နံပါတ်အသစ်မှ “ဆွေမျိုး” တစ်ဦးက ငွေအရေးပေါ်လိုသည်ဟု စာပို့ပြီး ဖုန်းမခေါ်ရန် ပြောပါတယ်။"
+        },
+        "signs": {
+          "en": [
+            "The request comes from a new number or unusual account.",
+            "They pressure you to act fast or keep it secret.",
+            "They avoid a voice or video call you initiate."
+          ],
+          "mm": [
+            "နံပါတ်အသစ် သို့မဟုတ် ပုံမှန်မဟုတ်သောအကောင့်မှ တောင်းဆိုသည်။",
+            "အမြန်လုပ်ရန် သို့မဟုတ် လျှို့ဝှက်ထားရန် ဖိအားပေးသည်။",
+            "သင်စတင်ခေါ်သော အသံ/ဗီဒီယိုခေါ်ဆိုမှုကို ရှောင်သည်။"
+          ]
+        },
+        "actions": {
+          "en": [
+            "Call the person using a number you already have, not the number in the message.",
+            "Ask a question only the real person would know, but do not rely on that alone.",
+            "Check with another trusted family member before sending money."
+          ],
+          "mm": [
+            "စာထဲကနံပါတ်မဟုတ်ဘဲ သိပြီးသားနံပါတ်ကို အသုံးပြုပြီး ခေါ်ပါ။",
+            "အစစ်သာသိနိုင်မည့် မေးခွန်းမေးပါ၊ သို့သော် ထိုနည်းတစ်ခုတည်းကို မယုံပါနှင့်။",
+            "ငွေမပို့မီ အခြားယုံကြည်ရသော မိသားစုဝင်နှင့် စစ်ဆေးပါ။"
+          ]
+        }
+      },
+      {
+        "title": {
+          "en": "AI-made voices and images",
+          "mm": "AI ဖြင့် ဖန်တီးထားသော အသံနှင့်ပုံများ"
+        },
+        "meaning": {
+          "en": "AI tools can imitate a voice or make convincing images and videos. A familiar voice or picture can be copied.",
+          "mm": "AI ကိရိယာများဖြင့် အသံတုပခြင်း၊ ယုံကြည်စရာကောင်းသော ပုံနှင့် ဗီဒီယိုများ ဖန်တီးခြင်း ပြုလုပ်နိုင်ပါတယ်။ ရင်းနှီးသောအသံ သို့မဟုတ် ဓာတ်ပုံကိုလည်း ကူးယူနိုင်ပါတယ်။"
+        },
+        "actions": {
+          "en": [
+            "Treat an unexpected request for money or codes as unverified.",
+            "Confirm using a separate trusted method, such as calling a known number.",
+            "Agree on a family check-in phrase if that is useful to your household."
+          ],
+          "mm": [
+            "ငွေ သို့မဟုတ် ကုဒ်တောင်းသော မမျှော်လင့်သည့် တောင်းဆိုချက်ကို မစစ်ဆေးရသေးဟု သဘောထားပါ။",
+            "သိပြီးသားနံပါတ်ကို ခေါ်ခြင်းကဲ့သို့ သီးခြားယုံကြည်ရသော နည်းဖြင့် အတည်ပြုပါ။",
+            "သင့်မိသားစုအတွက် အဆင်ပြေပါက အရေးပေါ်စစ်ဆေးရန် လျှို့ဝှက်စကားတစ်ခု သတ်မှတ်ပါ။"
+          ]
+        },
+        "example": {
+          "en": "Fictional example: you hear a familiar-sounding voice message asking for an urgent money transfer.",
+          "mm": "စိတ်ကူးယဉ်ဥပမာ - ရင်းနှီးသောအသံနှင့်တူသည့် အသံစာက ငွေအမြန်လွှဲရန် တောင်းပါတယ်။"
+        },
+        "signs": {
+          "en": [
+            "The request asks for money or a code urgently.",
+            "The person discourages you from calling back or checking with family."
+          ],
+          "mm": [
+            "ငွေ သို့မဟုတ် ကုဒ်ကို အရေးပေါ်တောင်းခြင်း။",
+            "ပြန်ခေါ်စစ်ဆေးခြင်း သို့မဟုတ် မိသားစုနှင့်တိုင်ပင်ခြင်းကို တားမြစ်ခြင်း။"
+          ]
+        }
+      }
+    ],
+    "takeaway": {
+      "en": "Verify the request, not just the voice, profile picture or video. Never let urgency replace a trusted check.",
+      "mm": "အသံ၊ ပရိုဖိုင်ပုံ သို့မဟုတ် ဗီဒီယိုကိုသာမက တောင်းဆိုချက်ကိုပါ စစ်ဆေးပါ။ အရေးပေါ်ဖြစ်သည်ဆိုခြင်းကြောင့် ယုံကြည်ရသောစစ်ဆေးမှုကို မကျော်ပါနှင့်။"
+    }
+  },
+  "8": {
+    "learn": {
+      "en": "Take practical steps based on what you shared or paid. Acting promptly can help limit further harm, but recovery is not guaranteed.",
+      "mm": "မျှဝေမိသောအချက်အလက် သို့မဟုတ် ပေးချေမိသောငွေအပေါ် မူတည်၍ လုပ်ဆောင်ရမည့်အချက်များကို လေ့လာပါ။ အမြန်လုပ်ဆောင်ခြင်းက ထပ်မံထိခိုက်မှုကို လျှော့ချနိုင်သော်လည်း ပြန်လည်ရရှိမည်ဟု အာမမခံနိုင်ပါ။"
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "If you sent money",
+          "mm": "ငွေပို့မိပါက"
+        },
+        "actions": {
+          "en": [
+            "Contact your bank or wallet provider through its official app or phone number as soon as possible.",
+            "Ask whether the payment can be stopped or reported. A reversal is not guaranteed.",
+            "Save the transaction details and messages."
+          ],
+          "mm": [
+            "ဘဏ် သို့မဟုတ် ပိုက်ဆံအိတ်ဝန်ဆောင်မှုကို တရားဝင်အက်ပ် သို့မဟုတ် ဖုန်းနံပါတ်မှ အမြန်ဆုံး ဆက်သွယ်ပါ။",
+            "ငွေပေးချေမှုကို ရပ်တန့်နိုင်/တိုင်ကြားနိုင်မလား မေးပါ။ ပြန်ရမည်ဟု အာမမခံနိုင်ပါ။",
+            "ငွေလွှဲအသေးစိတ်နှင့် စာများကို သိမ်းပါ။"
+          ]
+        },
+        "meaning": {
+          "en": "A fast report may give your bank or wallet provider a chance to review the payment, but money may not be recoverable.",
+          "mm": "အမြန်တိုင်ကြားခြင်းက ဘဏ် သို့မဟုတ် ပိုက်ဆံအိတ်ဝန်ဆောင်မှုက ငွေပေးချေမှုကို စစ်ဆေးရန် အခွင့်အရေးပေးနိုင်သော်လည်း ငွေပြန်မရနိုင်ပါ။"
+        },
+        "example": {
+          "en": "Fictional example: you paid for an item that the seller never sent.",
+          "mm": "စိတ်ကူးယဉ်ဥပမာ - ရောင်းသူက မပို့ပေးသော ပစ္စည်းအတွက် ငွေပေးမိပါတယ်။"
+        },
+        "signs": {
+          "en": [
+            "You notice a payment you did not intend or a seller disappears after payment.",
+            "Someone asks you to pay a fee before they can “recover” the money."
+          ],
+          "mm": [
+            "မရည်ရွယ်သော ငွေပေးချေမှု တွေ့ခြင်း သို့မဟုတ် ငွေရပြီးနောက် ရောင်းသူ ပျောက်သွားခြင်း။",
+            "ငွေ “ပြန်ယူ” ပေးရန် ကြိုတင်အခကြေးငွေ တောင်းခြင်း။"
+          ]
+        }
+      },
+      {
+        "title": {
+          "en": "If you shared a password or code",
+          "mm": "စကားဝှက် သို့မဟုတ် ကုဒ်ပေးမိပါက"
+        },
+        "actions": {
+          "en": [
+            "From a trusted device, change the affected password and any other account using the same one.",
+            "Sign out sessions you do not recognize and turn on two-step verification.",
+            "Contact the service provider through its official support channel."
+          ],
+          "mm": [
+            "ယုံကြည်ရသောစက်မှ ထိခိုက်သည့်အကောင့်နှင့် တူညီသောစကားဝှက်သုံးထားသည့် အခြားအကောင့်များကို ပြောင်းပါ။",
+            "မသိသောဝင်ရောက်မှုများကို ထွက်ပြီး နှစ်ဆင့်အတည်ပြုစနစ် ဖွင့်ပါ။",
+            "တရားဝင်အကူအညီလမ်းကြောင်းမှ ဝန်ဆောင်မှုပေးသူကို ဆက်သွယ်ပါ။"
+          ]
+        },
+        "meaning": {
+          "en": "A password or code can give someone access to your account or approve an action. Secure the account as soon as you can.",
+          "mm": "စကားဝှက် သို့မဟုတ် ကုဒ်ကြောင့် တစ်စုံတစ်ယောက်က သင့်အကောင့်ဝင်နိုင်သလို လုပ်ဆောင်ချက်တစ်ခုကို အတည်ပြုနိုင်ပါတယ်။ အမြန်ဆုံး အကောင့်ကို လုံခြုံအောင်လုပ်ပါ။"
+        },
+        "example": {
+          "en": "Fictional example: you told a caller a one-time code and then see a sign-in alert you did not start.",
+          "mm": "စိတ်ကူးယဉ်ဥပမာ - ဖုန်းခေါ်သူကို တစ်ကြိမ်သုံးကုဒ် ပြောမိပြီးနောက် ကိုယ်တိုင်မစတင်သော အကောင့်ဝင်မှု သတိပေးချက် တွေ့ရပါတယ်။"
+        },
+        "signs": {
+          "en": [
+            "An unknown sign-in, password-reset message or transaction appears.",
+            "A contact tells you to ignore account-security alerts."
+          ],
+          "mm": [
+            "မသိသောအကောင့်ဝင်မှု၊ စကားဝှက်ပြန်လည်သတ်မှတ်စာ သို့မဟုတ် ငွေလွှဲမှု ပေါ်လာခြင်း။",
+            "အကောင့်လုံခြုံရေးသတိပေးချက်ကို လျစ်လျူရှုရန် တစ်စုံတစ်ယောက်က ပြောခြင်း။"
+          ]
+        }
+      },
+      {
+        "title": {
+          "en": "If you installed an app or shared your screen",
+          "mm": "အက်ပ်သွင်းမိခြင်း သို့မဟုတ် မျက်နှာပြင်မျှဝေမိပါက"
+        },
+        "actions": {
+          "en": [
+            "End remote access. If you suspect harmful software, disconnect that device from the network.",
+            "Use a different trusted device to contact your bank and change account passwords.",
+            "Ask a trusted technician or official support service for help before using the affected device for sensitive activity."
+          ],
+          "mm": [
+            "အဝေးထိန်းဝင်ရောက်မှုကို ရပ်ပါ။ အန္တရာယ်ရှိသောဆော့ဖ်ဝဲရှိသည်ဟု သံသယရှိလျှင် ထိုစက်ကို ကွန်ရက်မှ ဖြုတ်ပါ။",
+            "အခြားယုံကြည်ရသောစက်ဖြင့် ဘဏ်ကိုဆက်သွယ်ပြီး အကောင့်စကားဝှက်များ ပြောင်းပါ။",
+            "ထိခိုက်နိုင်သောစက်ကို အရေးကြီးလုပ်ဆောင်မှုအတွက် မသုံးမီ ယုံကြည်ရသော နည်းပညာရှင် သို့မဟုတ် တရားဝင်အကူအညီဌာနထံ အကူအညီတောင်းပါ။"
+          ]
+        },
+        "meaning": {
+          "en": "An app with remote access may let another person see or control parts of your device.",
+          "mm": "အဝေးထိန်းအက်ပ်ကြောင့် အခြားသူက သင့်စက်၏ အချို့အစိတ်အပိုင်းကို မြင်နိုင် သို့မဟုတ် ထိန်းချုပ်နိုင်ပါတယ်။"
+        },
+        "example": {
+          "en": "Fictional example: someone asks you to share your screen while you open your banking app.",
+          "mm": "စိတ်ကူးယဉ်ဥပမာ - ဘဏ်အက်ပ်ဖွင့်ချိန်တွင် မျက်နှာပြင်မျှဝေရန် တစ်စုံတစ်ယောက်က တောင်းပါတယ်။"
+        },
+        "signs": {
+          "en": [
+            "You see an app you did not choose or unknown remote access.",
+            "The person asks you to keep the screen-sharing session open."
+          ],
+          "mm": [
+            "ကိုယ်တိုင်မရွေးချယ်ထားသော အက်ပ် သို့မဟုတ် မသိသောအဝေးထိန်းဝင်ရောက်မှု တွေ့ရခြင်း။",
+            "မျက်နှာပြင်မျှဝေမှုကို ဆက်ဖွင့်ထားရန် တောင်းခြင်း။"
+          ]
+        }
+      },
+      {
+        "title": {
+          "en": "Keep evidence and report",
+          "mm": "သက်သေသိမ်းဆည်းပြီး တိုင်ကြားပါ"
+        },
+        "actions": {
+          "en": [
+            "Save screenshots, sender details, dates and transaction records.",
+            "Report the account or message to the platform and relevant local authorities when appropriate.",
+            "Avoid anyone who asks for an upfront fee to recover your money."
+          ],
+          "mm": [
+            "ဖန်သားပြင်ဓာတ်ပုံ၊ ပေးပို့သူအချက်အလက်၊ ရက်စွဲနှင့် ငွေလွှဲမှတ်တမ်းများကို သိမ်းပါ။",
+            "သင့်လျော်ပါက ပလက်ဖောင်းနှင့် သက်ဆိုင်ရာဒေသအာဏာပိုင်ထံ တိုင်ကြားပါ။",
+            "ငွေပြန်ယူပေးမည်ဟုဆိုပြီး ကြိုတင်အခကြေးငွေတောင်းသူကို ရှောင်ပါ။"
+          ]
+        },
+        "meaning": {
+          "en": "Keeping records can help the platform, bank or authorities understand what happened.",
+          "mm": "မှတ်တမ်းများသိမ်းထားခြင်းက ပလက်ဖောင်း၊ ဘဏ် သို့မဟုတ် အာဏာပိုင်များ နားလည်စစ်ဆေးရန် ကူညီနိုင်ပါတယ်။"
+        },
+        "example": {
+          "en": "Fictional example: you save the chat, sender number and payment receipt before reporting the account.",
+          "mm": "စိတ်ကူးယဉ်ဥပမာ - အကောင့်ကို တိုင်ကြားမီ ချတ်၊ ပေးပို့သူနံပါတ်နှင့် ငွေလက်ခံဖြတ်ပိုင်းကို သိမ်းထားပါတယ်။"
+        },
+        "signs": {
+          "en": [
+            "A sender deletes messages or changes accounts after you question them.",
+            "A new contact promises guaranteed money recovery for an upfront fee."
+          ],
+          "mm": [
+            "မေးမြန်းပြီးနောက် ပေးပို့သူက စာများဖျက်ခြင်း သို့မဟုတ် အကောင့်ပြောင်းခြင်း။",
+            "အဆက်အသွယ်အသစ်က ကြိုတင်ငွေယူပြီး ငွေပြန်ရမည်ဟု အာမခံခြင်း။"
+          ]
+        }
+      }
+    ],
+    "takeaway": {
+      "en": "Ask your bank or the affected service for help through a contact method you find yourself. Do not pay a recovery agent upfront.",
+      "mm": "ကိုယ်တိုင်ရှာထားသော ဆက်သွယ်ရေးနည်းလမ်းမှ ဘဏ် သို့မဟုတ် သက်ဆိုင်ရာဝန်ဆောင်မှုထံ အကူအညီတောင်းပါ။ ငွေပြန်ယူပေးသူကို ကြိုတင်ငွေမပေးပါနှင့်။"
+    }
+  },
+  "9": {
+    "learn": {
+      "en": "Use ViberGuard as one source of guidance, protect private information and verify important requests independently.",
+      "mm": "ViberGuard ကို လမ်းညွှန်ရင်းမြစ်တစ်ခုအဖြစ်သာ သုံးပြီး ကိုယ်ရေးအချက်အလက်ကို ကာကွယ်ကာ အရေးကြီးတောင်းဆိုချက်များကို သီးခြားအတည်ပြုပါ။"
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "Before you analyze a message",
+          "mm": "စာကို မစစ်ဆေးမီ"
+        },
+        "meaning": {
+          "en": "ViberGuard checks message text for warning signs. Do not paste secrets or private account information into the scanner.",
+          "mm": "ViberGuard က စာသားထဲရှိ သတိထားရမည့်လက္ခဏာများကို စစ်ဆေးပေးပါတယ်။ လျှို့ဝှက်ကုဒ် သို့မဟုတ် ကိုယ်ရေးအကောင့်အချက်အလက်ကို စစ်ဆေးခန်းထဲ မထည့်ပါနှင့်။"
+        },
+        "actions": {
+          "en": [
+            "Copy the text without opening its links.",
+            "Remove passwords, OTPs, PINs, account numbers and personal details before pasting.",
+            "Never treat a scan result as proof that a link is safe."
+          ],
+          "mm": [
+            "လင့်ခ်မဖွင့်ဘဲ စာသားကို ကူးယူပါ။",
+            "မထည့်မီ စကားဝှက်၊ OTP၊ PIN၊ အကောင့်နံပါတ်နှင့် ကိုယ်ရေးအချက်အလက်များကို ဖယ်ရှားပါ။",
+            "စစ်ဆေးမှုရလဒ်ကို လင့်ခ်လုံခြုံကြောင်း သက်သေအဖြစ် မယူဆပါနှင့်။"
+          ]
+        },
+        "example": {
+          "en": "Fictional example: before pasting a message into the scanner, you remove the OTP and account number it contains.",
+          "mm": "စိတ်ကူးယဉ်ဥပမာ - စာကို စစ်ဆေးခန်းထဲ မထည့်မီ ပါဝင်နေသော OTP နှင့် အကောင့်နံပါတ်ကို ဖယ်ရှားပါတယ်။"
+        },
+        "signs": {
+          "en": [
+            "A message includes passwords, codes or account details that should stay private.",
+            "A request pressures you to click a link before checking the message."
+          ],
+          "mm": [
+            "စာထဲတွင် လျှို့ဝှက်ထားရမည့် စကားဝှက်၊ ကုဒ် သို့မဟုတ် အကောင့်အချက်အလက် ပါဝင်ခြင်း။",
+            "စာကို မစစ်ဆေးမီ လင့်ခ်နှိပ်ရန် ဖိအားပေးခြင်း။"
+          ]
+        }
+      },
+      {
+        "title": {
+          "en": "Understand the result",
+          "mm": "ရလဒ်ကို နားလည်ပါ"
+        },
+        "meaning": {
+          "en": "A warning can be wrong, and a normal or low-risk result cannot guarantee safety. The tool may not have enough evidence about a message or link.",
+          "mm": "သတိပေးချက် မှားနိုင်သလို ပုံမှန် သို့မဟုတ် အန္တရာယ်နည်းဟု ပြသသည့်ရလဒ်ကလည်း လုံခြုံကြောင်း အာမမခံပါ။ စာ သို့မဟုတ် လင့်ခ်နှင့်ပတ်သက်၍ အထောက်အထား မလုံလောက်နိုင်ပါတယ်။"
+        },
+        "actions": {
+          "en": [
+            "Read the explanation and safety guidance, not only the label.",
+            "Verify unexpected requests through an official app or a contact you already trust.",
+            "Ask someone you trust for help if you are unsure."
+          ],
+          "mm": [
+            "အမည်တပ်ထားသောရလဒ်သာမက ရှင်းလင်းချက်နှင့် လုံခြုံရေးအကြံပြုချက်ကိုပါ ဖတ်ပါ။",
+            "မမျှော်လင့်သော တောင်းဆိုချက်ကို တရားဝင်အက်ပ် သို့မဟုတ် သိပြီးသားယုံကြည်ရသူမှ စစ်ဆေးပါ။",
+            "မသေချာလျှင် ယုံကြည်ရသူထံ အကူအညီတောင်းပါ။"
+          ]
+        },
+        "example": {
+          "en": "Fictional example: the scanner shows low risk, but the sender still asks you to share an OTP.",
+          "mm": "စိတ်ကူးယဉ်ဥပမာ - စစ်ဆေးမှုက အန္တရာယ်နည်းဟု ပြသသော်လည်း ပေးပို့သူက OTP မျှဝေရန် ဆက်တောင်းပါတယ်။"
+        },
+        "signs": {
+          "en": [
+            "A low-risk result is treated as permission to share a code or pay.",
+            "The explanation says evidence is unavailable or incomplete."
+          ],
+          "mm": [
+            "အန္တရာယ်နည်းသောရလဒ်ကို ကုဒ်ပေးရန် သို့မဟုတ် ငွေပေးရန် ခွင့်ပြုချက်ဟု ယူဆခြင်း။",
+            "အထောက်အထား မရနိုင် သို့မဟုတ် မပြည့်စုံကြောင်း ရှင်းလင်းချက်တွင် ဖော်ပြခြင်း။"
+          ]
+        }
+      }
+    ],
+    "takeaway": {
+      "en": "ViberGuard can help you notice warning signs, but it cannot confirm that a message or link is safe. Verify before acting.",
+      "mm": "ViberGuard က သတိထားရမည့်လက္ခဏာများကို သိရှိရန် ကူညီနိုင်သော်လည်း စာ သို့မဟုတ် လင့်ခ်လုံခြုံကြောင်း အတည်မပြုနိုင်ပါ။ မလုပ်ဆောင်မီ စစ်ဆေးပါ။"
+    }
+  },
+  "10": {
+    "learn": {
+      "en": "Use this short checklist before replying, paying or sharing information.",
+      "mm": "စာပြန်ခြင်း၊ ငွေပေးခြင်း သို့မဟုတ် အချက်အလက်မျှဝေခြင်း မပြုမီ ဤစာရင်းတိုကို စစ်ဆေးပါ။"
+    },
+    "takeaway": {
+      "en": "If any answer raises concern, pause and verify through a separate trusted channel before you act.",
+      "mm": "အဖြေတစ်ခုခုကြောင့် စိုးရိမ်စရာရှိပါက လုပ်ဆောင်မှုကို ခဏရပ်ပြီး သီးခြားယုံကြည်ရသော လမ်းကြောင်းမှ အရင်စစ်ဆေးပါ။"
+    }
+  },
+  "quiz": {
+    "learn": {
+      "en": "Practice choosing a safe next step. An OTP is a one-time verification code; a PIN is a secret number. Never share either with someone who contacts you unexpectedly.",
+      "mm": "လုံခြုံသော နောက်တစ်ဆင့်ကို ရွေးချယ်လေ့ကျင့်ပါ။ OTP ဆိုတာ တစ်ကြိမ်သုံးအတည်ပြုကုဒ်၊ PIN ဆိုတာ လျှို့ဝှက်နံပါတ် ဖြစ်ပါတယ်။ မမျှော်လင့်ဘဲ ဆက်သွယ်လာသူကို နှစ်ခုလုံး မပေးပါနှင့်။"
+    }
+  }
+}

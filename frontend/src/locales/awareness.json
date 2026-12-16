@@ -1,0 +1,482 @@
+{
+  "topics": [
+    {
+      "id": "1",
+      "page": 2,
+      "title": {
+        "en": "Cybersecurity basics",
+        "mm": "ဆိုက်ဘာလုံခြုံရေး အခြေခံ"
+      },
+      "description": {
+        "en": "Cybersecurity protects devices, accounts, information and money from digital threats. Anyone can be targeted.",
+        "mm": "ဖုန်း၊ ကွန်ပျူတာ၊ အကောင့်၊ အချက်အလက်နှင့် ငွေကြေးကို အွန်လိုင်းအန္တရာယ်မှ ကာကွယ်ပါ။ မည်သူမဆို ပစ်မှတ်ဖြစ်နိုင်ပါတယ်။"
+      },
+      "sections": [
+        {
+          "en": [
+            "Cyber threat",
+            "An attempt to steal data, misuse an account or harm a device."
+          ],
+          "mm": [
+            "ဆိုက်ဘာအန္တရာယ်",
+            "အချက်အလက်ခိုးယူခြင်း၊ အကောင့်ကို အလွဲသုံးစားလုပ်ခြင်း သို့မဟုတ် စက်ပစ္စည်းကို ထိခိုက်စေခြင်း ဖြစ်ပါတယ်။"
+          ]
+        },
+        {
+          "en": [
+            "Scam and social engineering",
+            "A scam tricks you into giving money or information. Social engineering uses trust, fear or excitement to influence your decisions."
+          ],
+          "mm": [
+            "လိမ်လည်မှုနှင့် စိတ်ပိုင်းဆိုင်ရာ လှည့်ဖြားမှု",
+            "ငွေ သို့မဟုတ် အချက်အလက် ပေးမိစေရန် ယုံကြည်မှု၊ ကြောက်ရွံ့မှု သို့မဟုတ် စိတ်လှုပ်ရှားမှုကို အသုံးချတတ်ပါတယ်။"
+          ]
+        },
+        {
+          "en": [
+            "Your four safety habits",
+            "Use unique passwords, enable extra login protection, update your devices and check suspicious messages before acting."
+          ],
+          "mm": [
+            "လုံခြုံရေးအလေ့အကျင့်",
+            "အကောင့်တိုင်းအတွက် မတူညီသော စကားဝှက်သုံးပါ။ ထပ်ဆင့်အတည်ပြုစနစ် ဖွင့်ပါ။ စက်များကို အပ်ဒိတ်လုပ်ပြီး သံသယဖြစ်ဖွယ်စာများကို စစ်ဆေးပါ။"
+          ]
+        }
+      ],
+      "sources": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "2",
+      "page": 3,
+      "title": {
+        "en": "Common scam types",
+        "mm": "အဖြစ်များသော လိမ်လည်မှုများ"
+      },
+      "description": {
+        "en": "Scammers may contact you through Viber, SMS, social media, email or phone calls.",
+        "mm": "Viber၊ SMS၊ လူမှုကွန်ရက်၊ အီးမေးလ်နှင့် ဖုန်းခေါ်ဆိုမှုတို့မှ လိမ်လည်သူများ ဆက်သွယ်လာနိုင်ပါတယ်။"
+      },
+      "sections": [
+        {
+          "en": [
+            "Bank and mobile wallet scams",
+            "Someone claims your bank or mobile wallet is locked and asks for a PIN, OTP or payment. Open the official app yourself to verify."
+          ],
+          "mm": [
+            "ဘဏ်နှင့် မိုဘိုင်းပိုက်ဆံအိတ်",
+            "အကောင့်ပိတ်ထားသည်ဟု ဆိုပြီး PIN၊ OTP သို့မဟုတ် ငွေတောင်းနိုင်ပါတယ်။ တရားဝင်အက်ပ်ကို ကိုယ်တိုင်ဖွင့်ပြီး စစ်ဆေးပါ။"
+          ]
+        },
+        {
+          "en": [
+            "Fake job and task scams",
+            "A high-paying job or easy online task requires a deposit or fee before you can work or withdraw earnings. Verify the employer independently."
+          ],
+          "mm": [
+            "အလုပ်အကိုင်အတု",
+            "လစာမြင့်သော အလုပ် သို့မဟုတ် လွယ်ကူသော အွန်လိုင်းအလုပ်အတွက် ကြိုတင်ငွေ သို့မဟုတ် အခကြေးငွေ တောင်းနိုင်ပါတယ်။ အလုပ်ရှင်ကို သီးခြားစစ်ဆေးပါ။"
+          ]
+        },
+        {
+          "en": [
+            "Prize and delivery scams",
+            "A message says you won a prize or have a delivery waiting and demands a fee or personal details. Check with the genuine organization."
+          ],
+          "mm": [
+            "ဆုနှင့် ပစ္စည်းပို့ဆောင်မှု",
+            "ဆုရသည် သို့မဟုတ် ပစ္စည်းရောက်နေသည်ဟုဆိုပြီး ငွေ သို့မဟုတ် ကိုယ်ရေးအချက်အလက် တောင်းနိုင်ပါတယ်။ သက်ဆိုင်ရာ အဖွဲ့အစည်းကို တိုက်ရိုက်စစ်ဆေးပါ။"
+          ]
+        },
+        {
+          "en": [
+            "Investment and romance scams",
+            "A stranger builds trust, promises unusually high profits or asks for emergency financial help. Do not send money based on promises or pressure."
+          ],
+          "mm": [
+            "ရင်းနှီးမြှုပ်နှံမှုနှင့် အချစ်ရေး",
+            "သူစိမ်းက ယုံကြည်မှုရအောင်လုပ်ပြီး အမြတ်များစွာ ရမည်ဟု ကတိပေးနိုင်သလို အရေးပေါ်ငွေ တောင်းနိုင်ပါတယ်။ ကတိ သို့မဟုတ် ဖိအားကြောင့် ငွေမပို့ပါနှင့်။"
+          ]
+        }
+      ],
+      "sources": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "3",
+      "page": 4,
+      "title": {
+        "en": "Phishing and dangerous links",
+        "mm": "Phishing နှင့် အန္တရာယ်ရှိသော လင့်ခ်များ"
+      },
+      "description": {
+        "en": "Phishing uses deceptive messages or websites to obtain secrets or make you download harmful software.",
+        "mm": "Phishing သည် စာတိုနှင့် ဝက်ဘ်ဆိုက်အတုများဖြင့် လျှို့ဝှက်အချက်အလက် ရယူရန် သို့မဟုတ် အန္တရာယ်ရှိသော ဆော့ဖ်ဝဲ ဒေါင်းလုဒ်လုပ်မိစေရန် လှည့်ဖြားခြင်း ဖြစ်ပါတယ်။"
+      },
+      "sections": [
+        {
+          "en": [
+            "Red flags",
+            "Unexpected links, misspelled web addresses, urgent threats, requests for OTPs, unusual attachments and offers that seem too good to be true."
+          ],
+          "mm": [
+            "သတိပြုရမည့် လက္ခဏာများ",
+            "မမျှော်လင့်သော လင့်ခ်၊ စာလုံးပေါင်းမှားသော ဝက်ဘ်လိပ်စာ၊ အရေးပေါ် ခြိမ်းခြောက်မှု၊ OTP တောင်းခြင်း၊ ထူးဆန်းသော ဖိုင်နှင့် မယုံနိုင်လောက်အောင် ကောင်းသော ကမ်းလှမ်းချက်များကို သတိထားပါ။"
+          ]
+        },
+        {
+          "en": [
+            "Check without opening",
+            "Avoid tapping links or scanning unknown QR codes. Use a known official app, saved address or trusted contact number instead. HTTPS alone does not prove a site is safe."
+          ],
+          "mm": [
+            "မဖွင့်ဘဲ စစ်ဆေးရန်",
+            "လင့်ခ်နှင့် မသိသော QR ကုဒ်ကို မဖွင့်ပါနှင့်။ တရားဝင်အက်ပ်၊ သိပြီးသား လိပ်စာ သို့မဟုတ် ယုံကြည်ရသော ဖုန်းနံပါတ်ကို သုံးပါ။ HTTPS ရှိရုံဖြင့် လုံခြုံသည်ဟု မဆိုနိုင်ပါ။"
+          ]
+        },
+        {
+          "en": [
+            "Example: account warning",
+            "“Your account will be suspended. Verify now.” Do not follow the message link; independently check account status."
+          ],
+          "mm": [
+            "ဥပမာ",
+            "အကောင့်ပိတ်မည်ဟု ခြိမ်းခြောက်သောစာ ရပါက စာထဲက လင့်ခ်ကို မနှိပ်ဘဲ အကောင့်အခြေအနေကို သီးခြားစစ်ဆေးပါ။"
+          ]
+        }
+      ],
+      "sources": [
+        2,
+        4
+      ]
+    },
+    {
+      "id": "4",
+      "page": 5,
+      "title": {
+        "en": "Passwords and account login protection",
+        "mm": "စကားဝှက်နှင့် အကောင့်ဝင်ခြင်း လုံခြုံရေး"
+      },
+      "description": {
+        "en": "A strong login protects your account even when a scammer knows some personal information about you.",
+        "mm": "ခိုင်မာသော ဝင်ရောက်မှုကာကွယ်ရေးစနစ်သည် လိမ်လည်သူက ကိုယ်ရေးအချက်အလက်အချို့ သိထားသော်လည်း အကောင့်ကို ကာကွယ်ပေးနိုင်ပါတယ်။"
+      },
+      "sections": [
+        {
+          "en": [
+            "Strong passwords",
+            "Use a long, unique password for every account; aim for at least 16 characters when supported. A trusted password manager can generate and store them."
+          ],
+          "mm": [
+            "ခိုင်မာသော စကားဝှက်",
+            "အကောင့်တိုင်းအတွက် ရှည်လျားပြီး မတူညီသော စကားဝှက်ကို သုံးပါ။ စနစ်က ခွင့်ပြုပါက အနည်းဆုံး စာလုံး ၁၆ လုံး သုံးပါ။ ယုံကြည်ရသော စကားဝှက်စီမံပေးသည့် အက်ပ်ဖြင့် ဖန်တီးသိမ်းဆည်းနိုင်ပါတယ်။"
+          ]
+        },
+        {
+          "en": [
+            "OTP and PIN",
+            "An OTP is a temporary verification code. A PIN is a secret number. Never tell either to callers or chat contacts, even if they claim to work for a bank or Viber."
+          ],
+          "mm": [
+            "OTP နှင့် PIN",
+            "OTP သည် ယာယီအတည်ပြုကုဒ် ဖြစ်ပြီး PIN သည် လျှို့ဝှက်နံပါတ် ဖြစ်ပါတယ်။ ဘဏ် သို့မဟုတ် Viber ဝန်ထမ်းဟု ဆိုသူကိုပင် မပေးပါနှင့်။"
+          ]
+        },
+        {
+          "en": [
+            "Multi-factor authentication (MFA)",
+            "Turn on MFA where available. Prefer passkeys, security keys or authenticator apps when supported. Do not approve a login request you did not start."
+          ],
+          "mm": [
+            "ထပ်ဆင့်အတည်ပြုစနစ်",
+            "MFA ရရှိပါက ဖွင့်ထားပါ။ ရရှိလျှင် passkey၊ လုံခြုံရေးသော့ သို့မဟုတ် အတည်ပြုအက်ပ်ကို သုံးပါ။ ကိုယ်တိုင်မစတင်သော ဝင်ရောက်မှုကို အတည်မပြုပါနှင့်။"
+          ]
+        }
+      ],
+      "sources": [
+        1,
+        5
+      ]
+    },
+    {
+      "id": "5",
+      "page": 6,
+      "title": {
+        "en": "Viber account protection",
+        "mm": "Viber အကောင့် ကာကွယ်ရေး"
+      },
+      "description": {
+        "en": "Keep your messaging account protected and use built-in reporting tools when you receive a suspicious message.",
+        "mm": "အကောင့်ကို ကာကွယ်ထားပြီး သံသယဖြစ်ဖွယ်စာရလျှင် Viber ၏ တိုင်ကြားစနစ်ကို သုံးပါ။"
+      },
+      "sections": [
+        {
+          "en": [
+            "Enable 2-step verification",
+            "On your phone, go to Viber > More > Settings > Privacy > 2-step verification. Set a six-digit PIN and confirm your recovery email. Keep both secure."
+          ],
+          "mm": [
+            "နှစ်ဆင့် အတည်ပြုစနစ်",
+            "ဖုန်းရှိ Viber တွင် More > Settings > Privacy > 2-step verification ကို သွားပါ။ PIN ခြောက်လုံး သတ်မှတ်ပြီး ပြန်လည်ရယူရေး အီးမေးလ်ကို အတည်ပြုပါ။ နှစ်ခုလုံးကို လုံခြုံစွာ ထားပါ။"
+          ]
+        },
+        {
+          "en": [
+            "Enable spam protection",
+            "On a phone: More > Settings > Privacy > Auto spam check. On desktop: profile picture > Settings > Privacy and security > Spam protection. Menus may vary by version."
+          ],
+          "mm": [
+            "Spam ကာကွယ်ရေး",
+            "ဖုန်းတွင် More > Settings > Privacy > Auto spam check သို့ သွားပါ။ ကွန်ပျူတာတွင် ပရိုဖိုင်ပုံ > Settings > Privacy and security > Spam protection သို့ သွားပါ။ ဗားရှင်းအလိုက် မီနူး ကွာနိုင်ပါတယ်။"
+          ]
+        },
+        {
+          "en": [
+            "Report and block",
+            "Use the report-spam option when available. Otherwise contact official Viber Support with a screenshot showing the sender number. Block the sender; do not forward the message."
+          ],
+          "mm": [
+            "တိုင်ကြားပြီး ပိတ်ဆို့ရန်",
+            "Report spam ရှိပါက အသုံးပြုပါ။ မရှိပါက ပေးပို့သူဖုန်းနံပါတ် ပါသော ဖန်သားပြင်ဓာတ်ပုံနှင့်အတူ တရားဝင် Viber Support ကို ဆက်သွယ်ပါ။ ပေးပို့သူကို ပိတ်ဆို့ပြီး စာကို ထပ်မပို့ပါနှင့်။"
+          ]
+        }
+      ],
+      "sources": [
+        5,
+        6
+      ]
+    },
+    {
+      "id": "6",
+      "page": 7,
+      "title": {
+        "en": "Device Security and Online Privacy",
+        "mm": "စက်ပစ္စည်းနှင့် အွန်လိုင်းကိုယ်ရေး လုံခြုံရေး"
+      },
+      "description": {
+        "en": "Protect the information stored on your phone and computer, not just your messaging account.",
+        "mm": "ဖုန်းနှင့် ကွန်ပျူတာထဲ သိမ်းထားသော အချက်အလက်များကိုပါ ကာကွယ်ပါ။"
+      },
+      "sections": [
+        {
+          "en": [
+            "Malware and unknown apps",
+            "Install apps only from trusted official stores or verified publishers. Do not install APK files or remote-control apps sent by unknown people. Review app permissions."
+          ],
+          "mm": [
+            "အန္တရာယ်ရှိသော ဆော့ဖ်ဝဲ",
+            "တရားဝင်စတိုး သို့မဟုတ် အတည်ပြုထားသော ထုတ်လုပ်သူထံမှသာ အက်ပ်သွင်းပါ။ သူစိမ်းပို့သော APK နှင့် အဝေးထိန်းအက်ပ် မသွင်းပါနှင့်။ အက်ပ်၏ ခွင့်ပြုချက်များကို စစ်ဆေးပါ။"
+          ]
+        },
+        {
+          "en": [
+            "Updates, locks and backups",
+            "Enable automatic security updates, use a screen lock and back up important files securely. Never let a stranger control your screen."
+          ],
+          "mm": [
+            "အပ်ဒိတ်၊ မျက်နှာပြင်သော့နှင့် အရန်သိမ်းဆည်းမှု",
+            "လုံခြုံရေးအပ်ဒိတ် အလိုအလျောက်လုပ်ရန် ဖွင့်ပါ။ မျက်နှာပြင်သော့ သုံးပြီး အရေးကြီးဖိုင်များကို လုံခြုံစွာ အရန်သိမ်းပါ။ သူစိမ်းကို စက်ထိန်းချုပ်ခွင့် မပေးပါနှင့်။"
+          ]
+        },
+        {
+          "en": [
+            "Personal information and Wi-Fi",
+            "Avoid sharing ID images, bank details or home addresses in untrusted chats. Use mobile data or a trusted network for sensitive transactions."
+          ],
+          "mm": [
+            "ကိုယ်ရေးအချက်အလက်နှင့် Wi-Fi",
+            "မယုံကြည်ရသော ချတ်တွင် မှတ်ပုံတင်ဓာတ်ပုံ၊ ဘဏ်အချက်အလက်နှင့် အိမ်လိပ်စာ မမျှဝေပါနှင့်။ အရေးကြီးသော ငွေလွှဲမှုအတွက် မိုဘိုင်းဒေတာ သို့မဟုတ် ယုံကြည်ရသော ကွန်ရက်ကို သုံးပါ။"
+          ]
+        }
+      ],
+      "sources": [
+        1,
+        7
+      ]
+    },
+    {
+      "id": "7",
+      "page": 8,
+      "title": {
+        "en": "Impersonation and AI scams",
+        "mm": "ဟန်ဆောင်လိမ်လည်မှုနှင့် AI"
+      },
+      "description": {
+        "en": "A familiar profile picture, voice or video is not enough to prove who is contacting you.",
+        "mm": "ရင်းနှီးသော ပရိုဖိုင်ပုံ၊ အသံ သို့မဟုတ် ဗီဒီယို ရှိရုံဖြင့် အထောက်အထားကို အတည်မပြုနိုင်ပါ။"
+      },
+      "sections": [
+        {
+          "en": [
+            "Fake friends and officials",
+            "A criminal may use a copied profile or a compromised account to request urgent money. Call the person using a number you already know."
+          ],
+          "mm": [
+            "မိတ်ဆွေ သို့မဟုတ် အရာရှိဟု ဟန်ဆောင်ခြင်း",
+            "ပရိုဖိုင်ကူးထားသော သို့မဟုတ် သိမ်းယူထားသော အကောင့်မှ အရေးပေါ်ငွေ တောင်းနိုင်ပါတယ်။ သိပြီးသား ဖုန်းနံပါတ်ကို ခေါ်ပါ။"
+          ]
+        },
+        {
+          "en": [
+            "AI-generated voices and images",
+            "AI can imitate voices, generate images or create convincing fake videos. Verify unexpected requests through a separate trusted channel."
+          ],
+          "mm": [
+            "AI အသံနှင့် ရုပ်ပုံ",
+            "AI ဖြင့် အသံတုပြီး ရုပ်ပုံနှင့် ဗီဒီယိုအတု ဖန်တီးနိုင်ပါတယ်။ မမျှော်လင့်သော တောင်းဆိုမှုကို ယုံကြည်ရသော သီးခြားလမ်းကြောင်းမှ အတည်ပြုပါ။"
+          ]
+        },
+        {
+          "en": [
+            "Family safety rule",
+            "Agree that urgent financial requests must be confirmed by a trusted phone call or in person. Ask a family member for help if you are unsure."
+          ],
+          "mm": [
+            "မိသားစု လုံခြုံရေးစည်းကမ်း",
+            "အရေးပေါ် ငွေတောင်းလျှင် ယုံကြည်ရသော ဖုန်းခေါ်ဆိုမှု သို့မဟုတ် လူချင်းတွေ့ဆုံပြီး အတည်ပြုရန် သဘောတူထားပါ။ မသေချာလျှင် မိသားစုကို အကူအညီတောင်းပါ။"
+          ]
+        }
+      ],
+      "sources": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "8",
+      "page": 9,
+      "title": {
+        "en": "What to do if you are scammed",
+        "mm": "လိမ်လည်ခံရပါက လုပ်ဆောင်ရန်"
+      },
+      "description": {
+        "en": "Act quickly, but calmly. The next step depends on what information or access you gave away.",
+        "mm": "စိတ်အေးအေးထားပြီး အမြန်လုပ်ဆောင်ပါ။ ပေးမိသော အချက်အလက် သို့မဟုတ် ဝင်ရောက်ခွင့်ပေါ် မူတည်ပြီး ဆက်လုပ်ပါ။"
+      },
+      "sections": [
+        {
+          "en": [
+            "If you sent money",
+            "Contact your bank or mobile wallet through its official support channel immediately. Report the transaction and ask whether it can be stopped or reversed. Recovery is not guaranteed."
+          ],
+          "mm": [
+            "ငွေပို့ပြီးပါက",
+            "ဘဏ် သို့မဟုတ် မိုဘိုင်းပိုက်ဆံအိတ်၏ တရားဝင်ဝန်ဆောင်မှုကို ချက်ချင်းဆက်သွယ်ပါ။ ငွေလွှဲမှုကို တိုင်ကြားပြီး ရပ်ဆိုင်းနိုင်၊ ပြန်ရနိုင်ခြင်း ရှိမရှိ မေးပါ။ ငွေပြန်ရမည်ဟု အာမမခံနိုင်ပါ။"
+          ]
+        },
+        {
+          "en": [
+            "If you shared a password or OTP",
+            "Use a trusted device to change affected passwords and any reused passwords. Sign out unfamiliar sessions, enable MFA and contact the account provider."
+          ],
+          "mm": [
+            "စကားဝှက် သို့မဟုတ် OTP ပေးမိပါက",
+            "စိတ်ချရသော စက်မှ သက်ဆိုင်ရာ စကားဝှက်များနှင့် ထပ်တူသုံးထားသော စကားဝှက်များ ပြောင်းပါ။ မသိသော ချိတ်ဆက်မှုများမှ ထွက်ပါ။ MFA ဖွင့်ပြီး အကောင့်ဝန်ဆောင်မှုဌာနကို ဆက်သွယ်ပါ။"
+          ]
+        },
+        {
+          "en": [
+            "If you installed a suspicious app",
+            "Disconnect the affected device from the network if remote access or malware is suspected. Use a different trusted device for financial and account recovery. Seek trusted technical help."
+          ],
+          "mm": [
+            "သံသယဖြစ်ဖွယ် အက်ပ်သွင်းမိပါက",
+            "အဝေးမှ ထိန်းချုပ်မှု သို့မဟုတ် အန္တရာယ်ရှိသော ဆော့ဖ်ဝဲရှိသည်ဟု သံသယရှိလျှင် စက်ကို ကွန်ရက်မှ ဖြုတ်ပါ။ အကောင့်နှင့် ငွေကြေး ပြန်လည်ရယူရန် အခြားစိတ်ချရသော စက်ကို သုံးပြီး ယုံကြည်ရသော နည်းပညာအကူအညီ တောင်းပါ။"
+          ]
+        },
+        {
+          "en": [
+            "Save evidence and report",
+            "Keep screenshots, sender details, dates and transaction records. Report to the platform and relevant local authorities when appropriate. Avoid anyone demanding a fee to recover your money."
+          ],
+          "mm": [
+            "သက်သေသိမ်းဆည်းပြီး တိုင်ကြားရန်",
+            "ဖန်သားပြင်ဓာတ်ပုံ၊ ပေးပို့သူ အချက်အလက်၊ ရက်စွဲနှင့် ငွေလွှဲမှတ်တမ်းကို သိမ်းပါ။ သက်ဆိုင်ရာ ပလက်ဖောင်းနှင့် ဒေသအာဏာပိုင်ထံ လိုအပ်သလို တိုင်ကြားပါ။ ငွေပြန်ယူပေးမည်ဟုဆိုပြီး အခကြေးငွေတောင်းသူကို ရှောင်ပါ။"
+          ]
+        }
+      ],
+      "sources": [
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "9",
+      "page": 10,
+      "title": {
+        "en": "Using ViberGuard safely",
+        "mm": "ViberGuard ကို လုံခြုံစွာ အသုံးပြုရန်"
+      },
+      "description": {
+        "en": "ViberGuard is a scam-awareness and message analysis aid, not a guarantee that a message is safe.",
+        "mm": "ViberGuard သည် သံသယဖြစ်ဖွယ်စာကို စစ်ဆေးရာတွင် ကူညီပေးပါတယ်။ စာလုံခြုံကြောင်း အာမမခံပါ။"
+      },
+      "sections": [
+        {
+          "en": [
+            "Before analysis",
+            "Copy the suspicious message without opening its links. Remove passwords, OTPs, PINs, account numbers and private details before pasting the text into ViberGuard."
+          ],
+          "mm": [
+            "မစစ်ဆေးမီ",
+            "လင့်ခ်မဖွင့်ဘဲ စာကို ကူးယူပါ။ ဤအက်ပ်ထဲ မထည့်မီ စကားဝှက်၊ OTP၊ PIN၊ အကောင့်နံပါတ်နှင့် ကိုယ်ရေးအချက်အလက်များကို ဖယ်ရှားပါ။"
+          ]
+        },
+        {
+          "en": [
+            "Understand the result",
+            "Review the warning signs and suggested precautions. A normal or low-risk result does not prove safety, and a scam warning may sometimes be wrong. Verify independently before taking action."
+          ],
+          "mm": [
+            "ရလဒ်ကို နားလည်ရန်",
+            "သတိပေးချက်နှင့် လုံခြုံရေးအကြံပြုချက်များကို ဖတ်ပါ။ အန္တရာယ်နည်းဟု ပြသသော်လည်း လုံခြုံသည်ဟု မဆိုနိုင်ပါ။ လိမ်လည်မှုသတိပေးချက်လည်း မှားနိုင်ပါတယ်။ မလုပ်ဆောင်မီ သီးခြားစစ်ဆေးပါ။"
+          ]
+        },
+        {
+          "en": [
+            "Technical and Elderly modes",
+            "Use Technical mode for more detailed analysis, or Elderly mode for easier-to-read warnings. If unsure, consult someone you trust before responding."
+          ],
+          "mm": [
+            "ပြသပုံ နှစ်မျိုး",
+            "အသေးစိတ်ရလဒ်အတွက် နည်းပညာပုံစံ၊ ဖတ်ရလွယ်သော သတိပေးချက်အတွက် သက်ကြီးရွယ်အိုပုံစံကို သုံးပါ။ မသေချာလျှင် ယုံကြည်ရသူထံ အကူအညီတောင်းပါ။"
+          ]
+        }
+      ],
+      "sources": []
+    },
+    {
+      "id": "10",
+      "page": 11,
+      "title": {
+        "en": "Safety Checklist",
+        "mm": "လုံခြုံရေး စစ်ဆေးစာရင်း"
+      },
+      "description": {
+        "en": "Before responding to an unexpected message, ask these questions. If something feels wrong, verify it first.",
+        "mm": "မမျှော်လင့်သောစာကို မတုံ့ပြန်မီ အချက်များကို စစ်ဆေးပါ။ သံသယရှိပါက အရင် အတည်ပြုပါ။"
+      },
+      "sections": [],
+      "sources": [
+        1,
+        2,
+        4
+      ]
+    }
+  ],
+  "references": [
+    "https://www.cisa.gov/sites/default/files/2024-09/Secure-Our-World-4-Easy-Ways-Stay-Safe-Online-Tip-Sheet.pdf",
+    "https://consumer.ftc.gov/articles/how-avoid-scam",
+    "https://consumer.ftc.gov/consumer-alerts/2025/03/what-are-signs-scam",
+    "https://consumer.ftc.gov/articles/how-recognize-avoid-phishing-scams",
+    "https://help.viber.com/hc/en-us/articles/8860688199325-Set-up-2-step-verification",
+    "https://help.viber.com/hc/en-us/articles/8923936997661-Identify-and-report-spam-messages",
+    "https://consumer.ftc.gov/articles/malware-how-protect-against-detect-and-remove-it",
+    "https://consumer.ftc.gov/articles/what-do-if-you-were-scammed"
+  ]
+}

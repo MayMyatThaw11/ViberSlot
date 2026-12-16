@@ -1,9 +1,15 @@
-@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Noto+Sans+Myanmar:wght@400;500;600;700&display=swap');
+@font-face { font-family: Inter; src: url('/fonts/Inter.ttf') format('truetype'); font-weight: 100 900; font-display: swap; }
+@font-face { font-family: 'Noto Sans Myanmar'; src: url('/fonts/NotoSansMyanmar.ttf') format('truetype'); font-weight: 100 900; font-display: swap; }
 @import "tailwindcss";
-:root { font-family: 'Manrope', sans-serif; color: #322c2b; background: #e4c59e; font-synthesis: none; text-rendering: optimizeLegibility; -webkit-font-smoothing: antialiased; }
-* { box-sizing: border-box; }
-body { margin: 0; min-width: 320px; }
-button, input, textarea { font: inherit; }
-body.lang-my { font-family: 'Noto Sans Myanmar', 'Pyidaungsu', 'Myanmar Text', sans-serif; letter-spacing: normal; }
-body.lang-my button, body.lang-my input, body.lang-my textarea { font-family: inherit; }
-button:focus-visible { outline: 3px solid #d6a76a; outline-offset: 2px; }
+
+:root {
+  font-family: Inter, system-ui, sans-serif;
+  background: #eee;
+}
+
+button, select, textarea { font: inherit; color: inherit; }
+body.lang-my, body.lang-my button, body.lang-my select, body.lang-my textarea { font-family: 'Noto Sans Myanmar', system-ui, sans-serif; letter-spacing: normal; }
+button, select, summary { cursor: pointer; }
+button:disabled { cursor: wait; opacity: .7; }
+svg { width: 1.3em; flex: none; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+:focus-visible { outline: 3px solid var(--link); outline-offset: 3px; }

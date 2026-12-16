@@ -1,0 +1,78 @@
+.circuits {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+  color: var(--primary);
+  --trace-opacity: .28;
+  --glow: #167d8d80;
+}
+
+.app-shell:not(.dark) .circuits .signal {
+  stroke: var(--primary);
+  stroke-width: 3.6;
+  stroke-dasharray: 3.5 106.5;
+  vector-effect: non-scaling-stroke;
+}
+
+.dark .circuits {
+  --trace-opacity: .42;
+  --glow: #b9e4e891;
+}
+
+.circuits svg {
+  position: absolute;
+  width: min(clamp(160px, 24vw, 460px), 40vh);
+  height: auto;
+  stroke-width: 1;
+}
+
+.circuits .nw { top: 5%; left: 0; }
+.circuits .ne { top: 8%; right: 0; transform: scaleX(-1); }
+.circuits .se { bottom: 0; right: 0; transform: rotate(180deg); }
+.circuits .sw { bottom: 0; left: 0; transform: scaleY(-1); }
+
+.circuits .traces { opacity: var(--trace-opacity); }
+.circuits .pads {
+  fill: var(--aqua);
+  stroke: var(--primary);
+  opacity: .55;
+  filter: drop-shadow(0 0 3px var(--glow));
+}
+
+.circuits .signal {
+  stroke: var(--aqua);
+  stroke-width: 3;
+  stroke-dasharray: 2 108;
+  stroke-dashoffset: 42;
+  filter: drop-shadow(0 0 3px var(--glow));
+}
+
+@media (max-width: 980px) {
+  .circuits svg { width: min(27vw, 38vh); stroke-width: 1.7; }
+  .circuits .nw, .circuits .ne { top: 13%; }
+}
+@media (max-width: 640px) {
+  .circuits .nw, .circuits .ne { top: 165px; }
+  .circuits .signal { stroke-width: 5; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .circuits .signal {
+    animation: transmit 13s linear calc(var(--phase) + var(--delay)) infinite;
+  }
+  .circuits .pads {
+    animation: node-pulse 7s ease-in-out var(--phase) infinite alternate;
+  }
+}
+
+/* One complete dash period, with the wrap outside the visible route. */
+@keyframes transmit {
+  from { stroke-dashoffset: 5; }
+  to { stroke-dashoffset: -105; }
+}
+@keyframes node-pulse {
+  from { opacity: .34; }
+  to { opacity: .72; }
+}

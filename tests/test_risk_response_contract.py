@@ -22,7 +22,10 @@ def test_predict_response_contains_separate_overall_risk_fields():
 
 
 def test_risk_card_uses_backend_score_and_does_not_hardcode_94():
-    source = (Path(__file__).parents[1] / "frontend/src/components/RiskCard.jsx").read_text()
+    source = (
+    Path(__file__).parents[1]
+    / "frontend/src/components/RiskCard.jsx"
+).read_text(encoding="utf-8")
     assert "overall_risk_score" in source
     assert "${displayScore} / 100" in source
     assert "94 / 100" not in source

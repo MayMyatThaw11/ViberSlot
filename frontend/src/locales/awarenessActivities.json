@@ -1,0 +1,349 @@
+{
+  "keywords": {
+    "1": "အွန်လိုင်းလုံခြုံရေး scam",
+    "2": "fake job လိမ်လည်မှု",
+    "3": "phishing dangerous QR",
+    "4": "password OTP MFA စကားဝှက်",
+    "6": "အွန်လိုင်းလုံခြုံရေး privacy"
+  },
+  "priority": {
+    "1": 2,
+    "3": 2,
+    "4": 1,
+    "7": 0,
+    "8": 0,
+    "9": 0
+  },
+  "checklist": [
+    {
+      "en": "I checked who sent the message.",
+      "mm": "စာပေးပို့သူ ဘယ်သူလဲ စစ်ဆေးပြီးပါပြီ။"
+    },
+    {
+      "en": "I checked whether I was being pressured to act quickly.",
+      "mm": "အမြန်လုပ်ရန် ဖိအားပေးထားခြင်း ရှိမရှိ စစ်ဆေးပြီးပါပြီ။"
+    },
+    {
+      "en": "I checked whether they asked for money or secret information.",
+      "mm": "ငွေ သို့မဟုတ် လျှို့ဝှက်အချက်အလက် တောင်းထားခြင်း ရှိမရှိ စစ်ဆေးပြီးပါပြီ။"
+    },
+    {
+      "en": "I considered how to verify through a separate trusted channel.",
+      "mm": "သီးခြားယုံကြည်ရသော လမ်းကြောင်းမှ အတည်ပြုနိုင်မည့်နည်းကို စဉ်းစားပြီးပါပြီ။"
+    }
+  ],
+  "quiz": [
+    {
+      "topic": "phishing",
+      "prompt": {
+        "en": "You receive a Viber message claiming your mobile wallet account will be locked today unless you reply with your phone number and PIN. What should you do?",
+        "mm": "သင့်မိုဘိုင်းပိုက်ဆံအိတ် အကောင့်ကို ယနေ့ပိတ်တော့မည်ဖြစ်၍ ဖုန်းနံပါတ်နှင့် PIN ပြန်ပို့ရန် Viber မှ စာဝင်လာပါက ဘာလုပ်သင့်သလဲ။"
+      },
+      "options": {
+        "en": [
+          "Reply immediately with your PIN to keep the account open.",
+          "Ignore the message and check your account status directly in the official app.",
+          "Ask the sender for their name before sending your PIN.",
+          "Forward the message to your family group to ask if it is real."
+        ],
+        "mm": [
+          "အကောင့်မပိတ်စေရန် PIN ကို ချက်ချင်းပြန်ပို့ပါ။",
+          "ထိုစာကို လျစ်လျူရှုပြီး တရားဝင်အက်ပ်ထဲတွင် ကိုယ်တိုင်ဝင်စစ်ဆေးပါ။",
+          "PIN မပို့မီ စာပို့သူ၏ နာမည်ကို အရင်မေးပါ။",
+          "ဟုတ်မဟုတ်သိရန် မိသားစုဂရု(ပ်)ထဲသို့ စာကို ပြန်ပို့မေးမြန်းပါ။"
+        ]
+      },
+      "correct": 1,
+      "explanation": {
+        "en": "Official banks and mobile wallets never ask for your PIN or password through Viber messages. Always check inside the official app.",
+        "mm": "တရားဝင် ဘဏ်များနှင့် မိုဘိုင်းပိုက်ဆံအိတ် ဝန်ဆောင်မှုများသည် Viber စာမှတစ်ဆင့် PIN သို့မဟုတ် စကားဝှက်ကို ဘယ်တော့မှ မတောင်းပါ။ တရားဝင်အက်ပ်ထဲတွင်သာ စစ်ဆေးပါ။"
+      }
+    },
+    {
+      "topic": "suspicious_links",
+      "prompt": {
+        "en": "You receive an unexpected shortened link on Viber claiming to show a parcel delivery or a photo of you. What is the safest way to respond?",
+        "mm": "ပါဆယ်ပို့ဆောင်မှု သို့မဟုတ် သင့်ဓာတ်ပုံဟုဆိုကာ မမျှော်လင့်သော လင့်ခ်အတိုတစ်ခု Viber မှ ရောက်လာပါက ဘေးကင်းစွာ ဘယ်လိုတုံ့ပြန်မလဲ။"
+      },
+      "options": {
+        "en": [
+          "Tap the link quickly to see what it is.",
+          "Do not tap the link; verify through the official app or a trusted contact first.",
+          "Forward the link to a friend to test it.",
+          "Open the link using mobile data instead of Wi-Fi."
+        ],
+        "mm": [
+          "ဘာလဲသိရန် လင့်ခ်ကို ချက်ချင်းနှိပ်ကြည့်ပါ။",
+          "လင့်ခ်ကို မနှိပ်ဘဲ တရားဝင်အက်ပ် သို့မဟုတ် ယုံကြည်ရသူထံ အရင်စစ်ဆေးပါ။",
+          "စမ်းကြည့်ရန် မိတ်ဆွေတစ်ဦးထံ လင့်ခ်ကို ပြန်ပို့ပါ။",
+          "Wi-Fi အစား ဖုန်းအင်တာနက်ဒေတာဖြင့် လင့်ခ်ကို ဖွင့်ကြည့်ပါ။"
+        ]
+      },
+      "correct": 1,
+      "explanation": {
+        "en": "Unexpected links can lead to fake login pages or harmful downloads. Always verify through a known official channel before opening anything.",
+        "mm": "မမျှော်လင့်သော လင့်ခ်များသည် အတုအယောင် စာမျက်နှာများ သို့မဟုတ် အန္တရာယ်ရှိသော ဖိုင်များဆီ ခေါ်ဆောင်သွားနိုင်ပါတယ်။ တရားဝင်လမ်းကြောင်းမှသာ အရင်စစ်ဆေးပါ။"
+      }
+    },
+    {
+      "topic": "otp_scams",
+      "prompt": {
+        "en": "Someone claiming to be a bank or mobile wallet employee asks for your 6-digit OTP code to fix an account error. What should you do?",
+        "mm": "ဘဏ် သို့မဟုတ် မိုဘိုင်းပိုက်ဆံအိတ် ဝန်ထမ်းဟု ဆိုသူက အကောင့်ပြဿနာဖြေရှင်းရန် ဂဏန်း ၆ လုံးပါ OTP ကုဒ် တောင်းလာပါက ဘာလုပ်သင့်သလဲ။"
+      },
+      "options": {
+        "en": [
+          "Share the OTP code so they can fix the error.",
+          "Never share the OTP and contact the bank through its official hotline.",
+          "Read only the first three digits of the OTP to them.",
+          "Send the OTP through a different chat app."
+        ],
+        "mm": [
+          "ပြဿနာဖြေရှင်းနိုင်ရန် OTP ကုဒ်ကို ပေးလိုက်ပါ။",
+          "OTP ကို ဘယ်သူ့ကိုမျှ မပေးဘဲ ဘဏ်၏ တရားဝင်ဖုန်းနံပါတ်ကို ကိုယ်တိုင်ဆက်သွယ်ပါ။",
+          "OTP ၏ ရှေ့ဂဏန်း ၃ လုံးကိုသာ ပြောပြပါ။",
+          "အခြားချတ်အက်ပ်တစ်ခုမှတစ်ဆင့် OTP ပို့ပေးပါ။"
+        ]
+      },
+      "correct": 1,
+      "explanation": {
+        "en": "An OTP is a one-time secret code that protects your account and money. Legitimate staff will never ask you for your OTP.",
+        "mm": "OTP သည် သင့်အကောင့်နှင့် ငွေကြေးကို ကာကွယ်ပေးသော တစ်ကြိမ်သုံး လျှို့ဝှက်ကုဒ် ဖြစ်ပါတယ်။ တရားဝင်ဝန်ထမ်းများသည် OTP ကို ဘယ်တော့မှ မတောင်းပါ။"
+      }
+    },
+    {
+      "topic": "strong_passwords",
+      "prompt": {
+        "en": "Which password practice best protects your online and mobile banking accounts?",
+        "mm": "သင့်အွန်လိုင်းနှင့် မိုဘိုင်းဘဏ်အကောင့်များ လုံခြုံစေရန် ဘယ်စကားဝှက်အလေ့အကျင့်က အကောင်းဆုံး ကာကွယ်ပေးသလဲ။"
+      },
+      "options": {
+        "en": [
+          "Use your birthday or phone number so it is easy to remember.",
+          "Reuse one simple password across all apps.",
+          "Use a long, unique password for each important account.",
+          "Share your password with close friends for safekeeping."
+        ],
+        "mm": [
+          "မှတ်မိလွယ်စေရန် မွေးနေ့ သို့မဟုတ် ဖုန်းနံပါတ်ကို သုံးပါ။",
+          "အက်ပ်အားလုံးတွင် လွယ်ကူသော စကားဝှက်တစ်ခုတည်းကိုသာ ထပ်ခါတလဲလဲ သုံးပါ။",
+          "အရေးကြီးအကောင့်တစ်ခုစီအတွက် ရှည်လျားပြီး မတူညီသော စကားဝှက် သုံးပါ။",
+          "မေ့သွားလျှင်သိရန် ရင်းနှီးသောမိတ်ဆွေများနှင့် စကားဝှက်မျှဝေထားပါ။"
+        ]
+      },
+      "correct": 2,
+      "explanation": {
+        "en": "Using a long, unique password for each account ensures that if one account is leaked, scammers cannot easily break into your other accounts.",
+        "mm": "အကောင့်တစ်ခုစီအတွက် ရှည်လျားပြီး မတူညီသော စကားဝှက်သုံးခြင်းက အကောင့်တစ်ခု ပေါက်ကြားလျှင်ပင် အခြားအကောင့်များသို့ ဝင်မရအောင် ကာကွယ်ပေးပါတယ်။"
+      }
+    },
+    {
+      "topic": "two_factor_auth",
+      "prompt": {
+        "en": "What does enabling two-step verification (2FA) in Viber add to your account?",
+        "mm": "Viber တွင် နှစ်ဆင့်အတည်ပြုစနစ် (2FA) ဖွင့်ထားခြင်းက သင့်အကောင့်အတွက် ဘာထပ်ဆင့်ကာကွယ်မှု ပေးသလဲ။"
+      },
+      "options": {
+        "en": [
+          "An extra PIN lock that stops strangers from taking over your Viber account.",
+          "Automatic refunds if you send money to the wrong person.",
+          "Free international Viber calls and stickers.",
+          "A way to hide your phone number from all contacts."
+        ],
+        "mm": [
+          "သူစိမ်းများ သင့် Viber အကောင့်ကို ခိုးယူဝင်ရောက်ခြင်းမှ ကာကွယ်ပေးသည့် ထပ်ဆင့် PIN လုံခြုံရေး။",
+          "ငွေမှားလွှဲမိပါက အလိုအလျောက် ငွေပြန်အမ်းပေးသည့် စနစ်။",
+          "နိုင်ငံတကာ Viber ဖုန်းခေါ်ဆိုမှုနှင့် စတစ်ကာများ အခမဲ့ရရှိခြင်း။",
+          "မိတ်ဆွေအားလုံးထံမှ သင့်ဖုန်းနံပါတ်ကို ဖျောက်ထားပေးခြင်း။"
+        ]
+      },
+      "correct": 0,
+      "explanation": {
+        "en": "Two-step verification adds a secret PIN required when registering your Viber account on a new device, protecting you even if someone gets your SMS code.",
+        "mm": "နှစ်ဆင့်အတည်ပြုစနစ်သည် စက်အသစ်တွင် Viber ဝင်သည့်အခါ လျှို့ဝှက် PIN တောင်းခံသဖြင့် SMS ကုဒ်ပေါက်ကြားလျှင်ပင် အကောင့်ကို ကာကွယ်ပေးပါတယ်။"
+      }
+    },
+    {
+      "topic": "fake_jobs",
+      "prompt": {
+        "en": "A Viber message offers an easy online part-time job liking posts for high pay, but asks you to transfer a deposit first. What should you do?",
+        "mm": "ပို့စ်များကို Like နှိပ်ရုံဖြင့် လစာကောင်းမည်ဟုဆိုသော အွန်လိုင်းအချိန်ပိုင်းအလုပ်တစ်ခုက ကြိုတင်အပ်ငွေလွှဲခိုင်းလျှင် ဘာလုပ်သင့်သလဲ။"
+      },
+      "options": {
+        "en": [
+          "Do not pay any deposit; it is a common fake job scam.",
+          "Pay a small deposit first to test if they pay you back.",
+          "Trust the offer because the recruiter sent a company logo.",
+          "Borrow money to pay the deposit so you do not miss the chance."
+        ],
+        "mm": [
+          "မည်သည့်အပ်ငွေမျှ မလွှဲပါနှင့်။ ၎င်းသည် အဖြစ်များသော အလုပ်အတု လိမ်လည်မှု ဖြစ်ပါတယ်။",
+          "ငွေပြန်ပေးမပေး စမ်းသပ်ရန် အပ်ငွေအနည်းငယ် အရင်လွှဲကြည့်ပါ။",
+          "ကုမ္ပဏီလိုဂို ပို့ပေးထားသောကြောင့် အလုပ်ခေါ်စာကို ယုံကြည်ပါ။",
+          "အခွင့်အရေးမလွတ်စေရန် ငွေချေး၍ အပ်ငွေသွင်းပါ။"
+        ]
+      },
+      "correct": 0,
+      "explanation": {
+        "en": "Real employers never ask job applicants to pay deposits or task fees to start working. Upfront payment requests are a major sign of a job scam.",
+        "mm": "တရားဝင်အလုပ်ရှင်များသည် အလုပ်စဝင်ရန် ကြိုတင်အပ်ငွေ သို့မဟုတ် လုပ်ငန်းခ မတောင်းပါ။ ကြိုတင်ငွေတောင်းခြင်းသည် အလုပ်အတုလိမ်လည်မှု၏ အဓိကလက္ခဏာ ဖြစ်ပါတယ်။"
+      }
+    },
+    {
+      "topic": "investment_scams",
+      "prompt": {
+        "en": "Someone adds you to a Viber group promising guaranteed daily profits from gold or crypto trading if you transfer money to a personal account. What is this?",
+        "mm": "ကိုယ်ပိုင်အကောင့်တစ်ခုသို့ ငွေလွှဲရုံဖြင့် ရွှေ သို့မဟုတ် ခရစ်ပတိုမှ နေ့စဉ်အမြတ်သေချာပေါက်ရမည်ဟု Viber ဂရု(ပ်)တစ်ခုက ဆွယ်နေလျှင် ၎င်းသည် ဘာဖြစ်နိုင်သလဲ။"
+      },
+      "options": {
+        "en": [
+          "A safe government-approved savings plan.",
+          "A standard bank fixed deposit program.",
+          "A high-risk online investment scam.",
+          "A normal way licensed brokers collect money."
+        ],
+        "mm": [
+          "အစိုးရခွင့်ပြုထားသော ဘေးကင်းသည့် စုငွေအစီအစဉ်။",
+          "သာမန်ဘဏ် စာရင်းသေအပ်ငွေ အစီအစဉ်။",
+          "အန္တရာယ်များသော အွန်လိုင်းရင်းနှီးမြှုပ်နှံမှု လိမ်လည်မှု။",
+          "လိုင်စင်ရ ပွဲစားများ ငွေကောက်ခံသည့် ပုံမှန်နည်းလမ်း။"
+        ]
+      },
+      "correct": 2,
+      "explanation": {
+        "en": "Promises of guaranteed, fast, high profits—especially when asking for transfers to personal accounts—are classic signs of an online investment scam.",
+        "mm": "အချိန်တိုအတွင်း အမြတ်များများ သေချာပေါက်ရမည်ဟု ပြောဆိုပြီး ကိုယ်ပိုင်အကောင့်သို့ ငွေလွှဲခိုင်းခြင်းသည် အွန်လိုင်းရင်းနှီးမြှုပ်နှံမှု လိမ်လည်မှု၏ လက္ခဏာ ဖြစ်ပါတယ်။"
+      }
+    },
+    {
+      "topic": "lottery_scams",
+      "prompt": {
+        "en": "You get a Viber message saying you won a cash prize in a lucky draw you never joined, and must pay a small fee to claim it. What should you do?",
+        "mm": "သင်တစ်ခါမျှ မပါဝင်ဖူးသော ကံစမ်းမဲမှ ဆုငွေပေါက်သည်ဟု Viber စာဝင်လာပြီး ဆုထုတ်ရန် ဝန်ဆောင်ခအနည်းငယ် လွှဲခိုင်းပါက ဘာလုပ်သင့်သလဲ။"
+      },
+      "options": {
+        "en": [
+          "Pay the small fee quickly before the prize expires.",
+          "Send your bank account details so they can deduct the fee.",
+          "Ask them to send half the prize first.",
+          "Ignore and delete the message because it is a prize scam."
+        ],
+        "mm": [
+          "ဆုငွေသက်တမ်းမကုန်မီ ဝန်ဆောင်ခကို အမြန်လွှဲပေးပါ။",
+          "ဝန်ဆောင်ခနုတ်ယူနိုင်ရန် ဘဏ်အကောင့်အချက်အလက် ပေးလိုက်ပါ။",
+          "ဆုငွေတစ်ဝက်ကို အရင်လွှဲပေးရန် ပြောပါ။",
+          "ဆုမဲအတု လိမ်လည်မှုဖြစ်သောကြောင့် လျစ်လျူရှုပြီး စာကို ဖျက်ပစ်ပါ။"
+        ]
+      },
+      "correct": 3,
+      "explanation": {
+        "en": "You cannot win a lottery or lucky draw you never entered. Legitimate prizes never require you to pay a fee upfront to receive your winnings.",
+        "mm": "မပါဝင်ဖူးသော ကံစမ်းမဲမှ ဆုပေါက်နိုင်ခြင်း မရှိပါ။ တရားဝင်ဆုမဲများသည် ဆုထုတ်ယူရန် ကြိုတင်ငွေသွင်းခိုင်းလေ့ မရှိပါ။"
+      }
+    },
+    {
+      "topic": "impersonation",
+      "prompt": {
+        "en": "A relative or friend urgently asks you for money on Viber using a new phone number, even though their profile photo looks real. What should you do?",
+        "mm": "ဆွေမျိုး သို့မဟုတ် မိတ်ဆွေတစ်ဦး၏ ပရိုဖိုင်ဓာတ်ပုံတင်ထားသော နံပါတ်အသစ်တစ်ခုမှ အရေးပေါ်ငွေလွှဲပေးရန် တောင်းလာပါက ဘာလုပ်သင့်သလဲ။"
+      },
+      "options": {
+        "en": [
+          "Transfer the money immediately because it is an emergency.",
+          "Trust the account because the profile photo and name match.",
+          "Call their old, known phone number directly to confirm it is really them.",
+          "Send half of the requested amount first."
+        ],
+        "mm": [
+          "အရေးပေါ်ဖြစ်သောကြောင့် ငွေကို ချက်ချင်းလွှဲပေးပါ။",
+          "ပရိုဖိုင်ဓာတ်ပုံနှင့် နာမည်တူသောကြောင့် ယုံကြည်လိုက်ပါ။",
+          "သူတို့၏ သိပြီးသား ဖုန်းနံပါတ်အဟောင်းကို တိုက်ရိုက်ခေါ်ဆို၍ အတည်ပြုပါ။",
+          "တောင်းထားသည့် ငွေပမာဏ၏ တစ်ဝက်ကို အရင်လွှဲပေးပါ။"
+        ]
+      },
+      "correct": 2,
+      "explanation": {
+        "en": "Scammers can easily copy profile photos and names. Always verify urgent money requests by calling the person on a number you already trust.",
+        "mm": "လိမ်လည်သူများသည် ပရိုဖိုင်ဓာတ်ပုံနှင့် နာမည်ကို အလွယ်တကူ ကူးယူတုပနိုင်ပါတယ်။ အရေးပေါ်ငွေတောင်းခံမှုများကို သိပြီးသားနံပါတ်သို့ ဖုန်းခေါ်၍ အမြဲအတည်ပြုပါ။"
+      }
+    },
+    {
+      "topic": "qr_scams",
+      "prompt": {
+        "en": "A buyer on Viber sends you a QR code and tells you to scan it and enter your PIN to receive a payment. What should you know?",
+        "mm": "Viber မှ ဝယ်သူတစ်ဦးက ငွေလက်ခံရန် QR ကုဒ်တစ်ခုပို့ပြီး စကန်ဖတ်ကာ PIN ရိုက်ထည့်ခိုင်းလျှင် ဘာကိုသတိပြုရမလဲ။"
+      },
+      "options": {
+        "en": [
+          "Scanning a QR code and entering your PIN sends money out—you never enter a PIN to receive money.",
+          "Entering your PIN is required to unlock incoming payments.",
+          "QR codes sent on Viber are always verified by the bank.",
+          "It is safe as long as the buyer sends a screenshot of their ID."
+        ],
+        "mm": [
+          "QR ကုဒ်ဖတ်ပြီး PIN ရိုက်ထည့်ခြင်းသည် ငွေပေးချေခြင်းသာဖြစ်ပြီး ငွေလက်ခံရန် PIN ရိုက်စရာ မလိုပါ။",
+          "ဝင်ငွေလက်ခံရန် PIN ရိုက်ထည့်ပေးရန် လိုအပ်ပါတယ်။",
+          "Viber မှပို့သော QR ကုဒ်များကို ဘဏ်က အမြဲစစ်ဆေးပြီးသား ဖြစ်ပါတယ်။",
+          "ဝယ်သူက မှတ်ပုံတင်ဓာတ်ပုံပို့ထားလျှင် စိတ်ချရပါတယ်။"
+        ]
+      },
+      "correct": 0,
+      "explanation": {
+        "en": "In mobile payment apps, scanning a QR code and entering your PIN authorizes a payment out of your account, never a payment into your account.",
+        "mm": "မိုဘိုင်းငွေပေးချေမှု အက်ပ်များတွင် QR ကုဒ်စကန်ဖတ်ပြီး PIN ရိုက်ထည့်ခြင်းသည် သင့်အကောင့်မှ ငွေထုတ်ပေးရန်သာဖြစ်ပြီး ငွေဝင်ရန် မဟုတ်ပါ။"
+      }
+    },
+    {
+      "topic": "mobile_banking",
+      "prompt": {
+        "en": "If you realize you accidentally sent money via mobile banking or wallet to a scammer, what is the most useful first step?",
+        "mm": "မိုဘိုင်းဘဏ် သို့မဟုတ် ပိုက်ဆံအိတ်မှတစ်ဆင့် လိမ်လည်သူထံ ငွေမှားလွှဲမိကြောင်း သိလိုက်ရလျှင် ပထမဆုံး ဘာလုပ်သင့်သလဲ။"
+      },
+      "options": {
+        "en": [
+          "Delete the Viber chat so there is no record.",
+          "Pay a stranger online who claims they can hack and recover your money.",
+          "Contact your bank or mobile wallet's official customer support immediately with the transaction details.",
+          "Wait a few weeks to see if the scammer returns the money."
+        ],
+        "mm": [
+          "မှတ်တမ်းမကျန်စေရန် Viber ချတ်ကို ဖျက်ပစ်ပါ။",
+          "ငွေပြန်ယူပေးနိုင်သည်ဟု ဆိုသော အွန်လိုင်းမှ သူစိမ်းတစ်ဦးကို ငွေထပ်ပေးပါ။",
+          "ငွေလွှဲမှတ်တမ်းများဖြင့် ဘဏ် သို့မဟုတ် ပိုက်ဆံအိတ်၏ တရားဝင်ဝန်ဆောင်မှုဌာနသို့ ချက်ချင်းဆက်သွယ်ပါ။",
+          "လိမ်လည်သူက ငွေပြန်ပို့ပေးမလားဟု ရက်သတ္တပတ်အနည်းငယ် စောင့်ကြည့်ပါ။"
+        ]
+      },
+      "correct": 2,
+      "explanation": {
+        "en": "Save screenshots and transaction IDs, and report the transfer to your bank or wallet's official support right away. Avoid 'recovery agents' who ask for upfront fees.",
+        "mm": "ငွေလွှဲပြေစာနှင့် စကရင်ရှော့များကို သိမ်းထားပြီး ဘဏ်၏ တရားဝင်ဝန်ဆောင်မှုဌာနသို့ ချက်ချင်းအကြောင်းကြားပါ။ ငွေပြန်ယူပေးမည်ဟုဆိုကာ ကြိုတင်ငွေတောင်းသူများကို ရှောင်ကြဉ်ပါ။"
+      }
+    },
+    {
+      "topic": "report_block",
+      "prompt": {
+        "en": "You receive a suspicious scam message from an unknown number on Viber. Besides not replying, what is the best action to take?",
+        "mm": "အမည်မသိနံပါတ်တစ်ခုမှ သံသယဖြစ်ဖွယ် လိမ်လည်စာ Viber တွင် ဝင်လာပါက စာမပြန်ဘဲနေခြင်းအပြင် အကောင်းဆုံး ဘာဆက်လုပ်သင့်သလဲ။"
+      },
+      "options": {
+        "en": [
+          "Reply to warn them that you know it is a scam.",
+          "Block the sender and report the message inside Viber.",
+          "Keep the chat open and click the link to gather evidence.",
+          "Turn off your phone for 24 hours."
+        ],
+        "mm": [
+          "လိမ်လည်မှုမှန်း သိကြောင်း စာပြန်၍ သတိပေးပါ။",
+          "စာပို့သူကို Block လုပ်ပြီး Viber ထဲတွင် Report (တိုင်ကြား) လုပ်ပါ။",
+          "သက်သေစုဆောင်းရန် လင့်ခ်ကို နှိပ်ကြည့်ပါ။",
+          "ဖုန်းကို ၂၄ နာရီကြာ ပိတ်ထားပါ။"
+        ]
+      },
+      "correct": 1,
+      "explanation": {
+        "en": "Blocking stops the scammer from contacting you again, and reporting the message in Viber helps protect other users from the same scam account.",
+        "mm": "Block လုပ်ခြင်းက လိမ်လည်သူ ထပ်မံဆက်သွယ်မရအောင် တားဆီးပေးပြီး Viber ထဲတွင် Report တိုင်ကြားခြင်းက အခြားအသုံးပြုသူများကိုပါ ကာကွယ်ပေးရာ ရောက်ပါတယ်။"
+      }
+    }
+  ]
+}
