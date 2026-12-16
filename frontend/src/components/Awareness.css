@@ -1,4 +1,4 @@
-.aw-layout { display: block; width: 100%; margin-inline: auto; }
+﻿.aw-layout { display: block; width: 100%; margin-inline: auto; }
 .aw-toolbar { display: flex; justify-content: space-between; align-items: center; gap: 20px; margin-bottom: 18px; }
 .aw-toolbar h1 { margin: 0; text-align: left; }
 .aw-toolbar p { margin: 4px 0 0; color: var(--muted); }
@@ -235,9 +235,6 @@
 .aw-content .aw-reading .aw-activity { padding: 20px 0 0; border: 0; border-top: 1px solid var(--line); border-radius: 0; background: transparent; }
 .aw-content .aw-reading .aw-activity p { margin: 0 0 10px; }
 .aw-content .aw-reading .aw-activity .aw-option { max-width: 70ch; }
-.aw-elder .aw-reading :is(p, li), .aw-elder .aw-reading .aw-scam-summary-text { font-size: 18px; line-height: 1.75; }
-.aw-elder .aw-reading .aw-introduction { font-size: 20px; }
-.aw-elder .aw-reading :is(button, a, summary) { min-height: 48px; }
 .aw-grid .aw-card > svg { width: 32px; height: 32px; padding: 8px; }
 .app-shell:has(.aw-content) .circuits { --trace-opacity: .12; --glow: #167d8d45; }
 .dark.app-shell:has(.aw-content) .circuits { --trace-opacity: .2; --glow: #b9e4e860; }
@@ -248,3 +245,4 @@
   .aw-content .aw-toolbar { gap: 12px; }
 }
 @media (prefers-reduced-motion: reduce) { .aw-chevron { transition: none; } }
+

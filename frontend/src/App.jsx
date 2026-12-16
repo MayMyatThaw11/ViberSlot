@@ -78,8 +78,9 @@ function App() {
       elderMode={elderMode} onElderToggle={() => setElderMode(value => !value)} />
     <div className="workspace-shell">
       <main className="workspace-main">
-      {awareness ? <Awareness language={language} elderMode={elderMode} /> : <>
+      {awareness ? <Awareness language={language} /> : <>
       <h1>{t('heroTitle')}</h1>
+      <div className="mobile-mode-control"><div className="modes" role="group" aria-label={t('mode')}><button type="button" onClick={() => elderMode && setElderMode(false)} aria-pressed={!elderMode}>{t('technicalMode')}</button><button type="button" onClick={() => !elderMode && setElderMode(true)} aria-pressed={elderMode}>{t('elderMode')}</button></div></div>
       <p className="subtitle">{t('heroSubtitle')}</p>
       <form onSubmit={analyzeThreat} aria-busy={loading}>
         <MessageScanner message={message} onChange={updateMessage} loading={loading} />

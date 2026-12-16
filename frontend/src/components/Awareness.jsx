@@ -1,4 +1,4 @@
-import { useEffect, useLayoutEffect, useRef, useState } from 'react'
+﻿import { useEffect, useLayoutEffect, useRef, useState } from 'react'
 import guide from '../locales/awareness.json'
 import activities from '../locales/awarenessActivities.json'
 import learning from '../locales/awarenessLearning.json'
@@ -6,7 +6,7 @@ import './Awareness.css'
 
 const labels = {
   en: ['Cybersecurity Awareness', 'Search cybersecurity topics…', 'No matching topics. Try scam, password or account.', 'Open topic', 'Back to all topics', 'Download Awareness Guide', 'Sources', 'Cybersecurity Knowledge Quiz', 'Practice with situations from the guide.', 'Checklist complete.', 'Correct', 'Review this answer', 'Next question', 'See score', 'Final score', 'Retake Quiz', 'Reading language', 'I reviewed these safety checks:', 'What you will learn', 'What it means', 'Fictional example', 'Warning signs', 'What to do', 'Key takeaway', 'Four everyday safety habits', 'Choose a scam to learn about', 'Key ideas', 'ViberGuard Learning Center'],
-  mm: ['ဆိုက်ဘာလုံခြုံရေး အသိပညာ', 'ဆိုက်ဘာလုံခြုံရေး အကြောင်းအရာ ရှာပါ…', 'ကိုက်ညီသော အကြောင်းအရာ မတွေ့ပါ။ လိမ်လည်မှု၊ စကားဝှက် သို့မဟုတ် အကောင့်ဖြင့် ရှာကြည့်ပါ။', 'အကြောင်းအရာကို ဖတ်ရန်', 'အကြောင်းအရာအားလုံးသို့ ပြန်သွားရန်', 'အသိပညာလမ်းညွှန် ဒေါင်းလုဒ်လုပ်ရန်', 'ကိုးကားရင်းမြစ်များ', 'ဆိုက်ဘာလုံခြုံရေး ဉာဏ်စမ်း', 'လမ်းညွှန်ပါ အခြေအနေများဖြင့် လေ့ကျင့်ပါ။', 'စစ်ဆေးမှု ပြီးပါပြီ။', 'မှန်ပါတယ်', 'အဖြေကို ပြန်လေ့လာပါ', 'နောက်မေးခွန်း', 'ရမှတ်ကြည့်ရန်', 'စုစုပေါင်း ရမှတ်', 'ပြန်ဖြေရန်', 'ဖတ်ရှုမည့် ဘာသာစကား', 'ဤလုံခြုံရေးအချက်များကို စစ်ဆေးပြီးပါပြီ။', 'သင်လေ့လာရမည့်အချက်', 'အဓိပ္ပာယ်', 'စိတ်ကူးယဉ်ဥပမာ', 'သတိပြုရန် လက္ခဏာများ', 'လုပ်ဆောင်ရန်', 'အဓိက မှတ်သားရန်', 'နေ့စဉ် လုံခြုံရေးအလေ့အကျင့် လေးခု', 'လိမ်လည်မှုပုံစံကို ရွေးချယ်လေ့လာပါ', 'အဓိက အချက်များ', 'ViberGuard သင်ယူရေးစင်တာ'],
+  mm: ['ဆိုက်ဘာလုံခြုံရေး အသိပညာ', 'ဆိုက်ဘာလုံခြုံရေး ခေါင်းစဉ်များကို ရှာဖွေရန်…', 'ကိုက်ညီသော အကြောင်းအရာ မတွေ့ပါ။ လိမ်လည်မှု၊ စကားဝှက် သို့မဟုတ် အကောင့်ဖြင့် ရှာပါ။', 'အကြောင်းအရာကို ဖွင့်ရန်', 'အကြောင်းအရာအားလုံးသို့ ပြန်သွားရန်', 'အသိပညာလမ်းညွှန်ကို ဒေါင်းလုဒ်လုပ်ရန်', 'ကိုးကားရင်းမြစ်များ', 'ဆိုက်ဘာလုံခြုံရေး အသိပညာ စမ်းသပ်မှု', 'လမ်းညွှန်ပါ အခြေအနေများဖြင့် လေ့ကျင့်ပါ။', 'စစ်ဆေးစာရင်း ပြီးပါပြီ။', 'မှန်ကန်သည်', 'ဤအဖြေကို ပြန်လည်လေ့လာရန်', 'နောက်မေးခွန်း', 'ရလဒ်ကြည့်ရန်', 'နောက်ဆုံးရမှတ်', 'စမ်းသပ်မှုကို ပြန်စရန်', 'ဖတ်ရှုမည့်ဘာသာစကား', 'ဤဘေးကင်းရေးအချက်များကို စစ်ဆေးပြီးပါပြီ။', 'သင်လေ့လာရမည့်အရာများ', 'အဓိပ္ပာယ်', 'စိတ်ကူးယဉ်ဥပမာ', 'သတိပေးလက္ခဏာများ', 'လုပ်ဆောင်ရန်', 'အဓိကအချက်', 'နေ့စဉ်ဘေးကင်းရေးအလေ့အကျင့် လေးခု', 'လိမ်လည်မှုပုံစံတစ်ခုကို ရွေးချယ်လေ့လာပါ', 'အဓိကအချက်များ', 'ViberGuard သင်ယူရေးစင်တာ'],
 }
 const quizTopic = { id: 'quiz', title: { en: labels.en[7], mm: labels.mm[7] }, description: { en: labels.en[8], mm: labels.mm[8] } }
 const topics = [...guide.topics, quizTopic]
@@ -115,26 +115,26 @@ const quizCopy = {
     feedbackLow: 'Thank you for practicing! Online scams can be tricky, so reviewing each answer will help build safer habits.',
   },
   mm: {
-    title: 'ဆိုက်ဘာလုံခြုံရေး အသိပညာ ဉာဏ်စမ်း',
+    title: 'ဆိုက်ဘာလုံခြုံရေး အသိပညာ စမ်းသပ်မှု',
     questionOf: (current, total) => `မေးခွန်း ${current} / ${total}`,
     submitAnswer: 'အဖြေတင်သွင်းရန်',
-    correct: 'မှန်ကန်ပါသည်',
-    incorrect: 'မှားယွင်းနေပါသည်',
+    correct: 'မှန်ကန်သည်',
+    incorrect: 'မမှန်ကန်ပါ',
     next: 'နောက်မေးခွန်း',
     viewResults: 'ရလဒ်ကြည့်ရန်',
-    completedTitle: 'ဉာဏ်စမ်း ပြီးဆုံးပါပြီ!',
-    scoredOutOf: (score, total) => `သင်သည် ${total} မှတ်တွင် ${score} မှတ် ရရှိပါသည်`,
-    correctAnswers: 'မှန်ကန်သောအဖြေ',
-    incorrectAnswers: 'မှားယွင်းသောအဖြေ',
-    reviewAnswers: 'အဖြေများ ပြန်ကြည့်ရန်',
-    retakeQuiz: 'ပြန်ဖြေရန်',
+    completedTitle: 'စမ်းသပ်မှု ပြီးဆုံးပါပြီ။',
+    scoredOutOf: (score, total) => `စုစုပေါင်း ${total} မှတ်အနက် ${score} မှတ် ရရှိပါသည်။`,
+    correctAnswers: 'မှန်ကန်သောအဖြေများ',
+    incorrectAnswers: 'မှားယွင်းသောအဖြေများ',
+    reviewAnswers: 'အဖြေများကို ပြန်လည်ကြည့်ရန်',
+    retakeQuiz: 'စမ်းသပ်မှု ပြန်လုပ်ရန်',
     backToAwareness: 'အသိပညာစာမျက်နှာသို့ ပြန်သွားရန်',
-    yourAnswer: 'သင်ရွေးချယ်ခဲ့သော အဖြေ',
-    correctAnswer: 'မှန်ကန်သော အဖြေ',
-    reviewTitle: 'အဖြေများ ပြန်လည်စစ်ဆေးခြင်း',
-    feedbackHigh: 'အလွန်ကောင်းပါတယ်! သင့်တွင် ဆိုက်ဘာလုံခြုံရေး အသိပညာ အားကောင်းပြီး အဖြစ်များသော အွန်လိုင်းလိမ်လည်မှုများကို ကောင်းစွာ ခွဲခြားသိမြင်နိုင်ပါတယ်။',
-    feedbackMid: 'ကောင်းမွန်သော ကြိုးစားမှုပါ! အဓိကအန္တရာယ်အချို့ကို သိရှိပြီးဖြစ်ပါတယ်။ ရှင်းလင်းချက်များကို ပြန်လေ့လာခြင်းဖြင့် ပိုမိုလုံခြုံစေပါမည်။',
-    feedbackLow: 'လေ့ကျင့်ဖြေဆိုပေးသည့်အတွက် ကျေးဇူးတင်ပါတယ်! အွန်လိုင်းလိမ်လည်မှုများသည် လှည့်စားတတ်သဖြင့် အဖြေတစ်ခုချင်းစီကို ပြန်လေ့လာခြင်းက ပိုမိုဘေးကင်းသော အလေ့အကျင့် ဖြစ်စေပါမည်။',
+    yourAnswer: 'သင့်အဖြေ',
+    correctAnswer: 'မှန်ကန်သောအဖြေ',
+    reviewTitle: 'အဖြေများ ပြန်လည်သုံးသပ်ခြင်း',
+    feedbackHigh: 'အလွန်ကောင်းပါသည်။ သင်သည် ဆိုက်ဘာလုံခြုံရေးကို ကောင်းစွာနားလည်ပြီး အွန်လိုင်းလိမ်လည်မှုများကို ခွဲခြားသိရှိနိုင်ပါသည်။',
+    feedbackMid: 'ကြိုးစားမှုကောင်းပါသည်။ အရေးကြီးသောအန္တရာယ်အချို့ကို သင်သိရှိနိုင်ပါသည်။ ရှင်းလင်းချက်များကို ပြန်ဖတ်ခြင်းဖြင့် ပိုမိုဘေးကင်းနိုင်ပါသည်။',
+    feedbackLow: 'လေ့ကျင့်မှုအတွက် ကျေးဇူးတင်ပါသည်။ အွန်လိုင်းလိမ်လည်မှုများကို ခွဲခြားရန် ခက်ခဲနိုင်သဖြင့် အဖြေတစ်ခုစီကို ပြန်လည်လေ့လာပါ။',
   },
 }
 
@@ -349,14 +349,14 @@ export default function Awareness({ language, elderMode }) {
     if (selected) heading.current?.focus()
     else if (restoreFocus.current) document.getElementById('aw-topic-' + restoreFocus.current)?.focus()
   }, [selected])
-  return <section className={'aw-content' + (elderMode ? ' aw-elder' : '')} lang={language === 'mm' ? 'my' : 'en'}>
+  return <section className="aw-content" lang={language === 'mm' ? 'my' : 'en'}>
     <header className="aw-toolbar">
-      <div><p className="aw-breadcrumb">ViberGuard / {copy[0]}</p><h1>{copy[0]}</h1><p>{language === 'mm' ? 'အွန်လိုင်းအန္တရာယ်များကို လေ့လာ၊ ခွဲခြားပြီး ကာကွယ်ပါ။' : 'Learn, recognize and prevent online threats.'}</p></div>
+      <div><p className="aw-breadcrumb">ViberGuard / {copy[0]}</p><h1>{copy[0]}</h1><p>{language === 'mm' ? 'အွန်လိုင်းခြိမ်းခြောက်မှုများကို လေ့လာ၊ ခွဲခြားသိရှိပြီး ကာကွယ်ပါ။' : 'Learn, recognize and prevent online threats.'}</p></div>
       <div className="aw-actions">
         <a className="aw-download" href={import.meta.env.BASE_URL + 'awareness-guide.pdf'} download="ViberGuard_Cybersecurity_Awareness_EN_MM.pdf">{copy[5]}</a>
       </div>
     </header>
-    <aside className="aw-welcome"><span>{copy[27]}</span><h2>{language === 'mm' ? 'အသိပညာရှိပါ။ လုံခြုံစွာနေပါ။' : 'Stay informed. Stay protected.'}</h2><p>{language === 'mm' ? 'တုံ့ပြန်မှုမပြုမီ လိမ်လည်မှုကို ခွဲခြားပြီး လုံခြုံသော အလေ့အကျင့်များ တည်ဆောက်ပါ။' : 'Build safer digital habits and recognize scams before responding.'}</p></aside>
+    <aside className="aw-welcome"><span>{copy[27]}</span><h2>{language === 'mm' ? 'သတိရှိပါ။ ဘေးကင်းလုံခြုံပါ။' : 'Stay informed. Stay protected.'}</h2><p>{language === 'mm' ? 'ပိုမိုဘေးကင်းသော ဒစ်ဂျစ်တယ်အလေ့အကျင့်များ တည်ဆောက်ပြီး မတုံ့ပြန်မီ လိမ်လည်မှုများကို သိရှိခွဲခြားပါ။' : 'Build safer digital habits and recognize scams before responding.'}</p></aside>
     {current && <a className="aw-topics-link" href="#awareness" onClick={() => setSelected(null)}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 18-6-6 6-6" /></svg>{copy[4]}</a>}
     {current ? (selected === 'quiz' ? <Quiz language={language} headingRef={heading} /> : <article className="aw-card aw-reading">
       <h2 ref={heading} tabIndex={-1}>{current.title[language]}</h2>
@@ -371,7 +371,7 @@ export default function Awareness({ language, elderMode }) {
     </article>) : <>
       <input className="aw-search" type="search" value={query} placeholder={copy[1]} aria-label={copy[1]}
         onChange={event => setQuery(event.target.value)} />
-      <h2 className="aw-section-title">{language === 'mm' ? 'အသိပညာ အကြောင်းအရာများ' : 'Explore knowledge base'}</h2>
+      <h2 className="aw-section-title">{language === 'mm' ? 'ဗဟုသုတများကို လေ့လာရန်' : 'Explore knowledge base'}</h2>
       {!matches.length && <p role="status" className="aw-card">{copy[2]}</p>}
       <div className="aw-grid">
         {matches.map(topic => <article key={topic.id} className="aw-card">
@@ -389,3 +389,6 @@ export default function Awareness({ language, elderMode }) {
     </>}
   </section>
 }
+
+
+
