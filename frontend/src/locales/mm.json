@@ -1,5 +1,5 @@
 {
-  "brand": "ViberGuard",
+  "brand": "သတိ",
   "platform": "AI အခြေပြု Viber လိမ်လည်မှု စစ်ဆေးရေး",
   "systemOperational": "စနစ် အလုပ်လုပ်နေသည်",
   "elderMode": "သက်ကြီးရွယ်အို",
@@ -101,7 +101,7 @@
   "generateReport": "အစီရင်ခံစာ ဒေါင်းလုဒ်လုပ်ရန်",
   "generatingReport": "အစီရင်ခံစာ ပြုလုပ်နေသည်...",
   "reportError": "အစီရင်ခံစာ ပြုလုပ်၍ မရပါ။ ထပ်မံကြိုးစားပါ။",
-  "reportDownloadName": "ViberGuard အစီရင်ခံစာ",
+  "reportDownloadName": "သတိ အစီရင်ခံစာ",
   "mode": "ပြသပုံ",
   "controls": "အပြင်အဆင်များ",
   "language": "ဘာသာစကား",

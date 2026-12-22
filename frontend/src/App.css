@@ -1,4 +1,4 @@
-﻿.app-shell {
+.app-shell {
   --bg: #F4F7F8;
   --panel: #fff;
   --ink: #172B36;
@@ -83,19 +83,21 @@
   align-items: center;
 }
 
-.brand { line-height: 1.4; font-size: 25px; font-weight: 700; letter-spacing: -.03em; }
+.brand { display: inline-flex; align-items: center; line-height: 1; padding-top: 4px; font-size: 25px; font-weight: 700; letter-spacing: -.03em; white-space: nowrap; }
 .brand-mark {
-  width: 42px;
-  height: 42px;
-  background: url('/viberguard.png') 50% 77% / 175% auto no-repeat;
+  width: 32px;
+  height: 32px;
+  flex: none;
+  display: block;
+  transform: translateY(1px);
+  background: url('/thati-logo.png') center / contain no-repeat;
 }
 .dark .brand-mark {
-  width: 42px;
-  height: 42px;
+  width: 32px;
+  height: 32px;
   border-radius: 0;
+  background: url('/thati-logo-dark.png') center / contain no-repeat;
   background-color: transparent;
-  background-size: 175% auto;
-  background-position: 50% 77%;
   box-shadow: none;
 }
 .dark .navbar {
